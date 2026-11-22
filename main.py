@@ -14,9 +14,6 @@ exact_duplicates = df.duplicated().sum()
 id_duplicates = df.duplicated(subset=['Artist ID']).sum()
 print(f"Equal rows:: {exact_duplicates}")
 print(f"Duplicated artist IDs: {id_duplicates}")
- 
-# Tratamos os duplicados Exatos Primeiro
-print(f"\nExact duplicate rows found: {exact_duplicates}")
 
 # Remover duplicados exatos (mantendo a primeira ocorrência)
 df = df.drop_duplicates().reset_index(drop=True)
