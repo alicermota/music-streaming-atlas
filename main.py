@@ -71,11 +71,10 @@ for a, b in [("Solo Streams", "Collaborative Streams"), ("Lead Streams", "Featur
     ok = df[["Total Streams", a, b]].notna().all(axis=1)
     diff = ((df["Total Streams"] - df[a] - df[b]).abs() / df["Total Streams"])[ok]
     print(f"Total = {a} + {b}: {ok.sum()} rows checked, {(diff > 0.01).sum()} differ by more than 1%")
-print("\nCleaning completed successfully! Dataset ready for use.")
 
 df.to_csv('artist_streams_clean.csv', index=False)
 df.head()
-
+print("\nDataset ready for use.")
 #falta responder a parte teorica:
 #how did you handle the duplucates/missing values? Justify your decisions. 
 #Are there any other data quality issues that you found?
