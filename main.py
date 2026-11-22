@@ -49,9 +49,9 @@ print(f"Dimensions after removing regists without a name/ID: {df.shape}")
 print("Rows with 'Sertanjeo':", (df["Primary Genre"] == "Sertanjeo").sum())   
 df["Primary Genre"] = df["Primary Genre"].replace("Sertanjeo", "Sertanejo")
 
-# Sex is missing for 23 artists: are they all groups?
+# Sex is missing for 22 artists: are they all groups?
 print(df[df["Sex"].isna()]["Artist Type"].value_counts())
-# 22 of them are groups
+# all 22 are groups
 
 
 # 4. Verificação de Tipos de Dados e Formatos
