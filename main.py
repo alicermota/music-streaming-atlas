@@ -49,10 +49,6 @@ print(f"Dimensions after removing regists without a name/ID: {df.shape}")
 print("Rows with 'Sertanjeo':", (df["Primary Genre"] == "Sertanjeo").sum())   
 df["Primary Genre"] = df["Primary Genre"].replace("Sertanjeo", "Sertanejo")
 
-# Para outras colunas com valores em falta (ex: Sex, Country, etc.), 
-# dependendo da análise, podes optar por preencher com 'Unknown' ou deixar para 
-# ser tratado especificamente nas perguntas. Exemplo para colunas categóricas:
-# df['Sex'] = df['Sex'].fillna('Unknown')
 # Sex is missing for 23 artists: are they all groups?
 print(df[df["Sex"].isna()]["Artist Type"].value_counts())
 # 22 of them are groups
