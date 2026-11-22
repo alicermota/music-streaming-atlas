@@ -16,7 +16,6 @@ print(f"Equal rows:: {exact_duplicates}")
 print(f"Duplicated artist IDs: {id_duplicates}")
  
 # Tratamos os duplicados Exatos Primeiro
-exact_duplicates = df.duplicated().sum()
 print(f"\nExact duplicate rows found: {exact_duplicates}")
 
 # Remover duplicados exatos (mantendo a primeira ocorrência)
