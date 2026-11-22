@@ -2,10 +2,13 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
+print(f"pandas: {pd.__version__} | numpy: {np.__version__} | matplotlib:"
+    f" {plt.matplotlib.__version__} | seaborn: {sns.__version__}")
+
 
 # 1. Carregar os dados
 df = pd.read_csv('artist_streams.csv')
-df.head()
+print(df.head())
 print(f"Initial dimensions of the dataset: {df.shape}")
 
 # 2. Auditoria e Tratamento de Duplicados
@@ -52,27 +55,36 @@ print(df[df["Sex"].isna()]["Artist Type"].value_counts())
 
 # 4. Verificação de Tipos de Dados e Formatos
 print("\n Types of data and conversions")
-# Garantir formato de data em 'Update Date'
-df['Update Date'] = pd.to_datetime(df['Update Date'], errors='coerce')
-
-# Garantir que colunas numéricas estão corretas
 numeric_cols = ['Debut Year', 'Total Streams', 'Lead Streams', 'Feature Streams', 'Solo Streams', 'Collaborative Streams', 'Year']
+
+# Missing values before the conversions
+nan_before = df[numeric_cols + ["Update Date"]].isna().sum().sum()
+
+df['Update Date'] = pd.to_datetime(df['Update Date'], errors='coerce')
 for col in numeric_cols:
     df[col] = pd.to_numeric(df[col], errors='coerce')
+
+# Missing values after the conversions: if a value could not be converted it would become NaN
+nan_after = df[numeric_cols + ["Update Date"]].isna().sum().sum()
+print("Missing values created by the conversions:", nan_after - nan_before)
+print(df.dtypes)
 
 
 # 5. Validação das Relações de Streams
 
-for a, b in [("Solo Streams", "Collaborative Streams"), ("Lead Streams", "Feature Streams")]:
+for a, b in [("Solo Streams", "Collaborative Streams"),("Lead Streams", "Feature Streams")]:
     ok = df[["Total Streams", a, b]].notna().all(axis=1)
     diff = ((df["Total Streams"] - df[a] - df[b]).abs() / df["Total Streams"])[ok]
-    print(f"Total = {a} + {b}: {ok.sum()} rows checked, {(diff > 0.01).sum()} differ by more than 1%")
+    print(f"Total = {a} + {b}: {ok.sum()} rows checked, "
+        f"{(diff > 0.01).sum()} differ by more than 1%, "
+        f"{(diff > 0.001).sum()} differ by more than 0.1%")
+        
 
 df.to_csv('artist_streams_clean.csv', index=False)
-df.head()
+print(df.head())
 print("\nDataset ready for use.")
 #falta responder a parte teorica:
-#how did you handle the duplucates/missing values? Justify your decisions. 
+#how did you handle the duplicates/missing values? Justify your decisions. 
 #Are there any other data quality issues that you found?
 #If so, what are they and how did you handle them?
 
@@ -126,7 +138,23 @@ ax.set_xlabel('Primary genre')
 ax.set_ylabel('Total streams (billions)')
 plt.show()
 
+# Share of artists vs share of streams, by genre (genres with 20+ artists)
+share_artists = genre_counts[top] / len(df) * 100
+share_streams = (df[df['Primary Genre'].isin(top)].groupby('Primary Genre')['Total Streams'].sum()
+                 / df['Total Streams'].sum() * 100)
+
+shares = pd.DataFrame({'% of artists': share_artists, '% of streams': share_streams}).round(1)
+shares = shares.sort_values('% of streams', ascending=False)
+print(shares)
+
+shares.plot(kind='bar', figsize=(9, 5),rot=45)
+plt.title('Share of artists vs share of streams by genre (genres with 20+ artists)')
+plt.xlabel('Primary genre')
+plt.ylabel('% of total')
+plt.show()
+
 #Question: Are the genres with the most artists also the genres with the most streams?
+
 
 #Answer: Yes. Hip-Hop and Pop have the most streams: Hip-Hop has about 25% of
 #  all streams and Pop about 24%, so together they have almost half. They are also
@@ -138,4 +166,5 @@ plt.show()
 #  high total streams mainly because it has many artists, not because each artist
 #  has more streams. This only describes the artists in this dataset. It does not
 #  mean that a genre causes more streams.
+
 
