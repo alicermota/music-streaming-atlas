@@ -35,6 +35,11 @@ print("\n Missing Values")
 missing_values = df.isnull().sum()
 print(missing_values[missing_values > 0])
 
+# Checking the categories name
+for col in ["Sex", "Country of Origin", "Primary Language", "Primary Genre", "Artist Type"]:
+    print(f"\n{col}:")
+    print(df[col].value_counts(dropna=False))
+
 # Remover a linha completamente vazia ou sem nome de artista, se existir
 # (Verificamos linhas onde 'Artist Name' ou 'Artist ID' são NaN)
 df = df.dropna(subset=['Artist Name', 'Artist ID']).reset_index(drop=True)
