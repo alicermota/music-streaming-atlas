@@ -5,7 +5,7 @@ import seaborn as sns
 
 # 1. Carregar os dados
 df = pd.read_csv('artist_streams.csv')
-print(df)
+df.head()
 print(f"Initial dimensions of the dataset: {df.shape}")
 
 # 2. Auditoria e Tratamento de Duplicados
@@ -74,7 +74,7 @@ for a, b in [("Solo Streams", "Collaborative Streams"), ("Lead Streams", "Featur
 print("\nCleaning completed successfully! Dataset ready for use.")
 
 df.to_csv('artist_streams_clean.csv', index=False)
-print (df)
+df.head()
 
 #falta responder a parte teorica:
 #how did you handle the duplucates/missing values? Justify your decisions. 
