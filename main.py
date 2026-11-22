@@ -12,7 +12,7 @@ print(f"Initial dimensions of the dataset: {df.shape}")
 print("\n Duplicated")
 exact_duplicates = df.duplicated().sum()
 id_duplicates = df.duplicated(subset=['Artist ID']).sum()
-print(f"Equal rows:: {exact_duplicates}")
+print(f"Equal rows: {exact_duplicates}")
 print(f"Duplicated artist IDs: {id_duplicates}")
 
 # Remover duplicados exatos (mantendo a primeira ocorrência)
