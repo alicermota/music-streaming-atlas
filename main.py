@@ -53,8 +53,10 @@ df["Primary Genre"] = df["Primary Genre"].replace("Sertanjeo", "Sertanejo")
 # dependendo da análise, podes optar por preencher com 'Unknown' ou deixar para 
 # ser tratado especificamente nas perguntas. Exemplo para colunas categóricas:
 # df['Sex'] = df['Sex'].fillna('Unknown')
-# Sex is missing for 22 artists: are they all groups?
+# Sex is missing for 23 artists: are they all groups?
 print(df[df["Sex"].isna()]["Artist Type"].value_counts())
+# 22 of them are groups
+
 
 # 4. Verificação de Tipos de Dados e Formatos
 print("\n Types of data and conversions")
