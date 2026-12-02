@@ -78,7 +78,21 @@ for a, b in [("Solo Streams", "Collaborative Streams"),("Lead Streams", "Feature
     print(f"Total = {a} + {b}: {ok.sum()} rows checked, "
         f"{(diff > 0.01).sum()} differ by more than 1%, "
         f"{(diff > 0.001).sum()} differ by more than 0.1%")
-        
+
+# Fill missing stream values using the relationships given in the project brief:
+# Total = Solo + Collaborative  and  Total = Lead + Feature
+# Lead/Feature values filled this way are approximate (the sum has small differences).
+df_original = df.copy()  # kept to validate only the original values later
+S, C, L, F, T = ('Solo Streams', 'Collaborative Streams',
+                 'Lead Streams', 'Feature Streams', 'Total Streams')
+missing_before = df[[T, S, C, L, F]].isna().sum().sum()
+df[T] = df[T].fillna(df[S] + df[C])
+df[S] = df[S].fillna(df[T] - df[C])
+df[C] = df[C].fillna(df[T] - df[S])
+df[L] = df[L].fillna((df[T] - df[F]).clip(lower=0))
+df[F] = df[F].fillna((df[T] - df[L]).clip(lower=0))
+print("Missing stream values filled:", missing_before - df[[T, S, C, L, F]].isna().sum().sum())
+
 
 df.to_csv('artist_streams_clean.csv', index=False)
 print(df.head())
@@ -167,4 +181,75 @@ plt.show()
 #  has more streams. This only describes the artists in this dataset. It does not
 #  mean that a genre causes more streams.
 
+# ==============================================================
+# Mariana - 
+# ==============================================================
+import datetime as dt
+import os
+
+# 3a. Oldest and most recent update dates
+# Change this to a fixed date if the group needs reproducible results.
+today = dt.date.today()
+print('\n3a. Update dates')
+print('Reference date:', today.strftime('%d %B %Y'))
+print('Valid dates:', df['Update Date'].notna().sum())
+print('Missing or invalid dates:', df['Update Date'].isna().sum())
+if df['Update Date'].notna().sum() > 0:
+    oldest = df['Update Date'].min().date()
+    most_recent = df['Update Date'].max().date()
+    print('Oldest update:', oldest.strftime('%d %B %Y'))
+    print('Days since oldest update:', (today - oldest).days)
+    print('Most recent update:', most_recent.strftime('%d %B %Y'))
+    print('Days since most recent update:', (today - most_recent).days)
+    print('Negative days mean the update is after the reference date.')
+
+# 3b. Updates before the end of 2025, including all dates in 2025.
+outdated = df[df['Update Date'] < pd.to_datetime('2026-01-01')]
+outdated = outdated[['Artist ID', 'Artist Name', 'Update Date']]
+outdated = outdated.sort_values('Artist Name')
+print('\n3b. Artists updated before 2026:', len(outdated))
+print(outdated.to_string(index=False))
+print('Check the spelling of these artist names against Wikipedia.')
+
+# Review the two stream relationships.
+# Allow 0.1 million plus 0.1% of the total for rounding.
+# Rows with missing values are not checked or changed.
+print('\nReview of stream relationships')
+for first, second in [('Solo Streams', 'Collaborative Streams'),
+                      ('Lead Streams', 'Feature Streams')]:
+    checked = df_original.dropna(subset=['Total Streams', first, second]).copy()
+    checked['Difference'] = checked['Total Streams'] - checked[first] - checked[second]
+    tolerance = 0.1 + 0.001 * checked['Total Streams'].abs()
+    discrepancies = checked[checked['Difference'].abs() > tolerance]
+    print('\nTotal Streams =', first, '+', second)
+    print('Rows checked:', len(checked))
+    print('Rows excluded because of missing values:', len(df_original) - len(checked))
+    print('Rows outside the rounding tolerance:', len(discrepancies))
+    print(discrepancies[['Artist ID', 'Artist Name', 'Total Streams', first,
+                         second, 'Difference']].to_string(index=False))
+print('Differences are in millions of streams. This check uses the values before filling.')
+
+# Additional insight: compare the median streams of artists by language.
+# Only show languages with at least five artists in the plot.
+language_data = df.dropna(subset=['Primary Language', 'Total Streams'])
+language_streams = language_data.groupby('Primary Language')['Total Streams'].agg(['count', 'median'])
+language_streams = language_streams.sort_values('median', ascending=False)
+print('\nAdditional insight: median streams by language')
+print('Artists included:', len(language_data))
+print('Artists excluded:', len(df) - len(language_data))
+print(language_streams)
+
+languages_to_plot = language_streams[language_streams['count'] >= 5]
+if len(languages_to_plot) > 0:
+    plt.figure(figsize=(9, 5))
+    plt.bar(languages_to_plot.index, languages_to_plot['median'] / 1000, color='teal')
+    plt.title('Median streams by language (at least 5 artists)')
+    plt.xlabel('Primary language')
+    plt.ylabel('Median total streams (billions)')
+    plt.xticks(rotation=45)
+    plt.tight_layout()
+    plt.show()
+    print('Highest median among the plotted languages:', languages_to_plot.index[0])
+    print('Median in billions:', round(languages_to_plot['median'].iloc[0] / 1000, 2))
+print('This is a description of the dataset, not proof that language causes streams.')
 
