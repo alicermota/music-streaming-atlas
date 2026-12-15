@@ -1,126 +1,251 @@
-Artist ID,Artist Name,Local,Latitude,Longitude,Artigo Wikipédia,Local Wikipédia,Estado,Nota
-3,The Weeknd,"Toronto, Canadá",43.6525,-79.38167,https://en.wikipedia.org/wiki/The_Weeknd,https://en.wikipedia.org/wiki/Toronto,confirmado,As fontes divergem entre Toronto e Scarborough. Scarborough integra Toronto.
-7,Kanye West,"Atlanta, Estados Unidos",33.74889,-84.39,https://en.wikipedia.org/wiki/Kanye_West,https://en.wikipedia.org/wiki/Atlanta,confirmado,Atlanta é a localização principal no artigo. Uma nota refere Douglasville como alternativa.
-11,Billie Eilish,"Los Angeles, Estados Unidos",34.05,-118.25,https://en.wikipedia.org/wiki/Billie_Eilish,https://en.wikipedia.org/wiki/Los_Angeles,confirmado,
-15,J Balvin,"Medellín, Colômbia",6.23083,-75.59056,https://en.wikipedia.org/wiki/J_Balvin,https://en.wikipedia.org/wiki/Medell%C3%ADn,confirmado,
-19,Coldplay,"Londres, Reino Unido",51.50722,-0.1275,https://en.wikipedia.org/wiki/Coldplay,https://en.wikipedia.org/wiki/London,confirmado,Local de formação.
-23,Lana Del Rey,"Manhattan, Estados Unidos",40.7127,-74.0059,https://en.wikipedia.org/wiki/Lana_Del_Rey,https://en.wikipedia.org/wiki/Manhattan,confirmado,
-27,Rauw Alejandro,"San Juan, Porto Rico",18.40639,-66.06389,https://en.wikipedia.org/wiki/Rauw_Alejandro,"https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",confirmado,
-31,Lil Wayne,"Nova Orleães, Estados Unidos",29.9761,-90.0783,https://en.wikipedia.org/wiki/Lil_Wayne,https://en.wikipedia.org/wiki/New_Orleans,confirmado,
-35,Lady Gaga,"Manhattan, Estados Unidos",40.7127,-74.0059,https://en.wikipedia.org/wiki/Lady_Gaga,https://en.wikipedia.org/wiki/Manhattan,confirmado,
-39,Khalid,"Fort Stewart, Estados Unidos",31.88,-81.6075,https://en.wikipedia.org/wiki/Khalid_(American_singer),https://en.wikipedia.org/wiki/Fort_Stewart,confirmado,
-43,Calvin Harris,"Dumfries, Reino Unido",55.07,-3.603,https://en.wikipedia.org/wiki/Calvin_Harris,https://en.wikipedia.org/wiki/Dumfries,confirmado,
-47,J. Cole,"Frankfurt, Alemanha",50.11056,8.68222,https://en.wikipedia.org/wiki/J._Cole,https://en.wikipedia.org/wiki/Frankfurt,confirmado,
-51,Shakira,"Barranquilla, Colômbia",10.98333,-74.80194,https://en.wikipedia.org/wiki/Shakira,https://en.wikipedia.org/wiki/Barranquilla,confirmado,
-55,Shawn Mendes,"Toronto, Canadá",43.6525,-79.38167,https://en.wikipedia.org/wiki/Shawn_Mendes,https://en.wikipedia.org/wiki/Toronto,confirmado,
-59,One Direction,"Londres, Reino Unido",51.50722,-0.1275,https://en.wikipedia.org/wiki/One_Direction,https://en.wikipedia.org/wiki/London,confirmado,Local de formação.
-63,Pritam,,,,,,pendente,
-67,Fuerza Regida,,,,,,pendente,
-71,Ty Dolla $ign,,,,,,pendente,
-75,Playboi Carti,,,,,,pendente,
-79,Sabrina Carpenter,,,,,,pendente,
-83,A$AP Rocky,,,,,,pendente,
-87,Cardi B,,,,,,pendente,
-91,Red Hot Chili Peppers,,,,,,pendente,
-95,Avicii,,,,,,pendente,
-99,50 Cent,,,,,,pendente,
-103,DaBaby,,,,,,pendente,
-107,Sech,,,,,,pendente,
-111,Luke Combs,,,,,,pendente,
-115,Tate McRae,,,,,,pendente,
-119,USHER,,,,,,pendente,
-123,Sean Paul,,,,,,pendente,
-127,Jason Derulo,,,,,,pendente,
-131,Daft Punk,,,,,,pendente,
-135,AC/DC,,,,,,pendente,
-139,A Boogie Wit da Hoodie,,,,,,pendente,
-143,Radiohead,,,,,,pendente,
-147,Nirvana,,,,,,pendente,
-151,Tory Lanez,,,,,,pendente,
-155,Black Eyed Peas,,,,,,pendente,
-159,Bizarrap,,,,,,pendente,
-163,Anitta,,,,,,pendente,
-167,A.R. Rahman,,,,,,pendente,
-171,Bob Marley & The Wailers,,,,,,pendente,
-175,Gucci Mane,,,,,,pendente,
-179,Fall Out Boy,,,,,,pendente,
-183,Panic! At The Disco,,,,,,pendente,
-187,Zara Larsson,,,,,,pendente,
-191,Gorillaz,,,,,,pendente,
-195,Lenny Tavárez,,,,,,pendente,
-199,Rels B,,,,,,pendente,
-203,Noah Kahan,,,,,,pendente,
-207,Martin Garrix,,,,,,pendente,
-211,Wisin & Yandel,,,,,,pendente,
-215,Childish Gambino,,,,,,pendente,
-219,Miguel,,,,,,pendente,
-223,ABBA,,,,,,pendente,
-227,Lil Yachty,,,,,,pendente,
-231,Jack Harlow,,,,,,pendente,
-235,ZAYN,,,,,,pendente,
-239,The Rolling Stones,,,,,,pendente,
-243,Gusttavo Lima,,,,,,pendente,
-247,Alicia Keys,,,,,,pendente,
-251,Reik,,,,,,pendente,
-255,Lorde,,,,,,pendente,
-259,Melanie Martinez,,,,,,pendente,
-263,Zedd,,,,,,pendente,
-267,blackbear,,,,,,pendente,
-271,Skrillex,,,,,,pendente,
-275,Christina Aguilera,,,,,,pendente,
-279,Beéle,,,,,,pendente,
-283,Zé Neto & Cristiano,,,,,,pendente,
-287,Darell,,,,,,pendente,
-291,Summer Walker,,,,,,pendente,
-295,David Bowie,,,,,,pendente,
-299,The 1975,,,,,,pendente,
-303,De La Ghetto,,,,,,pendente,
-307,Burna Boy,,,,,,pendente,
-311,Alessia Cara,,,,,,pendente,
-315,Yeat,,,,,,pendente,
-319,Central Cee,,,,,,pendente,
-323,Dalex,,,,,,pendente,
-327,Led Zeppelin,,,,,,pendente,
-331,RAYE,,,,,,pendente,
-335,Jeremih,,,,,,pendente,
-339,Chase Atlantic,,,,,,pendente,
-343,Sfera Ebbasta,,,,,,pendente,
-347,Lil Tjay,,,,,,pendente,
-351,Muse,,,,,,pendente,
-355,Jennifer Lopez,,,,,,pendente,
-359,El Alfa,,,,,,pendente,
-363,Bruce Springsteen,,,,,,pendente,
-367,Julia Michaels,,,,,,pendente,
-371,Tove Lo,,,,,,pendente,
-375,Tanishk Bagchi,,,,,,pendente,
-379,Kings of Leon,,,,,,pendente,
-383,Sachin-Jigar,,,,,,pendente,
-387,SEVENTEEN,,,,,,pendente,
-391,Jimin,,,,,,pendente,
-395,Calibre 50,,,,,,pendente,
-399,Mark Ronson,,,,,,pendente,
-403,Bibi Blocksberg,,,,,,pendente,
-407,Niall Horan,,,,,,pendente,
-411,Vicente Fernández,,,,,,pendente,
-415,Udit Narayan,,,,,,pendente,
-419,Bon Iver,,,,,,pendente,
-423,Rae Sremmurd,,,,,,pendente,
-427,The Police,,,,,,pendente,
-431,Ovy On The Drums,,,,,,pendente,
-435,Avenged Sevenfold,,,,,,pendente,
-439,ScHoolboy Q,,,,,,pendente,
-443,Alesso,,,,,,pendente,
-447,Kumaar,,,,,,pendente,
-451,Nelly Furtado,,,,,,pendente,
-455,Rita Ora,,,,,,pendente,
-459,Céline Dion,,,,,,pendente,
-463,Ana Castela,,,,,,pendente,
-467,Jason Aldean,,,,,,pendente,
-471,Mc IG,,,,,,pendente,
-475,Thomas Rhett,,,,,,pendente,
-479,Laufey,,,,,,pendente,
-483,Magenta,,,,,,pendente,
-487,TOMORROW X TOGETHER,,,,,,pendente,
-491,YNW Melly,,,,,,pendente,
-495,The Cure,,,,,,pendente,
-499,Omar Courtz,,,,,,pendente,
+"Artist ID","Artist Name","Local","Latitude","Longitude","Artigo Wikipédia","Local Wikipédia","Estado","Nota","Data recolha"
+"3","The Weeknd","Toronto, Canadá","43.6525","-79.38167","https://en.wikipedia.org/wiki/The_Weeknd","https://en.wikipedia.org/wiki/Toronto","confirmado","As fontes divergem entre Toronto e Scarborough. Scarborough integra Toronto.",""
+"134","Akon","St. Louis , Missouri, U.S.","38.627220","-90.197780","https://en.wikipedia.org/wiki/Akon","https://en.wikipedia.org/wiki/St._Louis","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page St. Louis.","2026-12-15"
+"138","Alan Walker","Northampton , England","52.230375","-0.893753","https://en.wikipedia.org/wiki/Alan_Walker","https://en.wikipedia.org/wiki/Northampton","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Northampton.","2026-12-15"
+"142","Ellie Goulding","Hereford , Herefordshire , England","52.056000","-2.716000","https://en.wikipedia.org/wiki/Ellie_Goulding","https://en.wikipedia.org/wiki/Hereford","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Hereford.","2026-12-15"
+"146","P!nk","Doylestown, Pennsylvania, U.S.","40.31278","-75.12889","https://en.wikipedia.org/wiki/P%21nk","https://en.wikipedia.org/wiki/Doylestown,_Pennsylvania","confirmado","Birthplace verified in the artist infobox; the page canonicalizes to Pink (singer), the P!nk alias. Decimal coordinates are from the Doylestown article.","2026-12-15"
+"150","James Arthur","Middlesbrough, North Yorkshire , England","54.576110","-1.234720","https://en.wikipedia.org/wiki/James_Arthur","https://en.wikipedia.org/wiki/Middlesbrough,_North_Yorkshire","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Middlesbrough.","2026-12-15"
+"154","Daniel Caesar","Scarborough, Ontario , Canada","43.755830","-79.230830","https://en.wikipedia.org/wiki/Daniel_Caesar","https://en.wikipedia.org/wiki/Scarborough,_Ontario","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Scarborough, Ontario.","2026-12-15"
+"158","Duki","Almagro, Buenos Aires","","","https://en.wikipedia.org/wiki/Duki_(rapper)","https://en.wikipedia.org/wiki/Almagro,_Buenos_Aires","pendente","Birthplace confirmed as Almagro, Buenos Aires in the Duki (rapper) article; the neighborhood article has no decimal coordinates. Kept pending; no coordinates were inferred.","2026-12-15"
+"162","Marília Mendonça","Cristianópolis , Goiás, Brazil","-17.198890","-48.698060","https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a","https://en.wikipedia.org/wiki/Cristian%C3%B3polis","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Cristianópolis.","2026-12-15"
+"166","Polo G","Chicago , Illinois, U.S.","41.881940","-87.627780","https://en.wikipedia.org/wiki/Polo_G","https://en.wikipedia.org/wiki/Chicago","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Chicago.","2026-12-15"
+"170","Justin Quiles","Bridgeport, Connecticut , U.S.","41.186390","-73.195560","https://en.wikipedia.org/wiki/Justin_Quiles","https://en.wikipedia.org/wiki/Bridgeport,_Connecticut","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bridgeport, Connecticut.","2026-12-15"
+"174","Ne-Yo","Camden, Arkansas , U.S.","33.584440","-92.834170","https://en.wikipedia.org/wiki/Ne-Yo","https://en.wikipedia.org/wiki/Camden,_Arkansas","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Camden, Arkansas.","2026-12-15"
+"178","Joji","Osaka, Japan","34.69389","135.50222","https://en.wikipedia.org/wiki/George_Miller_(musician)","https://en.wikipedia.org/wiki/Osaka","confirmado","Born in Osaka; George Miller's page identifies him as the artist behind Joji. Decimal coordinates are from the Wikipedia page for Osaka.","2026-12-15"
+"182","Offset","Lawrenceville, Georgia, U.S.","33.95222","-83.99333","https://en.wikipedia.org/wiki/Offset_(rapper)","https://en.wikipedia.org/wiki/Lawrenceville,_Georgia","confirmado","Born in Lawrenceville according to the artist biography. Decimal coordinates are from the Wikipedia page for Lawrenceville.","2026-12-15"
+"186","Morat","Bogotá, Colombia","4.71111","-74.07222","https://en.wikipedia.org/wiki/Morat_(band)","https://en.wikipedia.org/wiki/Bogot%C3%A1","confirmado","The band's origin is confirmed as Bogotá. Decimal coordinates are from the Wikipedia page for Bogotá.","2026-12-15"
+"190","2Pac","East Harlem, Manhattan, New York City","40.79861","-73.94167","https://en.wikipedia.org/wiki/Tupac_Shakur","https://en.wikipedia.org/wiki/East_Harlem","confirmado","Born in East Harlem; the article confirms Tupac Shakur's identity as 2Pac. Decimal coordinates are from the Wikipedia page for East Harlem.","2026-12-15"
+"194","Camilo","Medellín, Colombia","6.23083","-75.59056","https://en.wikipedia.org/wiki/Camilo_(singer)","https://en.wikipedia.org/wiki/Medell%C3%ADn","confirmado","Born in Medellín according to the artist biography. Decimal coordinates are from the Wikipedia page for Medellín.","2026-12-15"
+"198","Bryson Tiller","Louisville, Kentucky , U.S.","38.256110","-85.751390","https://en.wikipedia.org/wiki/Bryson_Tiller","https://en.wikipedia.org/wiki/Louisville,_Kentucky","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Louisville, Kentucky.","2026-12-15"
+"202","Mariah Carey","Huntington, New York , US","40.860000","-73.352220","https://en.wikipedia.org/wiki/Mariah_Carey","https://en.wikipedia.org/wiki/Huntington,_New_York","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Huntington, New York.","2026-12-15"
+"206","Brent Faiyaz","Columbia, Maryland , U.S.","39.203610","-76.856940","https://en.wikipedia.org/wiki/Brent_Faiyaz","https://en.wikipedia.org/wiki/Columbia,_Maryland","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Columbia, Maryland.","2026-12-15"
+"210","mgk","Houston , Texas, U.S.","29.756670","-95.365280","https://en.wikipedia.org/wiki/Mgk","https://en.wikipedia.org/wiki/Houston","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Houston.","2026-12-15"
+"214","Cigarettes After Sex","El Paso, Texas , U.S.","31.759170","-106.488610","https://en.wikipedia.org/wiki/Cigarettes_After_Sex","https://en.wikipedia.org/wiki/El_Paso,_Texas","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page El Paso, Texas.","2026-12-15"
+"218","John Mayer","Bridgeport, Connecticut , U.S.","41.186390","-73.195560","https://en.wikipedia.org/wiki/John_Mayer","https://en.wikipedia.org/wiki/Bridgeport,_Connecticut","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bridgeport, Connecticut.","2026-12-15"
+"222","Logic","Rockville, Maryland, U.S.","39.08000","-77.14278","https://en.wikipedia.org/wiki/Logic_(rapper)","https://en.wikipedia.org/wiki/Rockville,_Maryland","confirmado","Born in Rockville according to the Wikipedia biography. Decimal coordinates are from the Wikipedia page for Rockville.","2026-12-15"
+"226","Enrique Iglesias","Madrid , Spain","40.416900","-3.703300","https://en.wikipedia.org/wiki/Enrique_Iglesias","https://en.wikipedia.org/wiki/Madrid","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Madrid.","2026-12-15"
+"230","5 Seconds of Summer","Sydney , New South Wales , Australia","-33.867780","151.210000","https://en.wikipedia.org/wiki/5_Seconds_of_Summer","https://en.wikipedia.org/wiki/Sydney,_New_South_Wales","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Sydney.","2026-12-15"
+"234","Ava Max","Milwaukee , Wisconsin , US","43.050000","-87.950000","https://en.wikipedia.org/wiki/Ava_Max","https://en.wikipedia.org/wiki/Milwaukee","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Milwaukee.","2026-12-15"
+"238","Anne-Marie","East Tilbury , Essex, England","51.465700","0.429400","https://en.wikipedia.org/wiki/Anne-Marie","https://en.wikipedia.org/wiki/East_Tilbury","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page East Tilbury.","2026-12-15"
+"130","Bebe Rexha","New York City, U.S.","40.712800","-74.006100","https://en.wikipedia.org/wiki/Bebe_Rexha","https://en.wikipedia.org/wiki/New_York_City,_U.S.","confirmado","Born field contains an unlinked place; confirmation needed. Coordinates taken from the Wikipedia page New York City.","2026-12-15"
+"242","Bryant Myers","Carolina , Puerto Rico","18.406110","-65.967220","https://en.wikipedia.org/wiki/Bryant_Myers","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Carolina, Puerto Rico.","2026-12-15"
+"126","Kodak Black","Pompano Beach, Florida , U.S.","26.234720","-80.125560","https://en.wikipedia.org/wiki/Kodak_Black","https://en.wikipedia.org/wiki/Pompano_Beach,_Florida","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Pompano Beach, Florida.","2026-12-15"
+"118","Don Omar","Santurce, San Juan, Puerto Rico","18.446670","-66.068890","https://en.wikipedia.org/wiki/Don_Omar","https://en.wikipedia.org/wiki/Santurce,_San_Juan,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Santurce, San Juan, Puerto Rico.","2026-12-15"
+"10","Rihanna","Saint Michael, Barbados","13.118060","-59.603060","https://en.wikipedia.org/wiki/Rihanna","https://en.wikipedia.org/wiki/Saint_Michael,_Barbados","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Saint Michael, Barbados.","2026-12-15"
+"14","Post Malone","Syracuse, New York , U.S.","43.046940","-76.144440","https://en.wikipedia.org/wiki/Post_Malone","https://en.wikipedia.org/wiki/Syracuse,_New_York","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Syracuse, New York.","2026-12-15"
+"18","Ozuna","San Juan, Puerto Rico","18.406390","-66.063890","https://en.wikipedia.org/wiki/Ozuna","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page San Juan, Puerto Rico.","2026-12-15"
+"22","Nicki Minaj","Port of Spain , Trinidad and Tobago","10.667000","-61.517000","https://en.wikipedia.org/wiki/Nicki_Minaj","https://en.wikipedia.org/wiki/Port_of_Spain","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Port of Spain.","2026-12-15"
+"26","Daddy Yankee","San Juan, Puerto Rico","18.406390","-66.063890","https://en.wikipedia.org/wiki/Daddy_Yankee","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page San Juan, Puerto Rico.","2026-12-15"
+"30","Imagine Dragons","Las Vegas, Nevada , U.S.","36.169170","-115.140560","https://en.wikipedia.org/wiki/Imagine_Dragons","https://en.wikipedia.org/wiki/Las_Vegas,_Nevada","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Las Vegas.","2026-12-15"
+"34","Arijit Singh","Jiaganj , West Bengal , India","24.230000","88.270000","https://en.wikipedia.org/wiki/Arijit_Singh","https://en.wikipedia.org/wiki/Jiaganj_Azimganj","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Jiaganj Azimganj.","2026-12-15"
+"38","Maroon 5","Los Angeles , California, U.S.","34.050000","-118.250000","https://en.wikipedia.org/wiki/Maroon_5","https://en.wikipedia.org/wiki/Los_Angeles,_California","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Los Angeles.","2026-12-15"
+"42","Feid","Medellín , Colombia","6.230830","-75.590560","https://en.wikipedia.org/wiki/Feid","https://en.wikipedia.org/wiki/Medell%C3%ADn","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Medellín.","2026-12-15"
+"46","Peso Pluma","Zapopan , Jalisco, Mexico","20.717000","-103.400000","https://en.wikipedia.org/wiki/Peso_Pluma","https://en.wikipedia.org/wiki/Zapopan","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Zapopan.","2026-12-15"
+"50","Doja Cat","Los Angeles , California, U.S.","34.050000","-118.250000","https://en.wikipedia.org/wiki/Doja_Cat","https://en.wikipedia.org/wiki/Los_Angeles","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Los Angeles.","2026-12-15"
+"54","Farruko","Bayamón, Puerto Rico","18.380000","-66.163330","https://en.wikipedia.org/wiki/Farruko","https://en.wikipedia.org/wiki/Bayam%C3%B3n,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bayamón, Puerto Rico.","2026-12-15"
+"58","Sam Smith","London , England","51.507220","-0.127500","https://en.wikipedia.org/wiki/Sam_Smith","https://en.wikipedia.org/wiki/London","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page London.","2026-12-15"
+"62","Adele","London, England","51.507220","-0.127500","https://en.wikipedia.org/wiki/Adele","https://en.wikipedia.org/wiki/London,_England","confirmado","Born field contains an unlinked place; confirmation needed. Coordinates taken from the Wikipedia page London.","2026-12-15"
+"66","Arctic Monkeys","Sheffield , England","53.380830","-1.470280","https://en.wikipedia.org/wiki/Arctic_Monkeys","https://en.wikipedia.org/wiki/Sheffield","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Sheffield.","2026-12-15"
+"70","Selena Gomez","Grand Prairie, Texas , US","32.715280","-96.966110","https://en.wikipedia.org/wiki/Selena_Gomez","https://en.wikipedia.org/wiki/Grand_Prairie,_Texas","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Grand Prairie, Texas.","2026-12-15"
+"74","Nicky Jam","Lawrence, Massachusetts , U.S.","42.706940","-71.163610","https://en.wikipedia.org/wiki/Nicky_Jam","https://en.wikipedia.org/wiki/Lawrence,_Massachusetts","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Lawrence, Massachusetts.","2026-12-15"
+"78","Michael Jackson","Gary, Indiana , US","41.590560","-87.346940","https://en.wikipedia.org/wiki/Michael_Jackson","https://en.wikipedia.org/wiki/Gary,_Indiana","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Gary, Indiana.","2026-12-15"
+"82","JAŸ-Z","New York City, U.S.","40.712800","-74.006100","https://en.wikipedia.org/wiki/JA%C5%B8-Z","https://en.wikipedia.org/wiki/New_York_City,_U.S.","confirmado","Born field contains an unlinked place; confirmation needed. Coordinates taken from the Wikipedia page New York City.","2026-12-15"
+"86","Marshmello","Philadelphia , Pennsylvania, U.S.","39.952800","-75.163600","https://en.wikipedia.org/wiki/Marshmello","https://en.wikipedia.org/wiki/Philadelphia","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Philadelphia.","2026-12-15"
+"90","Arcángel","New York City , New York, U.S.","40.712800","-74.006100","https://en.wikipedia.org/wiki/Arc%C3%A1ngel","https://en.wikipedia.org/wiki/New_York_City","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page New York City.","2026-12-15"
+"94","OneRepublic","Colorado Springs, Colorado , U.S.","38.857780","-104.605830","https://en.wikipedia.org/wiki/OneRepublic","https://en.wikipedia.org/wiki/Colorado_Springs,_Colorado","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Colorado Springs, Colorado.","2026-12-15"
+"98","Romeo Santos","New York City","40.712800","-74.006100","https://en.wikipedia.org/wiki/Romeo_Santos","https://en.wikipedia.org/wiki/New_York_City","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page New York City.","2026-12-15"
+"102","Mac Miller","Pittsburgh , Pennsylvania, U.S.","40.439720","-79.976390","https://en.wikipedia.org/wiki/Mac_Miller","https://en.wikipedia.org/wiki/Pittsburgh","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Pittsburgh.","2026-12-15"
+"106","Kygo","Singapore","1.283000","103.833000","https://en.wikipedia.org/wiki/Kygo","https://en.wikipedia.org/wiki/Singapore","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Singapore.","2026-12-15"
+"110","Henrique & Juliano","Palmeirópolis, Tocantins, Brazil","-13.06700","-48.36700","https://en.wikipedia.org/wiki/Henrique_%26_Juliano","https://en.wikipedia.org/wiki/Palmeir%C3%B3polis","confirmado","The duo's origin is confirmed as Palmeirópolis. Decimal coordinates are from the Wikipedia page for Palmeirópolis.","2026-12-15"
+"114","Trippie Redd","Canton, Ohio , U.S.","40.798610","-81.375000","https://en.wikipedia.org/wiki/Trippie_Redd","https://en.wikipedia.org/wiki/Canton,_Ohio","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Canton, Ohio.","2026-12-15"
+"122","Tiësto","Breda , North Brabant , Netherlands","51.588890","4.775830","https://en.wikipedia.org/wiki/Ti%C3%ABsto","https://en.wikipedia.org/wiki/Breda","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Breda.","2026-12-15"
+"246","Amitabh Bhattacharya","Lucknow , Uttar Pradesh , India","26.850000","80.950000","https://en.wikipedia.org/wiki/Amitabh_Bhattacharya","https://en.wikipedia.org/wiki/Lucknow","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Lucknow.","2026-12-15"
+"250","Madonna","Bay City, Michigan , US","43.595000","-83.888610","https://en.wikipedia.org/wiki/Madonna","https://en.wikipedia.org/wiki/Bay_City,_Michigan","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bay City, Michigan.","2026-12-15"
+"254","Lil Tecca","New York City , U.S.","40.712800","-74.006100","https://en.wikipedia.org/wiki/Lil_Tecca","https://en.wikipedia.org/wiki/New_York_City","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page New York City.","2026-12-15"
+"386","Jack Johnson","Galveston, Texas , U.S.","29.301390","-94.795000","https://en.wikipedia.org/wiki/Jack_Johnson","https://en.wikipedia.org/wiki/Galveston,_Texas","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Galveston, Texas.","2026-12-15"
+"390","Backstreet Boys","Orlando, Florida , U.S.","28.542220","-81.379170","https://en.wikipedia.org/wiki/Backstreet_Boys","https://en.wikipedia.org/wiki/Orlando,_Florida","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Orlando, Florida.","2026-12-15"
+"394","GIMS","Kinshasa , DR Congo","-4.321940","15.311940","https://en.wikipedia.org/wiki/GIMS","https://en.wikipedia.org/wiki/Kinshasa","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Kinshasa.","2026-12-15"
+"398","Juicy J","Memphis, Tennessee , U.S.","35.146110","-90.051940","https://en.wikipedia.org/wiki/Juicy_J","https://en.wikipedia.org/wiki/Memphis,_Tennessee","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Memphis, Tennessee.","2026-12-15"
+"402","Bonez MC","Hamburg , West Germany","53.550000","10.000000","https://en.wikipedia.org/wiki/Bonez_MC","https://en.wikipedia.org/wiki/Hamburg","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Hamburg.","2026-12-15"
+"406","felix jaehn","Hamburg, Germany","53.55000","10.00000","https://en.wikipedia.org/wiki/Felix_Jaehn","https://en.wikipedia.org/wiki/Hamburg","confirmado","Born in Hamburg; the direct article title and capitalization were corrected. Decimal coordinates are from the Wikipedia page for Hamburg.","2026-12-15"
+"410","Noriel","Hato Rey , Puerto Rico","18.423500","-66.057600","https://en.wikipedia.org/wiki/Noriel","https://en.wikipedia.org/wiki/Hato_Rey","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Hato Rey.","2026-12-15"
+"414","Bee Gees","","","","https://en.wikipedia.org/wiki/Bee_Gees","","pendente","No Origin/Location field was found for the band.","2026-12-15"
+"418","Vance Joy","Melbourne , Victoria, Australia","-37.814170","144.963060","https://en.wikipedia.org/wiki/Vance_Joy","https://en.wikipedia.org/wiki/Melbourne","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Melbourne.","2026-12-15"
+"422","Russ","Secaucus, New Jersey, U.S.","40.781958","-74.067649","https://en.wikipedia.org/wiki/Russ_(rapper)","https://en.wikipedia.org/wiki/Secaucus,_New_Jersey","confirmado","Born in Secaucus according to the rapper's biography; the correct article is Russ (rapper). Decimal coordinates are from the Wikipedia page for Secaucus.","2026-12-15"
+"426","Eagles","Los Angeles, California, U.S.","34.05000","-118.25000","https://en.wikipedia.org/wiki/Eagles_(band)","https://en.wikipedia.org/wiki/Los_Angeles","confirmado","The band's origin is confirmed as Los Angeles. Decimal coordinates are from the Wikipedia page for Los Angeles.","2026-12-15"
+"430","Atif Aslam","Wazirabad , Punjab , Pakistan","32.435280","74.114170","https://en.wikipedia.org/wiki/Atif_Aslam","https://en.wikipedia.org/wiki/Wazirabad","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Wazirabad.","2026-12-15"
+"434","NewJeans","Seoul , South Korea","37.560000","126.990000","https://en.wikipedia.org/wiki/NewJeans","https://en.wikipedia.org/wiki/Seoul","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Seoul.","2026-12-15"
+"438","Rex Orange County","","","","https://en.wikipedia.org/wiki/Rex_Orange_County","","pendente","Born field has no recognized place markup.","2026-12-15"
+"442","Brytiago","Carolina, Puerto Rico","18.406110","-65.967220","https://en.wikipedia.org/wiki/Brytiago","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Carolina, Puerto Rico.","2026-12-15"
+"446","Mumford & Sons","London , England","51.507220","-0.127500","https://en.wikipedia.org/wiki/Mumford_%26_Sons","https://en.wikipedia.org/wiki/London","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page London.","2026-12-15"
+"450","Ryan Castro","Bello, Antioquia , Colombia","6.333000","-75.567000","https://en.wikipedia.org/wiki/Ryan_Castro","https://en.wikipedia.org/wiki/Bello,_Antioquia","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bello, Antioquia.","2026-12-15"
+"454","H.E.R.","Vallejo, California , U.S.","38.113060","-122.235830","https://en.wikipedia.org/wiki/H.E.R.","https://en.wikipedia.org/wiki/Vallejo,_California","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Vallejo, California.","2026-12-15"
+"458","Karan Aujla","Ludhiana district , Punjab , India","30.883000","75.850000","https://en.wikipedia.org/wiki/Karan_Aujla","https://en.wikipedia.org/wiki/Ludhiana_district","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Ludhiana district.","2026-12-15"
+"462","Dominic Fike","Naples, Florida , U.S.","26.136110","-81.794440","https://en.wikipedia.org/wiki/Dominic_Fike","https://en.wikipedia.org/wiki/Naples,_Florida","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Naples, Florida.","2026-12-15"
+"466","B.o.B","Winston-Salem, North Carolina , U.S.","36.102780","-80.260830","https://en.wikipedia.org/wiki/B.o.B","https://en.wikipedia.org/wiki/Winston-Salem,_North_Carolina","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Winston-Salem, North Carolina.","2026-12-15"
+"470","Maiara & Maraisa","São José dos Quatro Marcos , Mato Grosso , Brazil","","","https://en.wikipedia.org/wiki/Maiara_%26_Maraisa","https://en.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_dos_Quatro_Marcos,_Mato_Grosso","pendente","Origin field contains unlinked text; place needs confirmation. The place page failed to load (HTTPError).","2026-12-15"
+"474","Macklemore & Ryan Lewis","Seattle, Washington , U.S.","47.603890","-122.330000","https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis","https://en.wikipedia.org/wiki/Seattle,_Washington","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Seattle.","2026-12-15"
+"478","Kane Brown","Chattanooga, Tennessee , U.S.","35.045830","-85.309440","https://en.wikipedia.org/wiki/Kane_Brown","https://en.wikipedia.org/wiki/Chattanooga,_Tennessee","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Chattanooga, Tennessee.","2026-12-15"
+"482","Moneybagg Yo","Memphis, Tennessee , U.S.","35.146110","-90.051940","https://en.wikipedia.org/wiki/Moneybagg_Yo","https://en.wikipedia.org/wiki/Memphis,_Tennessee","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Memphis, Tennessee.","2026-12-15"
+"486","Calum Scott","Beverley , East Riding of Yorkshire, England","53.843610","-0.430000","https://en.wikipedia.org/wiki/Calum_Scott","https://en.wikipedia.org/wiki/Beverley","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Beverley.","2026-12-15"
+"490","JID","Atlanta , Georgia, U.S.","33.748890","-84.390000","https://en.wikipedia.org/wiki/JID","https://en.wikipedia.org/wiki/Atlanta","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Atlanta.","2026-12-15"
+"382","Glass Animals","Oxford , England","51.751940","-1.257780","https://en.wikipedia.org/wiki/Glass_Animals","https://en.wikipedia.org/wiki/Oxford","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Oxford.","2026-12-15"
+"378","Lost Frequencies","Brussels , Belgium","50.846670","4.352500","https://en.wikipedia.org/wiki/Lost_Frequencies","https://en.wikipedia.org/wiki/City_of_Brussels","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page City of Brussels.","2026-12-15"
+"374","TV Girl","San Diego , California, U.S.","32.715000","-117.162500","https://en.wikipedia.org/wiki/TV_Girl","https://en.wikipedia.org/wiki/San_Diego,_California","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page San Diego.","2026-12-15"
+"370","Whitney Houston","Newark, New Jersey , U.S.","40.735600","-74.172200","https://en.wikipedia.org/wiki/Whitney_Houston","https://en.wikipedia.org/wiki/Newark,_New_Jersey","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Newark, New Jersey.","2026-12-15"
+"258","French Montana","Casablanca , Morocco","33.533000","-7.583000","https://en.wikipedia.org/wiki/French_Montana","https://en.wikipedia.org/wiki/Casablanca","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Casablanca.","2026-12-15"
+"262","Cris MJ","La Serena , Chile","-29.900000","-71.250000","https://en.wikipedia.org/wiki/Cris_MJ","https://en.wikipedia.org/wiki/La_Serena,_Chile","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page La Serena, Chile.","2026-12-15"
+"266","Ninho","Paris , France","48.856700","2.352200","https://en.wikipedia.org/wiki/Ninho","https://en.wikipedia.org/wiki/Paris","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Paris.","2026-12-15"
+"270","Jung Kook","Busan , South Korea","35.180000","129.075000","https://en.wikipedia.org/wiki/Jung_Kook","https://en.wikipedia.org/wiki/Busan","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Busan.","2026-12-15"
+"274","Oasis","Manchester, England","53.47944","-2.24528","https://en.wikipedia.org/wiki/Oasis_(band)","https://en.wikipedia.org/wiki/Manchester","confirmado","The band's origin is confirmed as Manchester. Decimal coordinates are from the Wikipedia page for Manchester.","2026-12-15"
+"278","Little Mix","London, England","51.507220","-0.127500","https://en.wikipedia.org/wiki/Little_Mix","https://en.wikipedia.org/wiki/London","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page London.","2026-12-15"
+"282","Tainy","San Juan, Puerto Rico","18.406390","-66.063890","https://en.wikipedia.org/wiki/Tainy","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page San Juan, Puerto Rico.","2026-12-15"
+"286","Chencho Corleone","Guayama , Puerto Rico","17.974170","-66.110000","https://en.wikipedia.org/wiki/Chencho_Corleone","https://en.wikipedia.org/wiki/Guayama,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Guayama, Puerto Rico.","2026-12-15"
+"290","blink-182","Poway, California , U.S.","32.970000","-117.038610","https://en.wikipedia.org/wiki/Blink-182","https://en.wikipedia.org/wiki/Poway,_California","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Poway, California.","2026-12-15"
+"294","Clean Bandit","Cambridge , England","52.205000","0.122500","https://en.wikipedia.org/wiki/Clean_Bandit","https://en.wikipedia.org/wiki/Cambridge","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Cambridge.","2026-12-15"
+"298","Foo Fighters","Seattle , Washington, U.S.","47.603890","-122.330000","https://en.wikipedia.org/wiki/Foo_Fighters","https://en.wikipedia.org/wiki/Seattle,_Washington","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Seattle.","2026-12-15"
+"302","Steve Lacy","Compton, California , U.S.","33.896670","-118.225000","https://en.wikipedia.org/wiki/Steve_Lacy","https://en.wikipedia.org/wiki/Compton,_California","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Compton, California.","2026-12-15"
+"306","Ludacris","Champaign, Illinois , U.S.","40.116400","-88.243600","https://en.wikipedia.org/wiki/Ludacris","https://en.wikipedia.org/wiki/Champaign,_Illinois","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Champaign, Illinois.","2026-12-15"
+"6","Travis Scott","Houston , Texas, U.S.","29.756670","-95.365280","https://en.wikipedia.org/wiki/Travis_Scott","https://en.wikipedia.org/wiki/Houston","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Houston.","2026-12-15"
+"310","My Chemical Romance","New Jersey , U.S.","40.000000","-74.500000","https://en.wikipedia.org/wiki/My_Chemical_Romance","https://en.wikipedia.org/wiki/New_Jersey","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page New Jersey.","2026-12-15"
+"318","Bring Me The Horizon","Sheffield , South Yorkshire , England","53.380830","-1.470280","https://en.wikipedia.org/wiki/Bring_Me_The_Horizon","https://en.wikipedia.org/wiki/Sheffield,_South_Yorkshire","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Sheffield.","2026-12-15"
+"322","Benson Boone","Monroe, Washington , U.S.","47.857780","-121.988330","https://en.wikipedia.org/wiki/Benson_Boone","https://en.wikipedia.org/wiki/Monroe,_Washington","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Monroe, Washington.","2026-12-15"
+"326","Maná","Guadalajara , Jalisco , Mexico","20.676670","-103.347500","https://en.wikipedia.org/wiki/Man%C3%A1","https://en.wikipedia.org/wiki/Guadalajara,_Jalisco","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Guadalajara.","2026-12-15"
+"330","Luis Fonsi","San Juan , Puerto Rico","18.406390","-66.063890","https://en.wikipedia.org/wiki/Luis_Fonsi","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page San Juan, Puerto Rico.","2026-12-15"
+"334","Timbaland","Norfolk, Virginia , U.S.","36.846940","-76.285280","https://en.wikipedia.org/wiki/Timbaland","https://en.wikipedia.org/wiki/Norfolk,_Virginia","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Norfolk, Virginia.","2026-12-15"
+"338","Anderson .Paak","Oxnard, California , U.S.","34.191390","-119.182500","https://en.wikipedia.org/wiki/Anderson_.Paak","https://en.wikipedia.org/wiki/Oxnard,_California","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Oxnard, California.","2026-12-15"
+"342","Bastille","London, England","51.50722","-0.12750","https://en.wikipedia.org/wiki/Bastille_(band)","https://en.wikipedia.org/wiki/London","confirmado","The band's origin is confirmed as London. Decimal coordinates are from the Wikipedia page for London.","2026-12-15"
+"346","Alejandro Sanz","Madrid , Spain","40.416900","-3.703300","https://en.wikipedia.org/wiki/Alejandro_Sanz","https://en.wikipedia.org/wiki/Madrid","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Madrid.","2026-12-15"
+"350","Luke Bryan","Edison, Georgia , U.S.","31.560830","-84.738060","https://en.wikipedia.org/wiki/Luke_Bryan","https://en.wikipedia.org/wiki/Edison,_Georgia","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Edison, Georgia.","2026-12-15"
+"354","Juanes","Medellín , Colombia","6.230830","-75.590560","https://en.wikipedia.org/wiki/Juanes","https://en.wikipedia.org/wiki/Medell%C3%ADn","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Medellín.","2026-12-15"
+"358","Gabito Ballesteros","Cumpas , Sonora , Mexico","","","https://en.wikipedia.org/wiki/Gabito_Ballesteros","https://en.wikipedia.org/wiki/Cumpas","pendente","Born field; linked birth place. The Cumpas article did not expose decimal coordinates; manual confirmation is needed.","2026-12-15"
+"362","NATTI NATASHA","Santiago de los Caballeros, Dominican Republic","19.45722","-70.68889","https://en.wikipedia.org/wiki/Natti_Natasha","https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros","confirmado","Born in Santiago de los Caballeros, as confirmed by the article. Decimal coordinates are from the city article.","2026-12-15"
+"366","Hans Zimmer","Frankfurt , West Germany","50.110560","8.682220","https://en.wikipedia.org/wiki/Hans_Zimmer","https://en.wikipedia.org/wiki/Frankfurt","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Frankfurt.","2026-12-15"
+"314","La Arrolladora Banda El Limón De Rene Camacho","Mazatlán, Sinaloa, Mexico","23.21700","-106.41700","https://en.wikipedia.org/wiki/La_Arrolladora_Banda_El_Lim%C3%B3n","https://en.wikipedia.org/wiki/Mazatl%C3%A1n","confirmado","The article identifies the band as originating in Mazatlán, Sinaloa. Decimal coordinates are from the Wikipedia page for Mazatlán.","2026-12-15"
+"2","Bad Bunny","Bayamón, Puerto Rico","18.380000","-66.163330","https://en.wikipedia.org/wiki/Bad_Bunny","https://en.wikipedia.org/wiki/Bayam%C3%B3n,_Puerto_Rico","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Bayamón, Puerto Rico.","2026-12-15"
+"499","Omar Courtz","","","","","","pendente","",""
+"495","The Cure","","","","","","pendente","",""
+"135","AC/DC","","","","","","pendente","",""
+"139","A Boogie Wit da Hoodie","","","","","","pendente","",""
+"143","Radiohead","","","","","","pendente","",""
+"147","Nirvana","","","","","","pendente","",""
+"151","Tory Lanez","","","","","","pendente","",""
+"155","Black Eyed Peas","","","","","","pendente","",""
+"159","Bizarrap","","","","","","pendente","",""
+"163","Anitta","","","","","","pendente","",""
+"167","A.R. Rahman","","","","","","pendente","",""
+"171","Bob Marley & The Wailers","","","","","","pendente","",""
+"175","Gucci Mane","","","","","","pendente","",""
+"179","Fall Out Boy","","","","","","pendente","",""
+"183","Panic! At The Disco","","","","","","pendente","",""
+"187","Zara Larsson","","","","","","pendente","",""
+"191","Gorillaz","","","","","","pendente","",""
+"195","Lenny Tavárez","","","","","","pendente","",""
+"199","Rels B","","","","","","pendente","",""
+"203","Noah Kahan","","","","","","pendente","",""
+"207","Martin Garrix","","","","","","pendente","",""
+"211","Wisin & Yandel","","","","","","pendente","",""
+"215","Childish Gambino","","","","","","pendente","",""
+"219","Miguel","","","","","","pendente","",""
+"223","ABBA","","","","","","pendente","",""
+"227","Lil Yachty","","","","","","pendente","",""
+"231","Jack Harlow","","","","","","pendente","",""
+"235","ZAYN","","","","","","pendente","",""
+"239","The Rolling Stones","","","","","","pendente","",""
+"131","Daft Punk","","","","","","pendente","",""
+"127","Jason Derulo","","","","","","pendente","",""
+"123","Sean Paul","","","","","","pendente","",""
+"119","USHER","","","","","","pendente","",""
+"7","Kanye West","Atlanta, Estados Unidos","33.74889","-84.39","https://en.wikipedia.org/wiki/Kanye_West","https://en.wikipedia.org/wiki/Atlanta","confirmado","Atlanta é a localização principal no artigo. Uma nota refere Douglasville como alternativa.",""
+"11","Billie Eilish","Los Angeles, Estados Unidos","34.05","-118.25","https://en.wikipedia.org/wiki/Billie_Eilish","https://en.wikipedia.org/wiki/Los_Angeles","confirmado","",""
+"15","J Balvin","Medellín, Colômbia","6.23083","-75.59056","https://en.wikipedia.org/wiki/J_Balvin","https://en.wikipedia.org/wiki/Medell%C3%ADn","confirmado","",""
+"19","Coldplay","Londres, Reino Unido","51.50722","-0.1275","https://en.wikipedia.org/wiki/Coldplay","https://en.wikipedia.org/wiki/London","confirmado","Local de formação.",""
+"23","Lana Del Rey","Manhattan, Estados Unidos","40.7127","-74.0059","https://en.wikipedia.org/wiki/Lana_Del_Rey","https://en.wikipedia.org/wiki/Manhattan","confirmado","",""
+"27","Rauw Alejandro","San Juan, Porto Rico","18.40639","-66.06389","https://en.wikipedia.org/wiki/Rauw_Alejandro","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico","confirmado","",""
+"31","Lil Wayne","Nova Orleães, Estados Unidos","29.9761","-90.0783","https://en.wikipedia.org/wiki/Lil_Wayne","https://en.wikipedia.org/wiki/New_Orleans","confirmado","",""
+"35","Lady Gaga","Manhattan, Estados Unidos","40.7127","-74.0059","https://en.wikipedia.org/wiki/Lady_Gaga","https://en.wikipedia.org/wiki/Manhattan","confirmado","",""
+"39","Khalid","Fort Stewart, Estados Unidos","31.88","-81.6075","https://en.wikipedia.org/wiki/Khalid_(American_singer)","https://en.wikipedia.org/wiki/Fort_Stewart","confirmado","",""
+"43","Calvin Harris","Dumfries, Reino Unido","55.07","-3.603","https://en.wikipedia.org/wiki/Calvin_Harris","https://en.wikipedia.org/wiki/Dumfries","confirmado","",""
+"47","J. Cole","Frankfurt, Alemanha","50.11056","8.68222","https://en.wikipedia.org/wiki/J._Cole","https://en.wikipedia.org/wiki/Frankfurt","confirmado","",""
+"51","Shakira","Barranquilla, Colômbia","10.98333","-74.80194","https://en.wikipedia.org/wiki/Shakira","https://en.wikipedia.org/wiki/Barranquilla","confirmado","",""
+"55","Shawn Mendes","Toronto, Canadá","43.6525","-79.38167","https://en.wikipedia.org/wiki/Shawn_Mendes","https://en.wikipedia.org/wiki/Toronto","confirmado","",""
+"243","Gusttavo Lima","","","","","","pendente","",""
+"59","One Direction","Londres, Reino Unido","51.50722","-0.1275","https://en.wikipedia.org/wiki/One_Direction","https://en.wikipedia.org/wiki/London","confirmado","Local de formação.",""
+"67","Fuerza Regida","","","","","","pendente","",""
+"71","Ty Dolla $ign","","","","","","pendente","",""
+"75","Playboi Carti","","","","","","pendente","",""
+"79","Sabrina Carpenter","","","","","","pendente","",""
+"83","A$AP Rocky","","","","","","pendente","",""
+"87","Cardi B","","","","","","pendente","",""
+"91","Red Hot Chili Peppers","","","","","","pendente","",""
+"95","Avicii","","","","","","pendente","",""
+"99","50 Cent","","","","","","pendente","",""
+"103","DaBaby","","","","","","pendente","",""
+"107","Sech","","","","","","pendente","",""
+"111","Luke Combs","","","","","","pendente","",""
+"115","Tate McRae","","","","","","pendente","",""
+"63","Pritam","","","","","","pendente","",""
+"494","Jason Mraz","Mechanicsville, Virginia , U.S.","37.603890","-77.372220","https://en.wikipedia.org/wiki/Jason_Mraz","https://en.wikipedia.org/wiki/Mechanicsville,_Virginia","confirmado","Born field; linked birth place. Coordinates taken from the Wikipedia page Mechanicsville, Virginia.","2026-12-15"
+"247","Alicia Keys","","","","","","pendente","",""
+"255","Lorde","","","","","","pendente","",""
+"387","SEVENTEEN","","","","","","pendente","",""
+"391","Jimin","","","","","","pendente","",""
+"395","Calibre 50","","","","","","pendente","",""
+"399","Mark Ronson","","","","","","pendente","",""
+"403","Bibi Blocksberg","","","","","","pendente","",""
+"407","Niall Horan","","","","","","pendente","",""
+"411","Vicente Fernández","","","","","","pendente","",""
+"415","Udit Narayan","","","","","","pendente","",""
+"419","Bon Iver","","","","","","pendente","",""
+"423","Rae Sremmurd","","","","","","pendente","",""
+"427","The Police","","","","","","pendente","",""
+"431","Ovy On The Drums","","","","","","pendente","",""
+"435","Avenged Sevenfold","","","","","","pendente","",""
+"439","ScHoolboy Q","","","","","","pendente","",""
+"443","Alesso","","","","","","pendente","",""
+"447","Kumaar","","","","","","pendente","",""
+"451","Nelly Furtado","","","","","","pendente","",""
+"455","Rita Ora","","","","","","pendente","",""
+"459","Céline Dion","","","","","","pendente","",""
+"463","Ana Castela","","","","","","pendente","",""
+"467","Jason Aldean","","","","","","pendente","",""
+"471","Mc IG","","","","","","pendente","",""
+"475","Thomas Rhett","","","","","","pendente","",""
+"479","Laufey","","","","","","pendente","",""
+"483","Magenta","","","","","","pendente","",""
+"487","TOMORROW X TOGETHER","","","","","","pendente","",""
+"491","YNW Melly","","","","","","pendente","",""
+"383","Sachin-Jigar","","","","","","pendente","",""
+"379","Kings of Leon","","","","","","pendente","",""
+"375","Tanishk Bagchi","","","","","","pendente","",""
+"371","Tove Lo","","","","","","pendente","",""
+"259","Melanie Martinez","","","","","","pendente","",""
+"263","Zedd","","","","","","pendente","",""
+"267","blackbear","","","","","","pendente","",""
+"271","Skrillex","","","","","","pendente","",""
+"275","Christina Aguilera","","","","","","pendente","",""
+"279","Beéle","","","","","","pendente","",""
+"283","Zé Neto & Cristiano","","","","","","pendente","",""
+"287","Darell","","","","","","pendente","",""
+"291","Summer Walker","","","","","","pendente","",""
+"295","David Bowie","","","","","","pendente","",""
+"299","The 1975","","","","","","pendente","",""
+"303","De La Ghetto","","","","","","pendente","",""
+"307","Burna Boy","","","","","","pendente","",""
+"251","Reik","","","","","","pendente","",""
+"311","Alessia Cara","","","","","","pendente","",""
+"319","Central Cee","","","","","","pendente","",""
+"323","Dalex","","","","","","pendente","",""
+"327","Led Zeppelin","","","","","","pendente","",""
+"331","RAYE","","","","","","pendente","",""
+"335","Jeremih","","","","","","pendente","",""
+"339","Chase Atlantic","","","","","","pendente","",""
+"343","Sfera Ebbasta","","","","","","pendente","",""
+"347","Lil Tjay","","","","","","pendente","",""
+"351","Muse","","","","","","pendente","",""
+"355","Jennifer Lopez","","","","","","pendente","",""
+"359","El Alfa","","","","","","pendente","",""
+"363","Bruce Springsteen","","","","","","pendente","",""
+"367","Julia Michaels","","","","","","pendente","",""
+"315","Yeat","","","","","","pendente","",""
+"498","Korn","Bakersfield, California , U.S.","35.373300","-119.018900","https://en.wikipedia.org/wiki/Korn","https://en.wikipedia.org/wiki/Bakersfield,_California","confirmado","Origin field contains unlinked text; place needs confirmation. Coordinates taken from the Wikipedia page Bakersfield, California.","2026-12-15"
