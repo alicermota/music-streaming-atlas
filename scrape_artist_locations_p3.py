@@ -9,6 +9,12 @@ BASE = Path(__file__).resolve().parent
 STREAMS = BASE / 'artist_streams.csv'
 OUTPUT = BASE / 'artist_locations_p3.csv'
 MAIN = 'https://en.wikipedia.org/wiki/Main_Page'
+
+# Some unqualified Wikipedia titles resolve to a different person.
+ARTIST_ARTICLE_OVERRIDES = {
+    '82': 'Jay-Z',
+    '386': 'Jack_Johnson_(musician)',
+}
 USER_AGENT = 'PDS-Music-Streaming-Atlas/1.0 (course project; respectful low-rate requests)'
 DELAY = 1.0
 session = requests.Session()
@@ -60,6 +66,18 @@ def row_by_labels(infobox, wanted):
             return th.get_text(' ', strip=True), td
     return None, None
 
+def is_music_article(soup):
+    infobox = soup.select_one('table.infobox')
+    if infobox is None:
+        return False
+    _, genres = row_by_labels(infobox, {'genre', 'genres'})
+    _, occupations = row_by_labels(infobox, {'occupation', 'occupations'})
+    role_text = norm(occupations.get_text(' ', strip=True)) if occupations else ''
+    music_roles = ('musician', 'singer', 'songwriter', 'rapper', 'record producer',
+                   'composer', 'disc jockey', 'vocalist', 'instrumentalist')
+    return genres is not None or any(role in role_text for role in music_roles)
+
+
 def origin_from_page(soup, artist_type):
     infobox = soup.select_one('table.infobox')
     if infobox is None:
@@ -98,7 +116,7 @@ def absolute_wiki_url(href_or_title):
     return title_url(str(href_or_title))
 
 def coordinates_from_page(soup):
-    geo = soup.select_one('#coordinates .geo, .infobox .geo, span.geo')
+    geo = soup.select_one('#coordinates .geo, .infobox .geo')
     if geo is None:
         return None, None
     parts = [x.strip() for x in geo.get_text(' ', strip=True).replace(',', ';').split(';')]
@@ -115,7 +133,7 @@ def coordinates_from_page(soup):
 def get_artist_record(artist):
     artist_id = str(int(float(artist['Artist ID'])))
     name = artist['Artist Name'].strip()
-    artist_url = title_url(name)
+    artist_url = title_url(ARTIST_ARTICLE_OVERRIDES.get(artist_id, name))
     row = {
         'Artist ID': artist_id, 'Artist Name': name, 'Local': '', 'Data recolha': time.strftime('%Y-%m-%d'),
         'Latitude': '', 'Longitude': '', 'Artigo Wikipédia': '',
@@ -133,9 +151,11 @@ def get_artist_record(artist):
     article = BeautifulSoup(article_response.text, 'html.parser')
     heading = article.select_one('#firstHeading')
     page_title = clean_text(heading)
-    if not page_title or (norm(name) not in norm(page_title) and norm(page_title) not in norm(name)):
+    title_identity = norm(re.sub(r'\s*\([^)]*\)\s*$', '', page_title))
+    expected_identity = norm(ARTIST_ARTICLE_OVERRIDES.get(artist_id, name).split('_(musician)')[0])
+    if not title_identity or title_identity != expected_identity or not is_music_article(article):
         row['Artigo Wikipédia'] = article_response.url
-        row['Nota'] = f'Resolved page title "{page_title}" cannot be safely matched to the CSV artist name.'
+        row['Nota'] = f'Resolved page "{page_title}" needs manual artist identity verification.'
         return row
     location, place_ref, note = origin_from_page(article, artist.get('Artist Type',''))
     row['Artigo Wikipédia'] = article_response.url
@@ -145,6 +165,9 @@ def get_artist_record(artist):
     place_url = absolute_wiki_url(place_ref)
     row['Local'] = location
     row['Local Wikipédia'] = place_url
+    if not place_ref.startswith('/wiki/'):
+        row['Nota'] = note
+        return row
     try:
         place_response = fetch(place_url)
     except Exception as e:
