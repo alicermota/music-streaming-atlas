@@ -31,7 +31,7 @@ h2{font-size:17px;letter-spacing:-.02em}
 .metric{padding:11px 14px}
 .metric span{display:block;color:var(--muted);font-size:12px}
 .metric strong{font-size:23px;line-height:1.15;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.filters{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(4,minmax(110px,1fr)) auto auto;gap:10px;align-items:end;padding:12px;margin-bottom:14px}
+.filters{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(5,minmax(105px,1fr)) auto auto;gap:10px;align-items:end;padding:12px;margin-bottom:14px}
 label{display:grid;gap:4px;color:var(--muted);font-size:12px}
 input[type=search],select,.secondary{padding:8px 10px;border:1px solid var(--line);background:#121927;border-radius:7px;min-width:0;width:100%}
 .secondary{width:auto;color:var(--ink)}
@@ -78,7 +78,12 @@ tr.active{background:#233248}
 .sources{display:grid;gap:5px;margin-top:13px;font-size:12px}
 .prose{padding:15px;display:grid;gap:11px;color:var(--muted);max-width:90ch}
 .prose strong{color:var(--ink)}
+.row-select,.place-pick{background:none;border:0;padding:0;color:var(--ink);font-weight:650;text-align:left;cursor:pointer}
+.place-pick{text-decoration:underline;text-underline-offset:3px}
+.row-select:focus-visible,.place-pick:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid #62e1ac;outline-offset:3px}
+th,.tag{font-size:12px}
 [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
 @media(max-width:1200px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.layout{grid-template-columns:1fr}#panel{position:static}.two{grid-template-columns:1fr}}
 @media(max-width:820px){.app{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:12px 16px}nav{display:flex;flex-wrap:wrap;margin-top:10px}main{padding:16px 12px}.metrics,.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.chart,.chart.tall{height:330px}}
 </style>
@@ -97,7 +102,7 @@ tr.active{background:#233248}
   </nav>
 </aside>
 <main>
-<h1 id="title"></h1>
+<h1 id="title" tabindex="-1"></h1>
 <p class="subtitle" id="subtitle"></p>
 
 <section class="metrics" aria-label="Summary of the artists shown">
@@ -113,6 +118,7 @@ tr.active{background:#233248}
   <label>Archetype<select id="f-arch"><option value="">All archetypes</option></select></label>
   <label>Region<select id="f-region"><option value="">All regions</option></select></label>
   <label>Country<select id="f-country"><option value="">All countries</option></select></label>
+  <label>Debut era<select id="f-era"><option value="">All eras</option></select></label>
   <label class="check"><input id="f-fast" type="checkbox"> Fast risers only</label>
   <button class="secondary" id="reset">Reset</button>
 </section>
@@ -134,10 +140,10 @@ tr.active{background:#233248}
       <section class="card">
         <div class="card-head"><h2>What defines each archetype</h2><span class="muted">All 500 artists</span></div>
         <div class="table-scroll"><table class="tight">
-          <thead><tr><th>Archetype</th><th class="number">Solo</th><th class="number">Headline</th><th class="number">Guest</th><th class="number">Years</th></tr></thead>
+          <thead><tr><th>Profile</th><th class="number">Artists</th><th class="number">Career years</th><th class="number">Collaborative</th><th class="number">Streams</th><th>Typical artists</th></tr></thead>
           <tbody id="arch-summary"></tbody>
         </table></div>
-        <p class="note">Median share of streams from solo songs, from collaborations the artist headlines, and from guest features; median career years.</p>
+        <p class="note">Values are medians. Typical artists are the closest to each cluster’s centre on the two model inputs.</p>
       </section>
     </div>
   </div>
@@ -150,11 +156,14 @@ tr.active{background:#233248}
     </section>
     <section class="card">
       <div class="card-head"><h2>Archetype mix by place</h2>
-        <div class="seg" role="group" aria-label="Group by"><button id="by-region" aria-pressed="true">Regions</button><button id="by-country" aria-pressed="false">Countries</button></div>
+        <div class="seg" role="group" aria-label="Group by"><button id="by-region" aria-pressed="false">Regions</button><button id="by-country" aria-pressed="true">Countries</button></div>
       </div>
       <div class="finding" id="mix-finding"></div>
       <div id="c-mix" class="chart"></div>
-      <p class="note">Share of each place's artists in each archetype. Places with fewer than 5 artists shown are left out.</p>
+      <div class="table-scroll"><table aria-label="Profile shares by place">
+        <thead><tr><th>Place</th><th class="number">Mapped artists</th><th>Largest profile(s)</th></tr></thead>
+        <tbody id="place-summary"></tbody></table></div>
+      <p class="note">Only mapped artists with a profile are included. Groups with fewer than five are hidden. The profile filter does not change the composition denominator.</p>
     </section>
     <section class="card">
       <div class="card-head"><h2>Career length against solo share</h2><span class="muted">Click a point</span></div>
@@ -163,9 +172,16 @@ tr.active{background:#233248}
   </div>
 
   <div class="stack" data-panel="awards" hidden>
-    <section class="card"><div class="finding" id="awards-finding"></div></section>
+    <section class="card"><div class="finding" id="awards-finding" aria-live="polite"></div></section>
     <section class="card">
-      <div class="card-head"><h2>Do more awards mean more streams?</h2><span class="muted">Each point is an artist · click a point</span></div>
+      <div class="card-head"><h2>Rank correlation by debut era</h2></div>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Debut era</th><th class="number">Lifetime n</th><th class="number">Lifetime Spearman</th><th class="number">Annual n</th><th class="number">Annual Spearman</th></tr></thead>
+        <tbody id="awards-era"></tbody></table></div>
+      <p class="note">Correlations require at least ten paired observations and variation in both measures. Annual rates share the same career-year denominator, which can create or strengthen a correlation.</p>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>Awards and streams</h2><div class="seg" role="group" aria-label="Award measures"><button id="award-lifetime" aria-pressed="true">Lifetime</button><button id="award-annual" aria-pressed="false">Per career year</button></div></div>
       <div id="c-awards" class="chart tall"></div>
       <p class="note">Awards are the entries under "award received" on each artist's Wikidata item. Wikidata is incomplete: many artists have none listed, so read this as "awards on record", not every award won.</p>
     </section>
@@ -202,11 +218,20 @@ tr.active{background:#233248}
 
   <div class="stack" data-panel="method" hidden>
     <section class="card"><div class="prose">
-      <p><strong>Archetypes.</strong> K-means with four groups on four standardised variables: share of streams from solo songs, from collaborations the artist headlines, from guest features, and career length in years (random seed 42). The three shares add up to 100% for each artist: solo and collaborative split the total, and the collaborative part is split into guest features and the rest. Group names describe each group's medians; they are labels for this sample, not categories the data came with.</p>
+      <p><strong>Profile inputs.</strong> Career length and collaborative share are standardised. Total streams provide context. Solo share is complementary and the lead and feature fields have consistency issues.</p>
+      <p><strong>Seed checks.</strong> ARI measures how consistently artists are grouped across five fixed seeds. An ARI of 1 means the groups are identical, irrespective of label order.</p>
+
       <p id="silhouette-text"></p>
-      <p><strong>Lead and feature columns.</strong> For some artists the lead and feature figures in the CSV do not add up to the total. The shares are capped to 0–100% and those artists are marked "split mismatch" in their profile.</p>
-      <p><strong>Fast risers.</strong> Artists with at most 10 career years who are in the top quarter of all artists for streams per career year. The grouping does not separate recent artists on its own, so this is a separate flag.</p>
-      <p><strong>Awards.</strong> Count of "award received" (P166) statements on the Wikidata item linked from each artist's English Wikipedia article, collected with <code>collect_awards.py</code> and saved in <code>artist_awards.csv</code>. Artists whose article was not confirmed have no award figure and are left out of the awards charts. The correlation shown is Spearman's rank correlation, recalculated for the artists shown.</p>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Profiles</th><th>Mean silhouette</th><th>Mean agreement (ARI)</th><th>Minimum agreement (ARI)</th></tr></thead>
+        <tbody id="cluster-validation"></tbody></table></div>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Model</th><th>Profile</th><th>Artists</th><th>Career years</th><th>Collaborative</th><th>Streams</th><th>Typical artists</th></tr></thead>
+        <tbody id="cluster-comparison"></tbody></table></div>
+      <p id="coverage-text"></p>
+
+
+      <p><strong>Awards.</strong> Count of "award received" (P166) statements on the Wikidata item linked from each artist's English Wikipedia article, collected with <code>collect_awards.py</code> and saved in <code>artist_awards.csv</code>. Artists without a usable Wikidata match or count are excluded from the charts. A zero is no P166 award statement in the saved snapshot. The correlation shown is Spearman's rank correlation, recalculated for the artists shown.</p>
       <p><strong>Map.</strong> Origins are the Wikipedia-confirmed places in <code>artist_locations.csv</code>. Regions group the dataset's country column and are only used for comparison.</p>
       <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.wikidata.org/">Wikidata</a> for awards, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
     </div></section>
@@ -229,11 +254,11 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const SPLIT = {solo:{label:'Solo songs',color:'#62e1ac'}, host:{label:'Headlining a collaboration',color:'#6fb1ff'}, feat:{label:'Guest feature',color:'#ff7a90'}};
 const VIEWS = {
   overview:['Overview','Who is in the sample, how they earn their streams and which success archetype they fall into.'],
-  map:['Archetype map','Four success archetypes on the world map: do some places produce more of one kind of artist?'],
-  awards:['Awards vs streams','Are streams in proportion to the number of awards an artist has on record?'],
+  map:['Archetype map','Compare the mix of profiles among mapped artists in the sample.'],
+  awards:['Awards vs streams','Explore the association between recorded awards and streams.'],
   artists:['Artists','Search, sort and open any artist.'],
   method:['Method and sources','How the figures in this dashboard were made.']};
-const state = {view:'overview', selected:null, mixBy:'region', sort:'total', dir:-1, page:0};
+const state = {view:'overview', selected:null, mixBy:'country', awardMode:'lifetime', sort:'total', dir:-1, page:0};
 const PAGE = 15;
 const base = {paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)', font:{color:'#a9b5c8', size:12}, margin:{l:56,r:16,t:14,b:44},
   hoverlabel:{bgcolor:'#202b3c', bordercolor:'#303d52', font:{color:'#f0f3fb'}}, legend:{orientation:'h', y:-0.16, traceorder:'normal', font:{color:'#f0f3fb'}}};
@@ -245,7 +270,7 @@ const fmtB = v => v==null ? '—' : (v>=1000 ? (v/1000).toFixed(2)+' tn' : v.toF
 const pct = v => v==null ? '—' : Math.round(v)+'%';
 function ranks(v){ const idx=v.map((x,i)=>[x,i]).sort((a,b)=>a[0]-b[0]), r=Array(v.length); let i=0;
   while(i<idx.length){ let j=i; while(j+1<idx.length && idx[j+1][0]===idx[i][0]) j++; for(let k=i;k<=j;k++) r[idx[k][1]]=(i+j)/2+1; i=j+1; } return r; }
-function spearman(x,y){ if(x.length<5) return null; const a=ranks(x), b=ranks(y), n=a.length, ma=a.reduce((s,v)=>s+v,0)/n, mb=b.reduce((s,v)=>s+v,0)/n;
+function spearman(x,y){ if(x.length<10) return null; const a=ranks(x), b=ranks(y), n=a.length, ma=a.reduce((s,v)=>s+v,0)/n, mb=b.reduce((s,v)=>s+v,0)/n;
   let num=0,da=0,db=0; for(let i=0;i<n;i++){ num+=(a[i]-ma)*(b[i]-mb); da+=(a[i]-ma)**2; db+=(b[i]-mb)**2; } return da&&db ? num/Math.sqrt(da*db) : null; }
 function strength(r){ const v=Math.abs(r); return v<0.1?'no':v<0.3?'a weak':v<0.5?'a moderate':'a strong'; }
 
@@ -255,10 +280,12 @@ function strength(r){ const v=Math.abs(r); return v<0.1?'no':v<0.3?'a weak':v<0.
 function fill(id, values, label){ const el=$(id); values.forEach(v=>{ const o=document.createElement('option'); o.value=v; o.textContent=label?label(v):v; el.appendChild(o); }); }
 const uniq = k => [...new Set(A.map(a=>a[k]).filter(Boolean))].sort();
 fill('f-genre', uniq('genre')); fill('f-region', uniq('region')); fill('f-country', uniq('country')); fill('f-arch', ORDER, k=>ARCH[k].label);
+const ERAS = ['Before 2000','2000–09','2010–14','2015 onwards'];
+fill('f-era', ERAS);
 
-function filtered(){
-  const q=$('f-search').value.trim().toLowerCase(), g=$('f-genre').value, ar=$('f-arch').value, rg=$('f-region').value, c=$('f-country').value, fast=$('f-fast').checked;
-  return A.filter(a => (!q||a.name.toLowerCase().includes(q)) && (!g||a.genre===g) && (!ar||a.arch===ar) && (!rg||a.region===rg) && (!c||a.country===c) && (!fast||a.fast));
+function filtered(allProfiles=false){
+  const q=$('f-search').value.trim().toLowerCase(), g=$('f-genre').value, ar=$('f-arch').value, rg=$('f-region').value, c=$('f-country').value, era=$('f-era').value, fast=$('f-fast').checked;
+  return A.filter(a => (!q||a.name.toLowerCase().includes(q)) && (!g||a.genre===g) && (allProfiles||!ar||a.arch===ar) && (!rg||a.region===rg) && (!c||a.country===c) && (!era||a.era===era) && (!fast||a.fast));
 }
 const chip = a => a.arch ? `<span class="chip"><span class="dot" style="background:${ARCH[a.arch].color}"></span>${esc(ARCH[a.arch].label)}</span>` : '—';
 function onPick(id, handler){ const el=$(id); if(el.removeAllListeners) el.removeAllListeners('plotly_click'); el.on('plotly_click', e=>{ const p=e.points[0]; const v=handler(p); if(v!=null) select(v); }); }
@@ -291,11 +318,18 @@ function drawOverview(rows){
     + (best.length>1 ? ` By median streams, <strong>${esc(ARCH[best[0][0]].label)}</strong> lead (${best[0][1].toFixed(1)} bn) and <strong>${esc(ARCH[best[best.length-1][0]].label)}</strong> come last (${best[best.length-1][1].toFixed(1)} bn).` : '');
 }
 function drawSummary(){
-  $('arch-summary').innerHTML = ORDER.map(k=>{ const g=A.filter(a=>a.arch===k); const m=f=>median(g.map(a=>a[f]));
-    return `<tr><td><span class="chip"><span class="dot" style="background:${ARCH[k].color}"></span>${esc(ARCH[k].label)}</span></td><td class="number">${pct(m('solo'))}</td><td class="number">${pct(m('host'))}</td><td class="number">${pct(m('feat'))}</td><td class="number">${Math.round(m('years'))}</td></tr>`; }).join('');
-  const s=DATA.silhouette, bestK=Object.keys(s).sort((a,b)=>s[b]-s[a])[0];
-  $('silhouette-text').innerHTML = `<strong>Why four groups.</strong> Silhouette scores for 2 to 7 groups: ${Object.keys(s).map(k=>k+' → '+s[k].toFixed(3)).join(', ')}. The best score is for ${bestK} groups`
-    + (bestK==='4' ? ', which is the number used.' : `; four are used because they give four readable archetypes at a score of ${s['4'].toFixed(3)}.`);
+  const profileRow = (r, showModel) => `<tr>${showModel ? `<td>${r.Profiles}</td>` : ''}
+    <td>${esc(r.Profile)}</td><td class="number">${r.Artists}</td><td class="number">${r['Median career years']}</td>
+    <td class="number">${r['Median collaborative (%)'].toFixed(1)}%</td>
+    <td class="number">${fmtB(r['Median streams (billions)'])}</td><td>${esc(r.Examples)}</td></tr>`;
+  $('arch-summary').innerHTML=DATA.profileSummary.filter(r=>r.Profiles===DATA.chosen).map(r=>profileRow(r,false)).join('');
+  $('cluster-comparison').innerHTML=DATA.profileSummary.map(r=>profileRow(r,true)).join('');
+  $('cluster-validation').innerHTML=DATA.validation.map(r=>`<tr><td>${r.Profiles}</td>
+    <td>${r['Mean silhouette'].toFixed(3)}</td><td>${r['Mean seed agreement (ARI)'].toFixed(3)}</td>
+    <td>${r['Minimum seed agreement (ARI)'].toFixed(3)}</td></tr>`).join('');
+  $('silhouette-text').textContent=`The dashboard uses ${DATA.chosen} profiles. This choice has the higher mean silhouette across the five seeds in the shared notebook model.`;
+  const c=DATA.coverage;
+  $('coverage-text').textContent=`Location snapshot: ${c.locationDates.join(', ')} (${c.locationUnresolved} unresolved). Awards snapshot: ${c.awardDates.join(', ')} (${c.awardUnavailable} unavailable in this sample).`;
 }
 
 function traceFor(rows, k, x, y, extra){ const g=rows.filter(a=>a.arch===k);
@@ -313,19 +347,33 @@ function drawMap(rows){
   $('map-note').innerHTML = `<strong>${pts.length}</strong> of the ${rows.length} artists shown have an origin confirmed on Wikipedia. Point size follows total streams.`;
 
   const key=state.mixBy, groups={};
-  rows.filter(a=>a.arch).forEach(a=>{ (groups[a[key]] ??= []).push(a); });
-  let places=Object.keys(groups).filter(p=>groups[p].length>=5).sort((a,b)=>groups[b].length-groups[a].length).slice(0,12).reverse();
-  if(!places.length){ empty('c-mix','Not enough artists per place for this selection'); $('mix-finding').textContent='Pick a wider selection to compare places.'; }
+  filtered(true).filter(a=>a.arch && a.lat!=null && a[key]).forEach(a=>{ (groups[a[key]] ??= []).push(a); });
+  const places=Object.keys(groups).filter(p=>groups[p].length>=DATA.countryMinimum)
+    .sort((a,b)=>groups[b].length-groups[a].length);
+  const hidden=Object.keys(groups).length-places.length;
+  const share=(p,k)=>100*groups[p].filter(a=>a.arch===k).length/groups[p].length;
+  $('mix-finding').textContent=places.length
+    ? `${places.length} groups meet the minimum of ${DATA.countryMinimum} mapped artists. ${hidden} smaller groups are omitted.`
+    : 'No groups meet the minimum mapped sample size. Widen the filters to compare places.';
+  $('place-summary').innerHTML=places.map(p=>{
+    const best=Math.max(...ORDER.map(k=>share(p,k)));
+    const labels=ORDER.filter(k=>Math.abs(share(p,k)-best)<1e-8).map(k=>ARCH[k].label).join(' / ');
+    return `<tr><td><button class="place-pick" data-place="${esc(p)}">${esc(p)}</button></td>
+      <td class="number">${groups[p].length}</td><td>${esc(labels)} (${best.toFixed(1)}%)</td></tr>`;
+  }).join('');
+  if(!places.length) empty('c-mix','No place meets the minimum sample');
   else {
-    const share=(p,k)=>100*groups[p].filter(a=>a.arch===k).length/groups[p].length;
-    Plotly.react('c-mix', ORDER.map(k=>({type:'bar', orientation:'h', name:ARCH[k].label, y:places.map(p=>`${p} (${groups[p].length})`), x:places.map(p=>share(p,k)), marker:{color:ARCH[k].color},
-      hovertemplate:'%{y}<br>'+ARCH[k].label+': %{x:.0f}%<extra></extra>'})),
-      Object.assign({}, base, {barmode:'stack', margin:{l:200,r:16,t:8,b:60}, xaxis:axis({range:[0,100], ticksuffix:'%'}), yaxis:axis({tickfont:{color:'#f0f3fb'}})}), CFG);
-    const all=rows.filter(a=>a.arch), lines=[];
-    ORDER.forEach(k=>{ const overall=100*all.filter(a=>a.arch===k).length/all.length; const big=places.filter(p=>groups[p].length>=10);
-      if(!big.length) return; const top=big.map(p=>[p,share(p,k)]).sort((a,b)=>b[1]-a[1])[0];
-      if(top[1]-overall>=10) lines.push(`<strong>${esc(top[0])}</strong> leans towards ${esc(ARCH[k].label)}: ${Math.round(top[1])}% of its artists against ${Math.round(overall)}% overall`); });
-    $('mix-finding').innerHTML = lines.length ? lines.join('. ')+'.' : 'No place with 10 or more artists stands out by 10 points or more from the overall mix.';
+    const chartPlaces=places.slice(0,12).reverse();
+    Plotly.react('c-mix', ORDER.map(k=>({type:'bar', orientation:'h', name:ARCH[k].label,
+      y:chartPlaces.map(p=>`${p} (n=${groups[p].length})`), x:chartPlaces.map(p=>share(p,k)),
+      customdata:chartPlaces, marker:{color:ARCH[k].color},
+      hovertemplate:'%{y}<br>'+ARCH[k].label+': %{x:.1f}%<extra></extra>'})),
+      Object.assign({}, base, {barmode:'stack', margin:{l:145,r:16,t:8,b:60},
+        xaxis:axis({range:[0,100],ticksuffix:'%'})}), CFG).then(()=>{
+      const chart=$('c-mix');
+      chart.removeAllListeners('plotly_click');
+      chart.on('plotly_click', e=>applyPlace(e.points[0]?.customdata));
+    });
   }
   const sc=rows.filter(a=>a.arch);
   Plotly.react('c-scatter', ORDER.map(k=>traceFor(sc,k,a=>a.years,a=>a.solo,(g,k)=>({marker:{color:ARCH[k].color, size:8, opacity:.75},
@@ -334,26 +382,54 @@ function drawMap(rows){
   onPick('c-scatter', p=>p.customdata);
 }
 
+function applyPlace(place){
+  if(!place) return;
+  $('f-'+state.mixBy).value=place;
+  state.page=0;
+  show('artists');
+  $('title').scrollIntoView();
+  $('title').focus({preventScroll:true});
+}
+
 const BUCKETS=[['None',a=>a===0],['1–4',a=>a>=1&&a<=4],['5–14',a=>a>=5&&a<=14],['15 or more',a=>a>=15]];
 function drawAwards(rows){
-  const aw=rows.filter(a=>a.awards!=null && a.arch);
-  if(aw.length<5){ empty('c-awards','Too few artists with award data for this selection'); empty('c-buckets',''); $('top-awarded').innerHTML=''; $('awards-finding').textContent='Too few artists with award data for this selection.'; return; }
-  Plotly.react('c-awards', ORDER.map(k=>traceFor(aw,k,a=>a.awards,a=>a.total,(g,k)=>({marker:{color:ARCH[k].color, size:8, opacity:.75},
-    hovertemplate:'%{text}<br>%{x} awards · %{y:.1f} bn streams<extra>'+ARCH[k].label+'</extra>'}))),
-    Object.assign({}, base, {xaxis:axis({title:{text:'Awards on record (Wikidata)'}}), yaxis:axis({title:{text:'Total streams (billions, log scale)'}, type:'log'}), legend:{orientation:'h', y:-0.18, font:{color:'#f0f3fb'}}, margin:{l:64,r:16,t:14,b:80}}), CFG);
-  onPick('c-awards', p=>p.customdata);
-  const r=spearman(aw.map(a=>a.awards), aw.map(a=>a.total)), some=aw.filter(a=>a.awards>0), r2=spearman(some.map(a=>a.awards), some.map(a=>a.total));
+  const aw=rows.filter(a=>a.awards!=null && a.total>0);
+  const annual=state.awardMode==='annual';
+  const plotted=annual ? aw.filter(a=>a.awardRate!=null && a.perYear!=null) : aw;
+  const x=annual ? a=>a.awardRate : a=>a.awards;
+  const y=annual ? a=>a.perYear : a=>a.total;
+  const pairedCorrelation=(rows,x,y)=>spearman(rows.map(x),rows.map(y));
+  if(!plotted.length) empty('c-awards','No usable award and stream pairs for this selection');
+  else {
+    Plotly.react('c-awards', [{type:'scatter',mode:'markers',x:plotted.map(x),y:plotted.map(y),
+      text:plotted.map(a=>esc(a.name)),customdata:plotted.map(a=>a.id),
+      marker:{color:plotted.map(a=>ARCH[a.arch]?.color ?? '#a9b5c8'),size:8,opacity:.75},
+      hovertemplate:'%{text}<br>Awards: %{x:.2f}<br>Streams: %{y:.2f} bn<extra></extra>'}],
+      Object.assign({}, base, {xaxis:axis({title:{text:annual?'Awards per career year':'Awards on record'}}),
+        yaxis:axis({title:{text:annual?'Streams per career year (bn)':'Total streams (bn)'}})}), CFG)
+      .then(()=>onPick('c-awards',p=>p.customdata));
+  }
+  const format=r=>r==null?'—':r.toFixed(2);
+  $('awards-era').innerHTML=[['Overall',aw],...ERAS.map(era=>[era,aw.filter(a=>a.era===era)])].map(([era,group])=>{
+    const rates=group.filter(a=>a.awardRate!=null && a.perYear!=null);
+    return `<tr><td>${era}</td><td class="number">${group.length}</td>
+      <td class="number">${format(pairedCorrelation(group,a=>a.awards,a=>a.total))}</td>
+      <td class="number">${rates.length}</td><td class="number">${format(pairedCorrelation(rates,a=>a.awardRate,a=>a.perYear))}</td></tr>`;
+  }).join('');
   const groups=BUCKETS.map(b=>aw.filter(a=>b[1](a.awards)));
   Plotly.react('c-buckets', [{type:'bar', x:BUCKETS.map((b,i)=>`${b[0]}<br>(${groups[i].length} artists)`), y:groups.map(g=>median(g.map(a=>a.total))), marker:{color:'#62e1ac'},
     text:groups.map(g=>g.length?median(g.map(a=>a.total)).toFixed(1):''), textposition:'outside', textfont:{color:'#f0f3fb'}, cliponaxis:false, hovertemplate:'Median %{y:.1f} bn<extra></extra>'}],
     Object.assign({}, base, {margin:{l:56,r:16,t:26,b:60}, yaxis:axis({title:{text:'Median streams (billions)'}}), xaxis:axis({title:{text:'Awards on record'}, tickfont:{color:'#f0f3fb'}})}), CFG);
   $('top-awarded').innerHTML=[...aw].sort((a,b)=>b.awards-a.awards||b.total-a.total).slice(0,10).map(a=>
-    `<tr class="row" data-id="${a.id}"><td>${esc(a.name)}</td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
-  const zero=aw.filter(a=>a.awards===0).length;
-  $('awards-finding').innerHTML = (r==null ? 'Not enough variation to measure a link.' :
-    `Across the ${aw.length} artists shown with award data there is <strong>${strength(r)} link</strong> between awards and streams (Spearman ρ = ${r.toFixed(2)}).`
-    + (r2!=null ? ` Among the ${some.length} with at least one award, ρ = ${r2.toFixed(2)}.` : '')
-    + ` ${zero} have no award on record.` + (Math.abs(r)<0.3 ? ' Streams are not in proportion to awards here.' : ''));
+    `<tr class="row" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button></td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
+  const zero=rows.filter(a=>a.awardStatus==='Zero on record').length;
+  const missing=rows.filter(a=>a.awardStatus==='Unavailable').length;
+  const any=rows.length-zero-missing;
+  const correlation=pairedCorrelation(plotted,x,y);
+  $('awards-finding').textContent=`${zero} artists have zero awards on record, ${any} have at least one, and ${missing} have unavailable award data. This chart includes ${plotted.length} artists. `
+    + (correlation==null ? 'There are too few usable pairs or too little variation for a correlation.'
+      : `Spearman ρ = ${correlation.toFixed(2)} for the selected measure. This describes association.`);
+
 }
 
 function drawTable(rows){
@@ -362,7 +438,7 @@ function drawTable(rows){
   const sorted=[...rows].sort((a,b)=>{ const x=val(a), y=val(b); if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1; return (typeof x==='string' ? x.localeCompare(y) : x-y)*d; });
   const pages=Math.max(1, Math.ceil(sorted.length/PAGE)); state.page=Math.min(state.page, pages-1);
   $('rows').innerHTML=sorted.slice(state.page*PAGE, state.page*PAGE+PAGE).map(a=>
-    `<tr class="row${a.id===state.selected?' active':''}" data-id="${a.id}"><td><strong>${esc(a.name)}</strong>${a.fast?'<span class="tag">fast riser</span>':''}</td><td>${esc(a.genre)}</td><td>${chip(a)}</td><td>${esc(a.country)}</td>`
+    `<tr class="row${a.id===state.selected?' active':''}" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button>${a.fast?'<span class="tag">fast riser</span>':''}</td><td>${esc(a.genre)}</td><td>${chip(a)}</td><td>${esc(a.country)}</td>`
     +`<td class="number">${fmtB(a.total)}</td><td class="number">${a.awards??'—'}</td><td class="number">${a.years} yrs</td><td class="number">${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</td></tr>`).join('')
     || '<tr><td colspan="8" class="muted">No artists match the filters.</td></tr>';
   $('page-status').textContent = sorted.length ? `${state.page*PAGE+1}–${Math.min(sorted.length,(state.page+1)*PAGE)} of ${sorted.length} artists` : '';
@@ -377,7 +453,7 @@ function drawDetails(){
     <div class="legend">${Object.keys(SPLIT).map(k=>`<span><span class="dot" style="background:${SPLIT[k].color}"></span>${SPLIT[k].label} ${pct(a[k])}</span>`).join('')}</div>
     ${a.mismatch?'<p class="muted" style="font-size:12px;margin-top:8px">Split mismatch: the lead and feature figures for this artist do not add up to the total.</p>':''}
     <dl><dt>Total streams</dt><dd>${fmtB(a.total)} (#${a.rank})</dd><dt>Debut</dt><dd>${a.debut} · ${a.years} yrs</dd><dt>Streams per career year</dt><dd>${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</dd>
-    <dt>Awards on record</dt><dd>${a.awards??'no data'}</dd><dt>Nominations on record</dt><dd>${a.noms??'no data'}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
+    <dt>Awards on record</dt><dd>${a.awards??'unavailable'}</dd><dt>Awards per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Nominations on record</dt><dd>${a.noms??'no data'}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
     <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.wikidata?`<a href="https://www.wikidata.org/wiki/${esc(a.wikidata)}" target="_blank" rel="noopener">Wikidata item (awards)</a>`:''}</div>`;
 }
 function select(id){ state.selected=Number(id); drawDetails(); if(state.view==='artists') drawTable(filtered()); }
@@ -398,13 +474,21 @@ function show(view){
   render();
 }
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
-['f-search','f-genre','f-arch','f-region','f-country','f-fast'].forEach(id=>$(id).addEventListener('input',()=>{ state.page=0; render(); }));
-$('reset').addEventListener('click',()=>{ ['f-search','f-genre','f-arch','f-region','f-country'].forEach(id=>$(id).value=''); $('f-fast').checked=false; state.page=0; render(); });
+['f-search','f-genre','f-arch','f-region','f-country','f-era','f-fast'].forEach(id=>$(id).addEventListener('input',()=>{ state.page=0; render(); }));
+$('reset').addEventListener('click',()=>{ ['f-search','f-genre','f-arch','f-region','f-country','f-era'].forEach(id=>$(id).value=''); $('f-fast').checked=false; state.page=0; render(); });
 ['region','country'].forEach(k=>$('by-'+k).addEventListener('click',()=>{ state.mixBy=k; $('by-region').setAttribute('aria-pressed',k==='region'); $('by-country').setAttribute('aria-pressed',k==='country'); render(); }));
 document.querySelectorAll('th button[data-sort]').forEach(b=>b.addEventListener('click',()=>{ const k=b.dataset.sort; if(state.sort===k) state.dir*=-1; else { state.sort=k; state.dir=(k==='name'||k==='genre'||k==='arch'||k==='country')?1:-1; } state.page=0; render(); }));
 $('prev').addEventListener('click',()=>{ state.page--; render(); });
 $('next').addEventListener('click',()=>{ state.page++; render(); });
 ['rows','top-awarded'].forEach(id=>$(id).addEventListener('click',e=>{ const tr=e.target.closest('tr[data-id]'); if(tr) select(tr.dataset.id); }));
+$('place-summary').addEventListener('click', e=>applyPlace(e.target.closest('[data-place]')?.dataset.place));
+for (const mode of ['lifetime','annual']) {
+  $('award-'+mode).addEventListener('click',()=>{
+    state.awardMode=mode;
+    for (const choice of ['lifetime','annual']) $('award-'+choice).setAttribute('aria-pressed',String(choice===mode));
+    render();
+  });
+}
 drawSummary(); drawDetails(); show('overview');
 </script>
 </body>

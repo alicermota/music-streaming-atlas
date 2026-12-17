@@ -7,21 +7,11 @@ from pathlib import Path
 
 import pandas as pd
 import plotly
-from sklearn.cluster import KMeans
-from sklearn.metrics import silhouette_score
-from sklearn.preprocessing import StandardScaler
+from atlas_analysis import PROFILES, MIN_COUNTRY_SAMPLE, fit_profiles, merge_awards
 
 ROOT = Path(__file__).parent
 WIKI = 'https://en.wikipedia.org/wiki/'
 T, S, C, L, F = 'Total Streams', 'Solo Streams', 'Collaborative Streams', 'Lead Streams', 'Feature Streams'
-
-# Archetype keys, display names and colours (names describe the cluster medians, see name_clusters).
-ARCHETYPES = {
-    'legend':  {'label': 'Long-Running Legends', 'color': '#f2c14e'},
-    'solo':    {'label': 'Solo Icons',           'color': '#62e1ac'},
-    'host':    {'label': 'Collab Headliners',    'color': '#6fb1ff'},
-    'feature': {'label': 'Feature Kings',        'color': '#ff7a90'},
-}
 
 # Grouping of the dataset's country column into world regions (only used to compare regions).
 REGIONS = {
@@ -71,29 +61,6 @@ def load_artists(folder):
     return a
 
 
-def add_archetypes(a):
-    features = ['Solo %', 'Host %', 'Feature %', 'Career years']
-    fit = a.loc[a['Career years'].ge(0)].dropna(subset=features).copy()
-    X = StandardScaler().fit_transform(fit[features])
-    scores = {k: round(float(silhouette_score(X, KMeans(n_clusters=k, n_init=10, random_state=42).fit_predict(X))), 3)
-              for k in range(2, 8)}
-    fit['Cluster'] = KMeans(n_clusters=4, n_init=10, random_state=42).fit_predict(X)
-    med = fit.groupby('Cluster')[features].median()
-    # Name each cluster after what stands out in its medians.
-    legend = med['Career years'].idxmax()
-    rest = med.drop(legend)
-    solo = rest['Solo %'].idxmax()
-    rest = rest.drop(solo)
-    feature = rest['Feature %'].idxmax()
-    host = rest.drop(feature).index[0]
-    names = {legend: 'legend', solo: 'solo', feature: 'feature', host: 'host'}
-    a['Archetype'] = fit['Cluster'].map(names).reindex(a.index)
-    # "Fast riser": at most 10 career years and in the top quarter for streams per career year.
-    cut = a['Billions per year'].quantile(0.75)
-    a['Fast riser'] = a['Career years'].between(1, 10) & a['Billions per year'].ge(cut)
-    return a, scores
-
-
 def coastline(topology_file):
     topo = json.loads(topology_file.read_text())
     sx, sy = topo['transform']['scale']
@@ -123,33 +90,47 @@ def coastline(topology_file):
 
 
 def build(folder, topology_file, output_file):
-    artists, scores = add_archetypes(load_artists(folder))
+    artists = load_artists(folder)
+    artists['Collaborative (%)'] = 100 * artists[C].where(artists[C].between(0, artists[T])) / artists[T]
+    clean_profiles = artists.rename(columns={'Career years': 'Career Length', 'Total billions': 'Total Streams (billions)'})
+    assignments, validation, summary, chosen = fit_profiles(clean_profiles)
+    artists = artists.merge(assignments[['Artist ID', 'Archetype']], on='Artist ID', how='left', validate='one_to_one')
+    cut = artists['Billions per year'].quantile(0.75)
+    artists['Fast riser'] = artists['Career years'].between(1, 10) & artists['Billions per year'].ge(cut)
 
     locations = pd.read_csv(folder / 'artist_locations.csv', encoding='utf-8-sig')
     ok = (locations['Status'].eq('confirmed') & locations['Latitude'].between(-90, 90)
           & locations['Longitude'].between(-180, 180)
           & locations['Wikipedia article'].str.startswith(WIKI, na=False)
           & locations['Wikipedia place'].str.startswith(WIKI, na=False))
-    places = locations.loc[ok, ['Artist ID', 'Place', 'Latitude', 'Longitude', 'Wikipedia article', 'Wikipedia place']]
+    places = locations.loc[ok, ['Artist ID', 'Artist Name', 'Place', 'Latitude', 'Longitude', 'Wikipedia article', 'Wikipedia place']]
     awards = pd.read_csv(folder / 'artist_awards.csv')
-    awards = awards.loc[awards['Wikidata item'].notna(), ['Artist ID', 'Wikidata item', 'Awards', 'Nominations']]
-
-    table = (artists.merge(places, on='Artist ID', how='left', validate='one_to_one')
-                    .merge(awards, on='Artist ID', how='left', validate='one_to_one'))
+    table = artists.merge(places, on=['Artist ID', 'Artist Name'], how='left', validate='one_to_one')
+    table = merge_awards(table.rename(columns={'Career years': 'Career Length', 'Total billions': 'Total Streams (billions)'}), awards)
     columns = {
         'Artist ID': 'id', 'Artist Name': 'name', 'Primary Genre': 'genre', 'Primary Language': 'language',
         'Country': 'country', 'Region': 'region', 'Artist Type': 'type', 'Debut Year': 'debut',
-        'Career years': 'years', 'Total billions': 'total', 'Billions per year': 'perYear',
+        'Career Length': 'years', 'Total Streams (billions)': 'total', 'Billions per year': 'perYear',
         'Solo %': 'solo', 'Host %': 'host', 'Feature %': 'feat', 'Split mismatch': 'mismatch',
         'Archetype': 'arch', 'Fast riser': 'fast', 'Awards': 'awards', 'Nominations': 'noms',
-        'Wikidata item': 'wikidata', 'Place': 'place', 'Latitude': 'lat', 'Longitude': 'lon',
+        'Awards per year': 'awardRate', 'Awards status': 'awardStatus', 'Debut era': 'era',
+        'Collaborative (%)': 'collab', 'Wikidata item': 'wikidata', 'Place': 'place', 'Latitude': 'lat', 'Longitude': 'lon',
         'Wikipedia article': 'artistUrl', 'Wikipedia place': 'placeUrl',
     }
     table = table[list(columns)].rename(columns=columns).round({'total': 3, 'perYear': 3, 'solo': 1, 'host': 1, 'feat': 1})
     data = json.dumps({
         'artists': json.loads(table.to_json(orient='records')),
-        'archetypes': ARCHETYPES,
-        'silhouette': scores,
+        'archetypes': {key: value for key, value in PROFILES.items() if key in assignments['Archetype'].values},
+        'validation': validation.round(3).to_dict('records'),
+        'profileSummary': summary.round(2).to_dict('records'),
+        'chosen': chosen,
+        'countryMinimum': MIN_COUNTRY_SAMPLE,
+        'coverage': {
+            'locationDates': sorted(locations['Collected on'].dropna().unique()),
+            'awardDates': sorted(awards['Collected on'].dropna().unique()),
+            'locationUnresolved': int((~ok).sum()),
+            'awardUnavailable': int(table['awards'].isna().sum()),
+        },
         'outline': coastline(topology_file),
     }, ensure_ascii=False).replace('<', '\\u003c')
 
@@ -158,7 +139,7 @@ def build(folder, topology_file, output_file):
     html = html.replace('<!-- PLOTLY_JS -->', re.sub(r'</script', lambda _: '<\\/script', plotly_js, flags=re.IGNORECASE))
     html = html.replace('<!-- PROJECT_DATA -->', data)
     output_file.write_text(html)
-    return table, scores
+    return table, validation
 
 
 if __name__ == '__main__':
