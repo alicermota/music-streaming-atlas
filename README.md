@@ -1,29 +1,30 @@
-# Music Streaming Atlas dashboard
+# Music Streaming Atlas
 
-`Music_Streaming_Atlas.html` is a separate dashboard that goes with the notebook. Open it in a browser. The data, charts and map outlines are inside the file, so it runs without Python and without an internet connection.
+Programming for Data Science project by Group 17. The notebook analyses 500 highly streamed artists and maps their verified places of origin. The standalone dashboard explores streaming, career profiles and awards.
 
-Sections:
+## Open the project
 
-- **Overview**: how the top artists earn their streams (solo songs, collaborations they headline, guest features) and the four success archetypes.
-- **Archetype map**: the archetypes on the origin map, the archetype mix by region or country, and career length against solo share.
-- **Awards vs streams**: award counts against total streams, with a rank correlation that updates with the filters.
-- **Artists**: a searchable, sortable directory with a profile for each artist.
-- **Method and sources**.
+| File | How to use it |
+| --- | --- |
+| [Group17_PDS_2627.ipynb](Group17_PDS_2627.ipynb) | Open in Jupyter with the three CSV files beside it. Choose **Run All**. The saved location data is used by default. |
+| [Music_Streaming_Atlas.html](Music_Streaming_Atlas.html) | Download and open in a browser. The HTML embeds the data, charts and map outlines and works offline. |
 
-The filters at the top apply to every section.
+Install the Python packages used by the notebook and build scripts:
 
-## Data
+```sh
+python -m pip install pandas matplotlib seaborn plotly scikit-learn requests beautifulsoup4
+```
 
-- `artist_streams.csv` and `artist_locations.csv`: the same files as the notebook, with the same fills for missing stream counts.
-- `artist_awards.csv`: number of "award received" (P166) and "nominated for" (P1411) statements on each artist's Wikidata item, found through the artist's confirmed English Wikipedia article. Made by `collect_awards.py`. Wikidata is incomplete, so these are awards on record, not every award won.
+## Data and rebuild
 
-The archetypes come from K-means with four groups on four standardised variables (solo share, headlining share, guest share, career years; random seed 42).
+- [artist_streams.csv](artist_streams.csv) contains the supplied streaming data.
+- [artist_locations.csv](artist_locations.csv) records English Wikipedia locations, coordinates and verification notes. The location scraper is in the notebook.
+- [artist_awards.csv](artist_awards.csv) contains awards and nominations recorded in Wikidata. Coverage varies by artist.
 
-## Rebuild
+From the repository root, rebuild the HTML from its template and the saved CSVs:
 
-Install pandas, plotly, scikit-learn and requests, then run from this folder:
+```sh
+python build_dashboard.py . world_110m.json Music_Streaming_Atlas.html
+```
 
-    python collect_awards.py          # optional: refreshes ../artist_awards.csv from Wikidata
-    python build_dashboard.py .. world_110m.json ../Music_Streaming_Atlas.html
-
-The topology file comes from https://cdn.plot.ly/world_110m.json and is used only for the basemap. Artist origins come only from the confirmed Wikipedia locations in `artist_locations.csv`.
+To refresh the awards CSV from Wikidata, run `python collect_awards.py` before rebuilding. This step requires internet access. The [Plotly topology](https://cdn.plot.ly/world_110m.json) provides the map outlines. Artist locations come from the Wikipedia pages linked in the location CSV.
