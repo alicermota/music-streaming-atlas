@@ -137,6 +137,8 @@ def build(folder, topology_file, output_file):
     plotly_js = (Path(plotly.__file__).parent / 'package_data' / 'plotly.min.js').read_text()
     html = (ROOT / 'dashboard_template.html').read_text()
     html = html.replace('<!-- PLOTLY_JS -->', re.sub(r'</script', lambda _: '<\\/script', plotly_js, flags=re.IGNORECASE))
+    # Embed the original Wrapped-inspired fonts so the dashboard works offline.
+    html = html.replace('/* FONT_FACES */', (ROOT / 'dashboard_fonts.css').read_text())
     html = html.replace('<!-- PROJECT_DATA -->', data)
     output_file.write_text(html)
     return table, validation
