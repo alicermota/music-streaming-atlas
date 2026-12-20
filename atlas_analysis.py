@@ -72,15 +72,13 @@ def fit_profiles(artists):
 
 def merge_awards(artists, awards):
     # Use verified profile counts and explicit zero matches from the reviewed archive.
-    records = awards.copy()
-    has_profile = records['Grammy artist URL'].str.startswith(
+    # Select unique official profile records and reviewed archive estimates.
+    has_profile = awards['Grammy artist URL'].str.startswith(
         'https://www.grammy.com/artists/', na=False)
-    duplicate = records['Grammy artist URL'].duplicated(keep=False)
-    records = records.loc[~(has_profile & duplicate)].copy()
-    has_profile = records['Grammy artist URL'].str.startswith(
-        'https://www.grammy.com/artists/', na=False)
-    archive_zero = records['Match status'].eq('Archive no matched win') & records['Grammy wins'].eq(0)
-    records = records.loc[(has_profile & records['Match status'].eq('Verified')) | archive_zero]
+    duplicate = awards['Grammy artist URL'].duplicated(keep=False)
+    verified = has_profile & awards['Match status'].eq('Verified')
+    archive_zero = awards['Match status'].eq('Archive no matched win') & awards['Grammy wins'].eq(0)
+    records = awards.loc[(verified | archive_zero) & ~(has_profile & duplicate)].copy()
     records = records.rename(columns={'Grammy wins': 'Awards'})
     joined = artists.merge(
         records[['Artist ID', 'Grammy artist URL', 'Awards', 'Match status', 'Archive review']],
@@ -107,8 +105,13 @@ def award_correlations(artists):
     for label, group in groups:
         rows = group.dropna(subset=['Awards', 'Total Streams (billions)'])
         rates = rows.dropna(subset=['Awards per year', 'Streams per year (billions)'])
-        lifetime = rows['Awards'].rank().corr(rows['Total Streams (billions)'].rank()) if len(rows) >= MIN_AWARD_SAMPLE else None
-        annual = rates['Awards per year'].rank().corr(rates['Streams per year (billions)'].rank()) if len(rates) >= MIN_AWARD_SAMPLE else None
+        # Spearman is the Pearson correlation of the ranks of the two variables.
+        lifetime = None
+        annual = None
+        if len(rows) >= MIN_AWARD_SAMPLE:
+            lifetime = rows['Awards'].rank().corr(rows['Total Streams (billions)'].rank())
+        if len(rates) >= MIN_AWARD_SAMPLE:
+            annual = rates['Awards per year'].rank().corr(rates['Streams per year (billions)'].rank())
         comparisons.append({'Debut era': label, 'Lifetime N': len(rows), 'Lifetime Spearman': lifetime,
                             'Annual-rate N': len(rates), 'Annual-rate Spearman': annual})
     return pd.DataFrame(comparisons)

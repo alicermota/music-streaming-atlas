@@ -20,13 +20,15 @@ def read_grammy_profile(html):
     """Read the artist heading and the official Wins counter."""
     soup = BeautifulSoup(html, 'html.parser')
     heading = soup.find('h1')
-    label = soup.find('p', string=lambda value: value and value.strip() == 'Wins')
-    if heading is None or label is None:
+    if heading is None:
         return None
-    count = label.find_next_sibling('p')
-    if count is None or not count.get_text(strip=True).isdigit():
-        return None
-    return heading.get_text(' ', strip=True), int(count.get_text(strip=True))
+    for paragraph in soup.find_all('p'):
+        if paragraph.string and paragraph.string.strip() == 'Wins':
+            count = paragraph.find_next_sibling('p')
+            if count is not None and count.get_text(strip=True).isdigit():
+                return heading.get_text(' ', strip=True), int(count.get_text(strip=True))
+            break
+    return None
 
 
 def refresh():
@@ -60,7 +62,7 @@ def archive_rows(html, year, url):
     rows = []
     if table is None:
         return rows
-    for tr in table.select('tr[data-nomination-id]'):
+    for tr in table.find_all('tr', attrs={'data-nomination-id': True}):
         cells = tr.find_all('td', recursive=False)
         if len(cells) >= 3:
             rows.append({'Year': year, 'Category': cells[0].get_text(' ', strip=True),
@@ -77,8 +79,10 @@ def collect_archive():
     links = {}
     for link in soup.find_all('a', href=True):
         match = re.search(r'Annual Grammy Awards\s*\|\s*(\d{4})', link.get_text(' ', strip=True), re.I)
-        if match and 1959 <= int(match.group(1)) <= 2026:
-            links[int(match.group(1))] = link['href']
+        if match:
+            year = int(match.group(1))
+            if 1959 <= year <= 2026:
+                links[year] = link['href']
     if sorted(links) != list(range(1959, 2027)):
         raise ValueError('The archive index does not contain all 68 ceremonies.')
     rows = []
@@ -86,7 +90,8 @@ def collect_archive():
         response = requests.get(url, timeout=40)
         response.raise_for_status()
         winners = archive_rows(response.content, year, url)
-        if len(winners) < 20 or len({r['Nomination ID'] for r in winners}) != len(winners):
+        winner_table = pd.DataFrame(winners)
+        if len(winners) < 20 or winner_table['Nomination ID'].duplicated().any():
             raise ValueError(f'Incomplete or repeated winner records for {year}')
         rows.extend(winners)
         print(year, len(winners))
@@ -96,8 +101,13 @@ def collect_archive():
 
 def normalise_name(text):
     text = unicodedata.normalize('NFKD', text.casefold()).replace('&', ' and ').replace('$', 's')
-    text = ''.join(c for c in text if not unicodedata.combining(c))
-    return ' '.join(re.findall(r'\w+', text))
+    # Remove accents and punctuation before searching whole names.
+    letters = []
+    for character in text:
+        if not unicodedata.combining(character):
+            letters.append(character)
+    text = ''.join(letters)
+    return re.sub(r'[^\w]+', ' ', text).strip()
 
 
 def review_archive_matches():
@@ -107,15 +117,19 @@ def review_archive_matches():
     if set(archive['Year']) != set(range(1959, 2027)):
         raise ValueError('All 68 years are required for an archive comparison.')
     credits = ' ' + archive['Winner credit'].fillna('').map(normalise_name) + ' '
-    for _, row in records[records['Match status'] == 'Archive no matched win'].iterrows():
+    archive_artists = records[records['Match status'] == 'Archive no matched win']
+    for _, row in archive_artists.iterrows():
         matches = pd.Series(False, index=archive.index)
-        for name in row['Archive searched names'].split(' | '):
+        names = row['Archive searched names'].split(' | ')
+        for name in names:
             term = normalise_name(name)
             if term:
-                matches |= credits.str.contains(' ' + term + ' ', regex=False)
-        if matches.any():
+                name_matches = credits.str.contains(' ' + term + ' ', regex=False)
+                matches = matches | name_matches
+        winner_matches = archive.loc[matches, ['Year', 'Category', 'Winner credit']]
+        if not winner_matches.empty:
             print(row['Artist Name'])
-            print(archive.loc[matches, ['Year', 'Category', 'Winner credit']].to_string(index=False))
+            print(winner_matches.to_string(index=False))
             print('Saved review:', row['Archive review'])
 
 
