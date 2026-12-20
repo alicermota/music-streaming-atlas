@@ -71,18 +71,26 @@ def fit_profiles(artists):
 
 
 def merge_awards(artists, awards):
-    # Only unique Academy profiles with a verified numeric Wins counter are usable.
-    records = awards.loc[awards['Grammy artist URL'].str.startswith(
-        'https://www.grammy.com/artists/', na=False)].copy()
-    records = records.loc[~records['Grammy artist URL'].duplicated(keep=False)]
+    # Use verified profile counts and explicit zero matches from the reviewed archive.
+    records = awards.copy()
+    has_profile = records['Grammy artist URL'].str.startswith(
+        'https://www.grammy.com/artists/', na=False)
+    duplicate = records['Grammy artist URL'].duplicated(keep=False)
+    records = records.loc[~(has_profile & duplicate)].copy()
+    has_profile = records['Grammy artist URL'].str.startswith(
+        'https://www.grammy.com/artists/', na=False)
+    archive_zero = records['Match status'].eq('Archive no matched win') & records['Grammy wins'].eq(0)
+    records = records.loc[(has_profile & records['Match status'].eq('Verified')) | archive_zero]
     records = records.rename(columns={'Grammy wins': 'Awards'})
     joined = artists.merge(
-        records[['Artist ID', 'Grammy artist URL', 'Awards']],
+        records[['Artist ID', 'Grammy artist URL', 'Awards', 'Match status', 'Archive review']],
         on='Artist ID', how='left', validate='one_to_one'
     )
     joined['Awards'] = joined['Awards'].where(joined['Awards'].ge(0))
     joined['Awards status'] = 'Unavailable'
     joined.loc[joined['Awards'].eq(0), 'Awards status'] = 'Zero on record'
+    joined.loc[joined['Awards'].eq(0) & joined['Match status'].eq('Archive no matched win'),
+               'Awards status'] = 'No matched win (archive)'
     joined.loc[joined['Awards'].gt(0), 'Awards status'] = 'At least one on record'
     years = joined['Career Length'].where(joined['Career Length'].gt(0))
     joined['Awards per year'] = joined['Awards'] / years

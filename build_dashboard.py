@@ -113,7 +113,7 @@ def build(folder, topology_file, output_file):
         'Career Length': 'years', 'Total Streams (billions)': 'total', 'Billions per year': 'perYear',
         'Solo %': 'solo', 'Host %': 'host', 'Feature %': 'feat', 'Split mismatch': 'mismatch',
         'Archetype': 'arch', 'Fast riser': 'fast', 'Awards': 'awards',
-        'Awards per year': 'awardRate', 'Awards status': 'awardStatus', 'Debut era': 'era',
+        'Awards per year': 'awardRate', 'Awards status': 'awardStatus', 'Match status': 'awardMethod', 'Archive review': 'archiveReview', 'Debut era': 'era',
         'Collaborative (%)': 'collab', 'Grammy artist URL': 'grammyUrl', 'Place': 'place', 'Latitude': 'lat', 'Longitude': 'lon',
         'Wikipedia article': 'artistUrl', 'Wikipedia place': 'placeUrl',
     }

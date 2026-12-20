@@ -215,7 +215,7 @@ code{font-size:.92em;color:var(--white)}
     <section class="card">
       <div class="card-head"><h2>Grammy wins and streams</h2><div class="seg" role="group" aria-label="Grammy win measures"><button id="award-lifetime" aria-pressed="true">Lifetime</button><button id="award-annual" aria-pressed="false">Per career year</button></div></div>
       <div id="c-awards" class="chart tall"></div>
-      <p class="note">Wins are from the Recording Academy’s artist profiles through the 68th Grammy Awards (2026). Only verified profiles enter the analysis. Missing profiles are unavailable.</p>
+      <p class="note">Wins are from the Recording Academy’s artist profiles through the 68th Grammy Awards (2026). For artists without a profile, a complete winners-archive name and alias search supplies an estimated zero when no recipient matches. Open markers indicate these archive-derived zeros.</p>
     </section>
     <div class="two">
       <section class="card">
@@ -244,6 +244,7 @@ code{font-size:.92em;color:var(--white)}
         </tr></thead>
         <tbody id="rows"></tbody>
       </table></div>
+      <p class="note">* Zero estimated from the complete winners archive.</p>
       <div class="pagination"><span id="page-status" aria-live="polite"></span><div><button id="prev" class="secondary">Previous</button><button id="next" class="secondary">Next</button></div></div>
     </section>
   </div>
@@ -263,7 +264,7 @@ code{font-size:.92em;color:var(--white)}
       <p id="coverage-text"></p>
 
 
-      <p><strong>Grammy wins.</strong> The Recording Academy’s artist profile has a numeric Wins counter. The saved CSV records its value and profile URL. Zero means the official profile reports zero wins. Artists without a verified official profile are unavailable and excluded from the correlation. Awards from other ceremonies and nominations are excluded. Spearman correlation is calculated for the artists with verified counts.</p>
+      <p><strong>Grammy wins.</strong> The Recording Academy’s artist profile has a numeric Wins counter. The saved CSV records the official profile count and URL where available. For remaining artists, the winners tables from all 68 ceremonies (1959–2026) were searched by name and known aliases. An archive-derived zero means no recipient was matched, and may miss an unrecorded alias. The profile-only comparison shows how this assumption affects the results. Only competitive Grammy wins are counted.</p>
       <p><strong>Map.</strong> Origins are the Wikipedia-confirmed places in <code>artist_locations.csv</code>. Regions group the dataset's country column and are only used for comparison.</p>
       <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.grammy.com/awards/">Recording Academy</a> for Grammy wins, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
     </div></section>
@@ -423,7 +424,7 @@ function applyPlace(place){
   $('title').focus({preventScroll:true});
 }
 
-const BUCKETS=[['None',a=>a===0],['1–4',a=>a>=1&&a<=4],['5–14',a=>a>=5&&a<=14],['15 or more',a=>a>=15]];
+const BUCKETS=[['0 wins',a=>a===0],['1–4',a=>a>=1&&a<=4],['5–14',a=>a>=5&&a<=14],['15 or more',a=>a>=15]];
 function drawAwards(rows){
   const aw=rows.filter(a=>a.awards!=null && a.total>0);
   const annual=state.awardMode==='annual';
@@ -434,15 +435,15 @@ function drawAwards(rows){
   if(!plotted.length) empty('c-awards','No usable Grammy win and stream pairs for this selection');
   else {
     Plotly.react('c-awards', [{type:'scatter',mode:'markers',x:plotted.map(x),y:plotted.map(y),
-      text:plotted.map(a=>esc(a.name)),customdata:plotted.map(a=>a.id),
-      marker:{color:plotted.map(a=>ARCH[a.arch]?.color ?? '#c4c4c4'),size:8,opacity:.75},
+      text:plotted.map(a=>esc(a.name)+'<br>'+esc(a.awardStatus)),customdata:plotted.map(a=>a.id),
+      marker:{color:plotted.map(a=>ARCH[a.arch]?.color ?? '#c4c4c4'),symbol:plotted.map(a=>a.awardMethod==='Archive no matched win'?'circle-open':'circle'),size:8,opacity:.75},
       hovertemplate:'%{text}<br>Grammy wins: %{x:.2f}<br>Streams: %{y:.2f} bn<extra></extra>'}],
       Object.assign({}, base, {xaxis:axis({title:{text:annual?'Grammy wins per career year':'Grammy wins'}}),
         yaxis:axis({title:{text:annual?'Streams per career year (bn)':'Total streams (bn)'}})}), CFG)
       .then(()=>onPick('c-awards',p=>p.customdata));
   }
   const format=r=>r==null?'—':r.toFixed(2);
-  $('awards-era').innerHTML=[['Overall',aw],...ERAS.map(era=>[era,aw.filter(a=>a.era===era)])].map(([era,group])=>{
+  $('awards-era').innerHTML=[['Overall',aw],['Verified profiles only',aw.filter(a=>a.awardMethod==='Verified')],...ERAS.map(era=>[era,aw.filter(a=>a.era===era)])].map(([era,group])=>{
     const rates=group.filter(a=>a.awardRate!=null && a.perYear!=null);
     return `<tr><td>${era}</td><td class="number">${group.length}</td>
       <td class="number">${format(pairedCorrelation(group,a=>a.awards,a=>a.total))}</td>
@@ -456,9 +457,10 @@ function drawAwards(rows){
     `<tr class="row" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button></td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
   const zero=rows.filter(a=>a.awardStatus==='Zero on record').length;
   const missing=rows.filter(a=>a.awardStatus==='Unavailable').length;
-  const any=rows.length-zero-missing;
+  const inferred=rows.filter(a=>a.awardStatus==='No matched win (archive)').length;
+  const any=rows.length-zero-inferred-missing;
   const correlation=pairedCorrelation(plotted,x,y);
-  $('awards-finding').textContent=`${zero} artists have zero verified Grammy wins, ${any} have at least one, and ${missing} have unavailable Grammy win counts. This chart includes ${plotted.length} artists. `
+  $('awards-finding').textContent=`${any} artists have at least one Grammy win, ${zero} have verified zero wins, ${inferred} have no matched winning credit in the archive, and ${missing} remain unavailable. This chart includes ${plotted.length} artists. `
     + (correlation==null ? 'There are too few usable pairs or too little variation for a correlation.'
       : `Spearman ρ = ${correlation.toFixed(2)} for the selected measure. This describes association.`);
 
@@ -471,7 +473,7 @@ function drawTable(rows){
   const pages=Math.max(1, Math.ceil(sorted.length/PAGE)); state.page=Math.min(state.page, pages-1);
   $('rows').innerHTML=sorted.slice(state.page*PAGE, state.page*PAGE+PAGE).map(a=>
     `<tr class="row${a.id===state.selected?' active':''}" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button>${a.fast?'<span class="tag">fast riser</span>':''}</td><td>${esc(a.genre)}</td><td>${chip(a)}</td><td>${esc(a.country)}</td>`
-    +`<td class="number">${fmtB(a.total)}</td><td class="number">${a.awards??'—'}</td><td class="number">${a.years} yrs</td><td class="number">${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</td></tr>`).join('')
+    +`<td class="number">${fmtB(a.total)}</td><td class="number">${a.awards??'—'}${a.awardMethod==='Archive no matched win'?'*':''}</td><td class="number">${a.years} yrs</td><td class="number">${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</td></tr>`).join('')
     || '<tr><td colspan="8" class="muted">No artists match the filters.</td></tr>';
   $('page-status').textContent = sorted.length ? `${state.page*PAGE+1}–${Math.min(sorted.length,(state.page+1)*PAGE)} of ${sorted.length} artists` : '';
   $('prev').disabled=state.page===0; $('next').disabled=state.page>=pages-1;
@@ -485,8 +487,9 @@ function drawDetails(){
     <div class="legend">${Object.keys(SPLIT).map(k=>`<span><span class="dot" style="background:${SPLIT[k].color}"></span>${SPLIT[k].label} ${pct(a[k])}</span>`).join('')}</div>
     ${a.mismatch?'<p class="muted" style="font-size:12px;margin-top:8px">Split mismatch: the lead and feature figures for this artist do not add up to the total.</p>':''}
     <dl><dt>Total streams</dt><dd>${fmtB(a.total)} (#${a.rank})</dd><dt>Debut</dt><dd>${a.debut} · ${a.years} yrs</dd><dt>Streams per career year</dt><dd>${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</dd>
-    <dt>Grammy wins</dt><dd>${a.awards??'unavailable'}</dd><dt>Grammy wins per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
-    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.grammyUrl?`<a href="${esc(a.grammyUrl)}" target="_blank" rel="noopener">Recording Academy artist profile</a>`:''}</div>`;
+    <dt>Grammy wins</dt><dd>${a.awards??'unavailable'}</dd><dt>Grammy evidence</dt><dd>${esc(a.awardStatus)}</dd><dt>Grammy wins per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
+    ${a.awardMethod==='Archive no matched win'?`<p class="muted" style="font-size:12px">${esc(a.archiveReview)} Estimated from archive search.</p>`:''}
+    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.grammyUrl?`<a href="${esc(a.grammyUrl)}" target="_blank" rel="noopener">Recording Academy artist profile</a>`:a.awardMethod==='Archive no matched win'?'<a href="https://www.grammy.com/awards/" target="_blank" rel="noopener">Recording Academy winners archive</a>':''}</div>`;
 }
 function select(id){ state.selected=Number(id); drawDetails(); if(state.view==='artists') drawTable(filtered()); }
 

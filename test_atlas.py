@@ -52,11 +52,16 @@ class AtlasTests(unittest.TestCase):
         records = pd.DataFrame({'Artist ID': [229, 449, 1000],
                                 'Grammy artist URL': ['https://www.grammy.com/artists/a/1/', None,
                                                       'https://www.grammy.com/artists/b/2/'],
-                                'Grammy wins': [0, None, 1]})
+                                'Grammy wins': [0, None, 1],
+                                'Match status': ['Verified', 'Unavailable', 'Verified'],
+                                'Archive review': [None, None, None]})
         table = merge_awards(artists, records)
         self.assertEqual(table['Awards status'].tolist(), ['Zero on record', 'Unavailable', 'At least one on record'])
         self.assertEqual(table.loc[0, 'Awards per year'], 0)
         self.assertTrue(pd.isna(table.loc[2, 'Awards per year']))
+        records.loc[1, 'Match status'] = 'Archive no matched win'
+        records.loc[1, 'Grammy wins'] = 0
+        self.assertEqual(merge_awards(artists, records).loc[1, 'Awards status'], 'No matched win (archive)')
 
     def test_grammy_profile_reads_wins_only(self):
         html = '<h1>Artist</h1><div><p>Wins</p><p>3</p></div><div><p>Nominations</p><p>12</p></div>'

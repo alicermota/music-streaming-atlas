@@ -1,501 +1,501 @@
-Artist ID,Artist Name,Grammy artist name,Grammy artist URL,Grammy wins,Match status,Collected on
-0,Drake,Drake,https://www.grammy.com/artists/drake/12370/,5,Verified,2026-12-20
-1,Taylor Swift,Taylor Swift,https://www.grammy.com/artists/taylor-swift/15450/,14,Verified,2026-12-20
-2,Bad Bunny,Bad Bunny,https://www.grammy.com/artists/bad-bunny/243129/,6,Verified,2026-12-20
-3,The Weeknd,The Weeknd,https://www.grammy.com/artists/the-weeknd/24884/,4,Verified,2026-12-20
-4,Justin Bieber,Justin Bieber,https://www.grammy.com/artists/justin-bieber/10220/,2,Verified,2026-12-20
-5,Ariana Grande,Ariana Grande,https://www.grammy.com/artists/ariana-grande/18441/,3,Verified,2026-12-20
-6,Travis Scott,Travis Scott,https://www.grammy.com/artists/travis-scott/24827/,0,Verified,2026-12-20
-7,Kanye West,Kanye West,https://www.grammy.com/artists/kanye-west/6900/,24,Verified,2026-12-20
-8,Ed Sheeran,Ed Sheeran,https://www.grammy.com/artists/ed-sheeran/6178/,4,Verified,2026-12-20
-9,Eminem,Eminem,https://www.grammy.com/artists/eminem/8580/,15,Verified,2026-12-20
-10,Rihanna,Rihanna,https://www.grammy.com/artists/rihanna/5943/,9,Verified,2026-12-20
-11,Billie Eilish,Billie Eilish,https://www.grammy.com/artists/billie-eilish/251741/,10,Verified,2026-12-20
-12,Bruno Mars,Bruno Mars,https://www.grammy.com/artists/bruno-mars/5082/,16,Verified,2026-12-20
-13,Kendrick Lamar,Kendrick Lamar,https://www.grammy.com/artists/kendrick-lamar/17949/,27,Verified,2026-12-20
-14,Post Malone,Post Malone,https://www.grammy.com/artists/post-malone/243389/,0,Verified,2026-12-20
-15,J Balvin,J Balvin,https://www.grammy.com/artists/j-balvin/243132/,0,Verified,2026-12-20
-16,Future,Future,https://www.grammy.com/artists/future/19716/,3,Verified,2026-12-20
-17,BTS,BTS,https://www.grammy.com/artists/bts/287749/,0,Verified,2026-12-20
-18,Ozuna,,,,No verified profile,2026-12-20
-19,Coldplay,Coldplay,https://www.grammy.com/artists/coldplay/10952/,7,Verified,2026-12-20
-20,Juice WRLD,,,,No verified profile,2026-12-20
-21,Chris Brown,Chris Brown,https://www.grammy.com/artists/chris-brown/2927/,2,Verified,2026-12-20
-22,Nicki Minaj,Nicki Minaj,https://www.grammy.com/artists/nicki-minaj/4579/,0,Verified,2026-12-20
-23,Lana Del Rey,Lana Del Rey,https://www.grammy.com/artists/lana-del-rey/17822/,0,Verified,2026-12-20
-24,David Guetta,David Guetta,https://www.grammy.com/artists/david-guetta/12848/,2,Verified,2026-12-20
-25,Dua Lipa,Dua Lipa,https://www.grammy.com/artists/dua-lipa/243376/,3,Verified,2026-12-20
-26,Daddy Yankee,Daddy Yankee,https://www.grammy.com/artists/daddy-yankee/9370/,0,Verified,2026-12-20
-27,Rauw Alejandro,Rauw Alejandro,https://www.grammy.com/artists/rauw-alejandro/37876/,0,Verified,2026-12-20
-28,Anuel AA,,,,No verified profile,2026-12-20
-29,XXXTENTACION,,,,No verified profile,2026-12-20
-30,Imagine Dragons,Imagine Dragons,https://www.grammy.com/artists/imagine-dragons/18215/,1,Verified,2026-12-20
-31,Lil Wayne,Lil Wayne,https://www.grammy.com/artists/lil-wayne/4037/,5,Verified,2026-12-20
-32,21 Savage,21 Savage,https://www.grammy.com/artists/21-savage/243580/,1,Verified,2026-12-20
-33,SZA,SZA,https://www.grammy.com/artists/solana-rowe/32514/,7,Verified,2026-12-20
-34,Arijit Singh,,,,No verified profile,2026-12-20
-35,Lady Gaga,Lady Gaga,https://www.grammy.com/artists/lady-gaga/3611/,16,Verified,2026-12-20
-36,KAROL G,KAROL G,https://www.grammy.com/artists/karol-g/38087/,1,Verified,2026-12-20
-37,Lil Baby,Lil Baby,https://www.grammy.com/artists/lil-baby/251874/,1,Verified,2026-12-20
-38,Maroon 5,Maroon 5,https://www.grammy.com/artists/maroon-5/13090/,3,Verified,2026-12-20
-39,Khalid,Khalid,https://www.grammy.com/artists/khalid/187821/,0,Verified,2026-12-20
-40,Beyoncé,Beyoncé,https://www.grammy.com/artists/beyonce-knowles/12474/,35,Verified,2026-12-20
-41,Maluma,Maluma,https://www.grammy.com/artists/maluma/251895/,0,Verified,2026-12-20
-42,Feid,Feid,https://www.grammy.com/artists/feid/57896/,0,Verified,2026-12-20
-43,Calvin Harris,Calvin Harris,https://www.grammy.com/artists/calvin-harris/3679/,1,Verified,2026-12-20
-44,Myke Towers,,,,No verified profile,2026-12-20
-45,Linkin Park,Linkin Park,https://www.grammy.com/artists/linkin-park/4003/,2,Verified,2026-12-20
-46,Peso Pluma,Peso Pluma,https://www.grammy.com/artists/peso-pluma/54091/,1,Verified,2026-12-20
-47,J. Cole,J. Cole,https://www.grammy.com/artists/j-cole/1324/,2,Verified,2026-12-20
-48,Lil Uzi Vert,Lil Uzi Vert,https://www.grammy.com/artists/lil-uzi-vert/32368/,0,Verified,2026-12-20
-49,Sia,Sia,https://www.grammy.com/artists/sia/15372/,0,Verified,2026-12-20
-50,Doja Cat,Doja Cat,https://www.grammy.com/artists/doja-cat/287205/,1,Verified,2026-12-20
-51,Shakira,Shakira,https://www.grammy.com/artists/shakira/17393/,4,Verified,2026-12-20
-52,Morgan Wallen,Morgan Wallen,https://www.grammy.com/artists/morgan-wallen/58190/,0,Verified,2026-12-20
-53,Young Thug,Young Thug,https://www.grammy.com/artists/jeffery-lamar-williams/245883/,1,Verified,2026-12-20
-54,Farruko,Farruko,https://www.grammy.com/artists/farruko/51741/,0,Verified,2026-12-20
-55,Shawn Mendes,Shawn Mendes,https://www.grammy.com/artists/shawn-mendes/243416/,0,Verified,2026-12-20
-56,Harry Styles,Harry Styles,https://www.grammy.com/artists/harry-styles/287522/,3,Verified,2026-12-20
-57,Queen,Queen,https://www.grammy.com/artists/queen/16364/,0,Verified,2026-12-20
-58,Sam Smith,Sam Smith,https://www.grammy.com/artists/sam-smith/18713/,5,Verified,2026-12-20
-59,One Direction,,,,No verified profile,2026-12-20
-60,Metro Boomin,Metro Boomin,https://www.grammy.com/artists/metro-boomin/51984/,0,Verified,2026-12-20
-61,Olivia Rodrigo,Olivia Rodrigo,https://www.grammy.com/artists/olivia-rodrigo/38411/,3,Verified,2026-12-20
-62,Adele,Adele,https://www.grammy.com/artists/adele/528/,16,Verified,2026-12-20
-63,Pritam,,,,No verified profile,2026-12-20
-64,Katy Perry,Katy Perry,https://www.grammy.com/artists/katy-perry/5726/,0,Verified,2026-12-20
-65,Gunna,Gunna,https://www.grammy.com/artists/gunna/251787/,0,Verified,2026-12-20
-66,Arctic Monkeys,Arctic Monkeys,https://www.grammy.com/artists/arctic-monkeys/7618/,0,Verified,2026-12-20
-67,Fuerza Regida,Fuerza Regida,https://www.grammy.com/artists/fuerza-regida/61549/,0,Verified,2026-12-20
-68,Junior H,,,,No verified profile,2026-12-20
-69,"Tyler, The Creator","Tyler, The Creator",https://www.grammy.com/artists/tyler-creator/6629/,3,Verified,2026-12-20
-70,Selena Gomez,Selena Gomez,https://www.grammy.com/artists/selena-gomez/38106/,0,Verified,2026-12-20
-71,Ty Dolla $ign,Ty Dolla $ign,https://www.grammy.com/artists/ty-dolla-ign/252042/,0,Verified,2026-12-20
-72,The Beatles,The Beatles,https://www.grammy.com/artists/beatles/16293/,8,Verified,2026-12-20
-73,Pitbull,Pitbull,https://www.grammy.com/artists/pitbull/19292/,1,Verified,2026-12-20
-74,Nicky Jam,,,,No verified profile,2026-12-20
-75,Playboi Carti,Playboi Carti,https://www.grammy.com/artists/jordan-terrell-carter/38378/,0,Verified,2026-12-20
-76,Halsey,Halsey,https://www.grammy.com/artists/halsey/19756/,0,Verified,2026-12-20
-77,Wiz Khalifa,Wiz Khalifa,https://www.grammy.com/artists/cameron-thomaz/10512/,0,Verified,2026-12-20
-78,Michael Jackson,Michael Jackson,https://www.grammy.com/artists/michael-jackson/13202/,13,Verified,2026-12-20
-79,Sabrina Carpenter,Sabrina Carpenter,https://www.grammy.com/artists/sabrina-carpenter/57838/,2,Verified,2026-12-20
-80,Frank Ocean,Frank Ocean,https://www.grammy.com/artists/frank-ocean/15669/,2,Verified,2026-12-20
-81,Die drei ???,,,,No verified profile,2026-12-20
-82,JAŸ-Z,Jay Z,https://www.grammy.com/artists/jay-z/9815/,25,Verified,2026-12-20
-83,A$AP Rocky,A$AP Rocky,https://www.grammy.com/artists/rakim-mayers/17993/,0,Verified,2026-12-20
-84,Miley Cyrus,Miley Cyrus,https://www.grammy.com/artists/miley-cyrus/18384/,3,Verified,2026-12-20
-85,The Chainsmokers,The Chainsmokers,https://www.grammy.com/artists/chainsmokers/20109/,1,Verified,2026-12-20
-86,Marshmello,Marshmello,https://www.grammy.com/artists/marshmello/38281/,0,Verified,2026-12-20
-87,Cardi B,Cardi B,https://www.grammy.com/artists/cardi-b/186981/,1,Verified,2026-12-20
-88,Twenty One Pilots,Twenty One Pilots,https://www.grammy.com/artists/twenty-one-pilots/20162/,1,Verified,2026-12-20
-89,Disney,,,,No verified profile,2026-12-20
-90,Arcángel,,,,No verified profile,2026-12-20
-91,Red Hot Chili Peppers,Red Hot Chili Peppers,https://www.grammy.com/artists/red-hot-chili-peppers/16367/,3,Verified,2026-12-20
-92,Camila Cabello,Camila Cabello,https://www.grammy.com/artists/camila-cabello/243167/,0,Verified,2026-12-20
-93,$uicideboy$,,,,No verified profile,2026-12-20
-94,OneRepublic,OneRepublic,https://www.grammy.com/artists/onerepublic/17690/,0,Verified,2026-12-20
-95,Avicii,Avicii,https://www.grammy.com/artists/avicii/1146/,0,Verified,2026-12-20
-96,Diplo,Diplo,https://www.grammy.com/artists/diplo/8548/,3,Verified,2026-12-20
-97,Snoop Dogg,Snoop Dogg,https://www.grammy.com/artists/calvin-broadus/14274/,0,Verified,2026-12-20
-98,Romeo Santos,Romeo Santos,https://www.grammy.com/artists/romeo-santos/6143/,0,Verified,2026-12-20
-99,50 Cent,50 Cent,https://www.grammy.com/artists/50-cent/2468/,1,Verified,2026-12-20
-100,Natanael Cano,,,,No verified profile,2026-12-20
-101,YoungBoy Never Broke Again,Youngboy Never Broke Again,https://www.grammy.com/artists/youngboy-never-broke-again/38591/,0,Verified,2026-12-20
-102,Mac Miller,Mac Miller,https://www.grammy.com/artists/mac-miller/243424/,0,Verified,2026-12-20
-103,DaBaby,DaBaby,https://www.grammy.com/artists/dababy/251721/,0,Verified,2026-12-20
-104,Don Toliver,Don Toliver,https://www.grammy.com/artists/caleb-zackery-toliver/38521/,0,Verified,2026-12-20
-105,Zach Bryan,Zach Bryan,https://www.grammy.com/artists/zach-bryan/51631/,1,Verified,2026-12-20
-106,Kygo,,,,No verified profile,2026-12-20
-107,Sech,,,,No verified profile,2026-12-20
-108,The Neighbourhood,,,,No verified profile,2026-12-20
-109,Quavo,Quavo,https://www.grammy.com/artists/quavo/188366/,0,Verified,2026-12-20
-110,Henrique & Juliano,,,,No verified profile,2026-12-20
-111,Luke Combs,Luke Combs,https://www.grammy.com/artists/luke-combs/243187/,0,Verified,2026-12-20
-112,Elton John,Elton John,https://www.grammy.com/artists/elton-john/12074/,5,Verified,2026-12-20
-113,Manuel Turizo,,,,No verified profile,2026-12-20
-114,Trippie Redd,,,,No verified profile,2026-12-20
-115,Tate McRae,Tate McRae,https://www.grammy.com/artists/tate-mcrae/61355/,0,Verified,2026-12-20
-116,Lil Peep,,,,No verified profile,2026-12-20
-117,Metallica,Metallica,https://www.grammy.com/artists/metallica/10686/,9,Verified,2026-12-20
-118,Don Omar,,,,No verified profile,2026-12-20
-119,USHER,Usher,https://www.grammy.com/artists/usher/16167/,8,Verified,2026-12-20
-120,Charlie Puth,Charlie Puth,https://www.grammy.com/artists/charlie-puth/19302/,0,Verified,2026-12-20
-121,Justin Timberlake,Justin Timberlake,https://www.grammy.com/artists/justin-timberlake/15478/,10,Verified,2026-12-20
-122,Tiësto,Tiësto,https://www.grammy.com/artists/tiesto/12687/,1,Verified,2026-12-20
-123,Sean Paul,Sean Paul,https://www.grammy.com/artists/sean-paul/5496/,1,Verified,2026-12-20
-124,Tyga,Tyga,https://www.grammy.com/artists/tyga/7007/,0,Verified,2026-12-20
-125,Kali Uchis,Kali Uchis,https://www.grammy.com/artists/kali-uchis/188816/,1,Verified,2026-12-20
-126,Kodak Black,,,,No verified profile,2026-12-20
-127,Jason Derulo,,,,No verified profile,2026-12-20
-128,BLACKPINK,,,,No verified profile,2026-12-20
-129,JHAYCO,,,,No verified profile,2026-12-20
-130,Bebe Rexha,Bebe Rexha,https://www.grammy.com/artists/bebe-rexha/243493/,0,Verified,2026-12-20
-131,Daft Punk,Daft Punk,https://www.grammy.com/artists/daft-punk/8207/,6,Verified,2026-12-20
-132,Luis Miguel,Luis Miguel,https://www.grammy.com/artists/luis-miguel/13087/,6,Verified,2026-12-20
-133,Demi Lovato,Demi Lovato,https://www.grammy.com/artists/demi-lovato/19851/,0,Verified,2026-12-20
-134,Akon,Akon,https://www.grammy.com/artists/akon/1615/,0,Verified,2026-12-20
-135,AC/DC,AC/DC,https://www.grammy.com/artists/acdc/7121/,1,Verified,2026-12-20
-136,Sebastian Yatra,Sebastian Yatra,https://www.grammy.com/artists/sebastian-yatra/252066/,0,Verified,2026-12-20
-137,Carín León,Carín León,https://www.grammy.com/artists/carin-leon/58001/,2,Verified,2026-12-20
-138,Alan Walker,,,,No verified profile,2026-12-20
-139,A Boogie Wit da Hoodie,,,,No verified profile,2026-12-20
-140,Fleetwood Mac,Fleetwood Mac,https://www.grammy.com/artists/fleetwood-mac/7759/,2,Verified,2026-12-20
-141,Hozier,Andrew Hozier-Byrne,https://www.grammy.com/artists/andrew-hozier-byrne/18491/,0,Verified,2026-12-20
-142,Ellie Goulding,Ellie Goulding,https://www.grammy.com/artists/ellie-goulding/19043/,0,Verified,2026-12-20
-143,Radiohead,Radiohead,https://www.grammy.com/artists/radiohead/8042/,3,Verified,2026-12-20
-144,Big Sean,Big Sean,https://www.grammy.com/artists/big-sean/355/,0,Verified,2026-12-20
-145,Flo Rida,Flo Rida,https://www.grammy.com/artists/flo-rida/2119/,0,Verified,2026-12-20
-146,P!nk,P!nk,https://www.grammy.com/artists/pink/5361/,3,Verified,2026-12-20
-147,Nirvana,Nirvana,https://www.grammy.com/artists/nirvana/8026/,1,Verified,2026-12-20
-148,Pop Smoke,Pop Smoke,https://www.grammy.com/artists/smoke/6486/,0,Verified,2026-12-20
-149,Britney Spears,Britney Spears,https://www.grammy.com/artists/britney-spears/15406/,1,Verified,2026-12-20
-150,James Arthur,,,,No verified profile,2026-12-20
-151,Tory Lanez,Daystar Peterson,https://www.grammy.com/artists/daystar-peterson/19939/,0,Verified,2026-12-20
-152,Pharrell Williams,Pharrell Williams,https://www.grammy.com/artists/pharrell-williams/7310/,14,Verified,2026-12-20
-153,DJ Snake,DJ Snake,https://www.grammy.com/artists/dj-snake/8927/,0,Verified,2026-12-20
-154,Daniel Caesar,Daniel Caesar,https://www.grammy.com/artists/daniel-caesar/186956/,1,Verified,2026-12-20
-155,Black Eyed Peas,Black Eyed Peas,https://www.grammy.com/artists/black-eyed-peas/8292/,6,Verified,2026-12-20
-156,Swae Lee,Khalif Brown,https://www.grammy.com/artists/khalif-brown/19591/,0,Verified,2026-12-20
-157,Shreya Ghoshal,,,,No verified profile,2026-12-20
-158,Duki,,,,No verified profile,2026-12-20
-159,Bizarrap,,,,No verified profile,2026-12-20
-160,Migos,Migos,https://www.grammy.com/artists/migos/189136/,0,Verified,2026-12-20
-161,The Kid LAROI,The Kid LAROI,https://www.grammy.com/artists/charlton-kenneth/38213/,0,Verified,2026-12-20
-162,Marília Mendonça,,,,No verified profile,2026-12-20
-163,Anitta,Anitta,https://www.grammy.com/artists/anitta/51568/,0,Verified,2026-12-20
-164,Green Day,Green Day,https://www.grammy.com/artists/green-day/7433/,4,Verified,2026-12-20
-165,Lil Durk,Lil Durk,https://www.grammy.com/artists/durk-banks/35965/,1,Verified,2026-12-20
-166,Polo G,,,,No verified profile,2026-12-20
-167,A.R. Rahman,A.R. Rahman,https://www.grammy.com/artists/ar-rahman/6529/,2,Verified,2026-12-20
-168,G-Eazy,,,,No verified profile,2026-12-20
-169,Kid Cudi,Kid Cudi,https://www.grammy.com/artists/kid-cudi/3807/,1,Verified,2026-12-20
-170,Justin Quiles,,,,No verified profile,2026-12-20
-171,Bob Marley & The Wailers,,,,No verified profile,2026-12-20
-172,Stray Kids,,,,No verified profile,2026-12-20
-173,Anirudh Ravichander,,,,No verified profile,2026-12-20
-174,Ne-Yo,Ne-Yo,https://www.grammy.com/artists/ne-yo/5109/,3,Verified,2026-12-20
-175,Gucci Mane,Gucci Mane,https://www.grammy.com/artists/gucci-mane/251784/,0,Verified,2026-12-20
-176,ROSALÍA,ROSALÍA,https://www.grammy.com/artists/rosalia/251995/,2,Verified,2026-12-20
-177,Charli xcx,Charli XCX,https://www.grammy.com/artists/charli-xcx/18360/,3,Verified,2026-12-20
-178,Joji,,,,No verified profile,2026-12-20
-179,Fall Out Boy,Fall Out Boy,https://www.grammy.com/artists/fall-out-boy/14688/,0,Verified,2026-12-20
-180,PARTYNEXTDOOR,,,,No verified profile,2026-12-20
-181,Jorge & Mateus,,,,No verified profile,2026-12-20
-182,Offset,Offset,https://www.grammy.com/artists/offset/32424/,0,Verified,2026-12-20
-183,Panic! At The Disco,Panic At The Disco,https://www.grammy.com/artists/panic-disco/7935/,0,Verified,2026-12-20
-184,Tame Impala,Tame Impala,https://www.grammy.com/artists/tame-impala/18245/,2,Verified,2026-12-20
-185,Quevedo,,,,No verified profile,2026-12-20
-186,Morat,,,,No verified profile,2026-12-20
-187,Zara Larsson,Zara Larsson,https://www.grammy.com/artists/zara-larsson/61319/,0,Verified,2026-12-20
-188,Tito Double P,Tito Double P,https://www.grammy.com/artists/tito-double-p/,0,Verified,2026-12-20
-189,Jul,,,,No verified profile,2026-12-20
-190,2Pac,2Pac,https://www.grammy.com/artists/2pac/7233/,0,Verified,2026-12-20
-191,Gorillaz,Gorillaz,https://www.grammy.com/artists/gorillaz/10597/,1,Verified,2026-12-20
-192,Lewis Capaldi,Lewis Capaldi,https://www.grammy.com/artists/lewis-capaldi/251691/,0,Verified,2026-12-20
-193,Grupo Frontera,Grupo Frontera,https://www.grammy.com/artists/grupo-frontera/61551/,0,Verified,2026-12-20
-194,Camilo,Camilo,https://www.grammy.com/artists/camilo/287164/,0,Verified,2026-12-20
-195,Lenny Tavárez,,,,No verified profile,2026-12-20
-196,2 Chainz,2 Chainz,https://www.grammy.com/artists/tauheed-epps/7645/,1,Verified,2026-12-20
-197,NF,,,,No verified profile,2026-12-20
-198,Bryson Tiller,Bryson Tiller,https://www.grammy.com/artists/bryson-tiller/20036/,0,Verified,2026-12-20
-199,Rels B,,,,No verified profile,2026-12-20
-200,Roddy Ricch,Roddy Ricch,https://www.grammy.com/artists/rodrick-moore/34887/,1,Verified,2026-12-20
-201,Guns N' Roses,Guns N’ Roses,https://www.grammy.com/artists/guns-n-roses/7805/,0,Verified,2026-12-20
-202,Mariah Carey,Mariah Carey,https://www.grammy.com/artists/mariah-carey/856/,5,Verified,2026-12-20
-203,Noah Kahan,Noah Kahan,https://www.grammy.com/artists/noah-kahan/54009/,0,Verified,2026-12-20
-204,Megan Thee Stallion,Megan Thee Stallion,https://www.grammy.com/artists/megan-pete/35996/,3,Verified,2026-12-20
-205,Christian Nodal,Christian Nodal,https://www.grammy.com/artists/christian-nodal/287422/,0,Verified,2026-12-20
-206,Brent Faiyaz,Brent Faiyaz,https://www.grammy.com/artists/brent-faiyaz/187316/,0,Verified,2026-12-20
-207,Martin Garrix,,,,No verified profile,2026-12-20
-208,Banda MS de Sergio Lizárraga,,,,No verified profile,2026-12-20
-209,Pink Floyd,Pink Floyd,https://www.grammy.com/artists/pink-floyd/15905/,1,Verified,2026-12-20
-210,mgk,Machine Gun Kelly,https://www.grammy.com/artists/machine-gun-kelly/51936/,0,Verified,2026-12-20
-211,Wisin & Yandel,Wisin y Yandel,https://www.grammy.com/artists/wisin-y-yandel/16389/,1,Verified,2026-12-20
-212,Dr. Dre,Dr. Dre,https://www.grammy.com/artists/dr-dre/2199/,7,Verified,2026-12-20
-213,Mora,Mora,https://www.grammy.com/artists/mora/52001/,0,Verified,2026-12-20
-214,Cigarettes After Sex,,,,No verified profile,2026-12-20
-215,Childish Gambino,Childish Gambino,https://www.grammy.com/artists/childish-gambino/18365/,5,Verified,2026-12-20
-216,Wisin,,,,No verified profile,2026-12-20
-217,Major Lazer,Major Lazer,https://www.grammy.com/artists/major-lazer/38620/,0,Verified,2026-12-20
-218,John Mayer,John Mayer,https://www.grammy.com/artists/john-mayer/14891/,7,Verified,2026-12-20
-219,Miguel,Miguel,https://www.grammy.com/artists/miguel/4571/,1,Verified,2026-12-20
-220,Lil Nas X,Lil Nas X,https://www.grammy.com/artists/montero-lamar-hill/251875/,2,Verified,2026-12-20
-221,System Of A Down,System Of A Down,https://www.grammy.com/artists/system-down/6694/,1,Verified,2026-12-20
-222,Logic,Logic,https://www.grammy.com/artists/sir-robert-bryson-hall-ii/32370/,0,Verified,2026-12-20
-223,ABBA,ABBA,https://www.grammy.com/artists/abba/38599/,0,Verified,2026-12-20
-224,Becky G,,,,No verified profile,2026-12-20
-225,Yandel,Yandel,https://www.grammy.com/artists/yandel/61534/,1,Verified,2026-12-20
-226,Enrique Iglesias,Enrique Iglesias,https://www.grammy.com/artists/enrique-iglesias/13583/,1,Verified,2026-12-20
-227,Lil Yachty,Lil Yachty,https://www.grammy.com/artists/lil-yachty/19847/,0,Verified,2026-12-20
-228,Luis R Conriquez,,,,No verified profile,2026-12-20
-229,Zion & Lennox,,,,No verified profile,2026-12-20
-230,5 Seconds of Summer,,,,No verified profile,2026-12-20
-231,Jack Harlow,Jack Harlow,https://www.grammy.com/artists/jack-harlow/287276/,0,Verified,2026-12-20
-232,TWICE,,,,No verified profile,2026-12-20
-233,Ñengo Flow,,,,No verified profile,2026-12-20
-234,Ava Max,,,,No verified profile,2026-12-20
-235,ZAYN,,,,No verified profile,2026-12-20
-236,Michael Bublé,Michael Bublé,https://www.grammy.com/artists/michael-buble/2074/,5,Verified,2026-12-20
-237,Macklemore,Macklemore,https://www.grammy.com/artists/ben-haggerty/17984/,4,Verified,2026-12-20
-238,Anne-Marie,Anne-Marie,https://www.grammy.com/artists/anne-marie/53852/,0,Verified,2026-12-20
-239,The Rolling Stones,Rolling Stones,https://www.grammy.com/artists/rolling-stones/8331/,4,Verified,2026-12-20
-240,Frank Sinatra,Frank Sinatra,https://www.grammy.com/artists/frank-sinatra/6581/,9,Verified,2026-12-20
-241,Robin Schulz,Robin Schulz,https://www.grammy.com/artists/robin-schulz/18684/,0,Verified,2026-12-20
-242,Bryant Myers,,,,No verified profile,2026-12-20
-243,Gusttavo Lima,,,,No verified profile,2026-12-20
-244,Eladio Carrion,,,,No verified profile,2026-12-20
-245,Grupo Firme,,,,No verified profile,2026-12-20
-246,Amitabh Bhattacharya,,,,No verified profile,2026-12-20
-247,Alicia Keys,Alicia Keys,https://www.grammy.com/artists/alicia-keys/12104/,17,Verified,2026-12-20
-248,Kesha,Kesha,https://www.grammy.com/artists/kesha/187816/,0,Verified,2026-12-20
-249,LAUV,,,,No verified profile,2026-12-20
-250,Madonna,Madonna,https://www.grammy.com/artists/madonna/5068/,7,Verified,2026-12-20
-251,Reik,,,,No verified profile,2026-12-20
-252,John Legend,John Legend,https://www.grammy.com/artists/john-legend/16994/,13,Verified,2026-12-20
-253,Meghan Trainor,Meghan Trainor,https://www.grammy.com/artists/meghan-trainor/18740/,1,Verified,2026-12-20
-254,Lil Tecca,,,,No verified profile,2026-12-20
-255,Lorde,Lorde,https://www.grammy.com/artists/lorde/17976/,2,Verified,2026-12-20
-256,MC Ryan SP,,,,No verified profile,2026-12-20
-257,Chris Stapleton,Chris Stapleton,https://www.grammy.com/artists/chris-stapleton/15418/,12,Verified,2026-12-20
-258,French Montana,Karim Kharbouch,https://www.grammy.com/artists/karim-kharbouch/19122/,0,Verified,2026-12-20
-259,Melanie Martinez,,,,No verified profile,2026-12-20
-260,Elvis Presley,Elvis Presley,https://www.grammy.com/artists/elvis-presley/6033/,3,Verified,2026-12-20
-261,Rick Ross,Rick Ross,https://www.grammy.com/artists/rick-ross/17331/,0,Verified,2026-12-20
-262,Cris MJ,,,,No verified profile,2026-12-20
-263,Zedd,Zedd,https://www.grammy.com/artists/zedd/18186/,1,Verified,2026-12-20
-264,Paramore,Paramore,https://www.grammy.com/artists/paramore/7833/,2,Verified,2026-12-20
-265,Chance the Rapper,Chance the Rapper,https://www.grammy.com/artists/chancelor-bennett/19614/,3,Verified,2026-12-20
-266,Ninho,,,,No verified profile,2026-12-20
-267,blackbear,,,,No verified profile,2026-12-20
-268,Creedence Clearwater Revival,,,,No verified profile,2026-12-20
-269,T-Pain,T-Pain,https://www.grammy.com/artists/t-pain/6998/,2,Verified,2026-12-20
-270,Jung Kook,Jungkook,https://www.grammy.com/artists/jungkook/287325/,0,Verified,2026-12-20
-271,Skrillex,Skrillex,https://www.grammy.com/artists/skrillex/6363/,9,Verified,2026-12-20
-272,DJ Khaled,DJ Khaled,https://www.grammy.com/artists/dj-khaled/1860/,1,Verified,2026-12-20
-273,Wizkid,Wizkid,https://www.grammy.com/artists/wizkid/20080/,1,Verified,2026-12-20
-274,Oasis,Oasis,https://www.grammy.com/artists/oasis/8322/,0,Verified,2026-12-20
-275,Christina Aguilera,Christina Aguilera,https://www.grammy.com/artists/christina-aguilera/1097/,5,Verified,2026-12-20
-276,Slipknot,Slipknot,https://www.grammy.com/artists/slipknot/8390/,1,Verified,2026-12-20
-277,Irshad Kamil,,,,No verified profile,2026-12-20
-278,Little Mix,,,,No verified profile,2026-12-20
-279,Beéle,,,,No verified profile,2026-12-20
-280,The Notorious B.I.G.,Notorious B.I.G.,https://www.grammy.com/artists/notorious-big/5241/,0,Verified,2026-12-20
-281,Mitski,Mitski Miyawaki,https://www.grammy.com/artists/mitski-miyawaki/,0,Verified,2026-12-20
-282,Tainy,Tainy,https://www.grammy.com/artists/tainy/243564/,3,Verified,2026-12-20
-283,Zé Neto & Cristiano,,,,No verified profile,2026-12-20
-284,Rammstein,Rammstein,https://www.grammy.com/artists/rammstein/10702/,0,Verified,2026-12-20
-285,Labrinth,Labrinth,https://www.grammy.com/artists/labrinth/19143/,0,Verified,2026-12-20
-286,Chencho Corleone,Chencho Corleone,https://www.grammy.com/artists/chencho-corleone/51673/,0,Verified,2026-12-20
-287,Darell,,,,No verified profile,2026-12-20
-288,Bon Jovi,Bon Jovi,https://www.grammy.com/artists/bon-jovi/15794/,1,Verified,2026-12-20
-289,The Killers,The Killers,https://www.grammy.com/artists/killers/8297/,0,Verified,2026-12-20
-290,blink-182,Blink-182,https://www.grammy.com/artists/blink-182/20104/,0,Verified,2026-12-20
-291,Summer Walker,Summer Walker,https://www.grammy.com/artists/summer-walker/52213/,0,Verified,2026-12-20
-292,Jhené Aiko,Jhené Aiko,https://www.grammy.com/artists/jhene-aiko/18275/,0,Verified,2026-12-20
-293,Kehlani,Kehlani,https://www.grammy.com/artists/kehlani/19118/,2,Verified,2026-12-20
-294,Clean Bandit,Clean Bandit,https://www.grammy.com/artists/clean-bandit/18807/,1,Verified,2026-12-20
-295,David Bowie,David Bowie,https://www.grammy.com/artists/david-bowie/4819/,5,Verified,2026-12-20
-296,U2,U2,https://www.grammy.com/artists/u2/7858/,22,Verified,2026-12-20
-297,Aventura,,,,No verified profile,2026-12-20
-298,Foo Fighters,Foo Fighters,https://www.grammy.com/artists/foo-fighters/14694/,15,Verified,2026-12-20
-299,The 1975,,,,No verified profile,2026-12-20
-300,Maria Becerra,,,,No verified profile,2026-12-20
-301,Plan B,,,,No verified profile,2026-12-20
-302,Steve Lacy,Steve Lacy,https://www.grammy.com/artists/steve-lacy-moya/19144/,1,Verified,2026-12-20
-303,De La Ghetto,,,,No verified profile,2026-12-20
-304,Troye Sivan,Troye Sivan,https://www.grammy.com/artists/troye-sivan/54138/,0,Verified,2026-12-20
-305,Conan Gray,,,,No verified profile,2026-12-20
-306,Ludacris,Ludacris,https://www.grammy.com/artists/ludacris/4060/,3,Verified,2026-12-20
-307,Burna Boy,Burna Boy,https://www.grammy.com/artists/burna-boy/251682/,1,Verified,2026-12-20
-308,Danny Ocean,,,,No verified profile,2026-12-20
-309,Meek Mill,Meek Mill,https://www.grammy.com/artists/meek-mill/251911/,0,Verified,2026-12-20
-310,My Chemical Romance,,,,No verified profile,2026-12-20
-311,Alessia Cara,Alessia Cara,https://www.grammy.com/artists/alessia-cara/186976/,1,Verified,2026-12-20
-312,Vishal-Shekhar,,,,No verified profile,2026-12-20
-313,Paulo Londra,,,,No verified profile,2026-12-20
-314,La Arrolladora Banda El Limón De Rene Camacho,La Arrolladora Banda El Limón,https://www.grammy.com/artists/la-arrolladora-banda-el-limon/8299/,0,Verified,2026-12-20
-315,Yeat,,,,No verified profile,2026-12-20
-316,Matheus & Kauan,,,,No verified profile,2026-12-20
-317,Alok,,,,No verified profile,2026-12-20
-318,Bring Me The Horizon,Bring Me The Horizon,https://www.grammy.com/artists/bring-me-horizon/252091/,0,Verified,2026-12-20
-319,Central Cee,,,,No verified profile,2026-12-20
-320,League of Legends,,,,No verified profile,2026-12-20
-321,Mac DeMarco,,,,No verified profile,2026-12-20
-322,Benson Boone,Benson Boone,https://www.grammy.com/artists/benson-boone/57823/,0,Verified,2026-12-20
-323,Dalex,,,,No verified profile,2026-12-20
-324,Nickelback,Nickelback,https://www.grammy.com/artists/nickelback/7471/,0,Verified,2026-12-20
-325,Marc Anthony,Marc Anthony,https://www.grammy.com/artists/marc-anthony/448/,4,Verified,2026-12-20
-326,Maná,Mana,https://www.grammy.com/artists/mana/8434/,4,Verified,2026-12-20
-327,Led Zeppelin,Led Zeppelin,https://www.grammy.com/artists/led-zeppelin/7821/,1,Verified,2026-12-20
-328,Måneskin,Måneskin,https://www.grammy.com/artists/maneskin/52284/,0,Verified,2026-12-20
-329,Florida Georgia Line,Florida Georgia Line,https://www.grammy.com/artists/florida-georgia-line/243646/,0,Verified,2026-12-20
-330,Luis Fonsi,Luis Fonsi,https://www.grammy.com/artists/luis-fonsi/3346/,0,Verified,2026-12-20
-331,RAYE,RAYE,https://www.grammy.com/artists/rachel-keen/58098/,0,Verified,2026-12-20
-332,Neton Vega,,,,No verified profile,2026-12-20
-333,Gracie Abrams,Gracie Abrams,https://www.grammy.com/artists/gracie-abrams/53843/,0,Verified,2026-12-20
-334,Timbaland,Timbaland,https://www.grammy.com/artists/tim-mosley/14404/,4,Verified,2026-12-20
-335,Jeremih,Jeremih,https://www.grammy.com/artists/jeremih/19099/,0,Verified,2026-12-20
-336,The Lumineers,The Lumineers,https://www.grammy.com/artists/lumineers/14762/,0,Verified,2026-12-20
-337,Oscar Maydon,,,,No verified profile,2026-12-20
-338,Anderson .Paak,Anderson .Paak,https://www.grammy.com/artists/anderson-paak/19926/,9,Verified,2026-12-20
-339,Chase Atlantic,,,,No verified profile,2026-12-20
-340,Julión Álvarez y su Norteño Banda,Julión Álvarez Y Su Norteño Banda,https://www.grammy.com/artists/julion-alvarez-y-su-norteno-banda/33180/,0,Verified,2026-12-20
-341,Prince Royce,,,,No verified profile,2026-12-20
-342,Bastille,Bastille,https://www.grammy.com/artists/bastille/18796/,0,Verified,2026-12-20
-343,Sfera Ebbasta,,,,No verified profile,2026-12-20
-344,Florence + The Machine,Florence & The Machine,https://www.grammy.com/artists/florence-machine/15810/,0,Verified,2026-12-20
-345,YG,YG,https://www.grammy.com/artists/keenon-daequan-ray-jackson/38589/,0,Verified,2026-12-20
-346,Alejandro Sanz,Alejandro Sanz,https://www.grammy.com/artists/alejandro-sanz/6144/,4,Verified,2026-12-20
-347,Lil Tjay,,,,No verified profile,2026-12-20
-348,GIVĒON,Givēon,https://www.grammy.com/artists/giveon/287256/,0,Verified,2026-12-20
-349,Billy Joel,Billy Joel,https://www.grammy.com/artists/billy-joel/12071/,5,Verified,2026-12-20
-350,Luke Bryan,,,,No verified profile,2026-12-20
-351,Muse,Muse,https://www.grammy.com/artists/muse/13100/,2,Verified,2026-12-20
-352,Jonas Blue,,,,No verified profile,2026-12-20
-353,Teddy Swims,Teddy Swims,https://www.grammy.com/artists/teddy-swims/58158/,0,Verified,2026-12-20
-354,Juanes,Juanes,https://www.grammy.com/artists/juanes/9195/,4,Verified,2026-12-20
-355,Jennifer Lopez,Jennifer Lopez,https://www.grammy.com/artists/jennifer-lopez/14846/,0,Verified,2026-12-20
-356,Cartel De Santa,,,,No verified profile,2026-12-20
-357,T.I.,T.I.,https://www.grammy.com/artists/ti/6720/,3,Verified,2026-12-20
-358,Gabito Ballesteros,,,,No verified profile,2026-12-20
-359,El Alfa,,,,No verified profile,2026-12-20
-360,Alka Yagnik,,,,No verified profile,2026-12-20
-361,Blessd,,,,No verified profile,2026-12-20
-362,NATTI NATASHA,,,,No verified profile,2026-12-20
-363,Bruce Springsteen,Bruce Springsteen,https://www.grammy.com/artists/bruce-springsteen/6389/,20,Verified,2026-12-20
-364,Alfredo Olivas,,,,No verified profile,2026-12-20
-365,Jonas Brothers,Jonas Brothers,https://www.grammy.com/artists/jonas-brothers/10608/,0,Verified,2026-12-20
-366,Hans Zimmer,Hans Zimmer,https://www.grammy.com/artists/hans-zimmer/15721/,5,Verified,2026-12-20
-367,Julia Michaels,Julia Michaels,https://www.grammy.com/artists/julia-michaels/188121/,0,Verified,2026-12-20
-368,Deftones,Deftones,https://www.grammy.com/artists/deftones/7145/,1,Verified,2026-12-20
-369,Clairo,Clairo,https://www.grammy.com/artists/clairo/57848/,0,Verified,2026-12-20
-370,Whitney Houston,Whitney Houston,https://www.grammy.com/artists/whitney-houston/3899/,6,Verified,2026-12-20
-371,Tove Lo,Tove Lo,https://www.grammy.com/artists/tove-lo/19251/,0,Verified,2026-12-20
-372,DJ Luian,,,,No verified profile,2026-12-20
-373,Amy Winehouse,Amy Winehouse,https://www.grammy.com/artists/amy-winehouse/15694/,6,Verified,2026-12-20
-374,TV Girl,,,,No verified profile,2026-12-20
-375,Tanishk Bagchi,,,,No verified profile,2026-12-20
-376,Dave,Dave,https://www.grammy.com/artists/dave/19643/,0,Verified,2026-12-20
-377,Avril Lavigne,Avril Lavigne,https://www.grammy.com/artists/avril-lavigne/9267/,0,Verified,2026-12-20
-378,Lost Frequencies,,,,No verified profile,2026-12-20
-379,Kings of Leon,Kings Of Leon,https://www.grammy.com/artists/kings-leon/7815/,4,Verified,2026-12-20
-380,Joan Sebastian,Joan Sebastian,https://www.grammy.com/artists/joan-sebastian/14170/,4,Verified,2026-12-20
-381,Alejandro Fernández,Alejandro Fernandez,https://www.grammy.com/artists/alejandro-fernandez/2536/,0,Verified,2026-12-20
-382,Glass Animals,Glass Animals,https://www.grammy.com/artists/glass-animals/38608/,0,Verified,2026-12-20
-383,Sachin-Jigar,,,,No verified profile,2026-12-20
-384,Fetty Wap,Fetty Wap,https://www.grammy.com/artists/fetty-wap/19017/,0,Verified,2026-12-20
-385,NAV,,,,No verified profile,2026-12-20
-386,Jack Johnson,Jack Johnson,https://www.grammy.com/artists/jack-johnson/3741/,0,Verified,2026-12-20
-387,SEVENTEEN,,,,No verified profile,2026-12-20
-388,The Script,,,,No verified profile,2026-12-20
-389,TINI,,,,No verified profile,2026-12-20
-390,Backstreet Boys,Backstreet Boys,https://www.grammy.com/artists/backstreet-boys/12933/,0,Verified,2026-12-20
-391,Jimin,Jimin,https://www.grammy.com/artists/jimin/287315/,0,Verified,2026-12-20
-392,Mambo Kingz,,,,No verified profile,2026-12-20
-393,NLE Choppa,,,,No verified profile,2026-12-20
-394,GIMS,,,,No verified profile,2026-12-20
-395,Calibre 50,Calibre 50,https://www.grammy.com/artists/calibre-50/243633/,0,Verified,2026-12-20
-396,Chappell Roan,Chappell Roan,https://www.grammy.com/artists/chappell-roan/56864/,1,Verified,2026-12-20
-397,Stevie Wonder,Stevie Wonder,https://www.grammy.com/artists/stevie-wonder/8257/,25,Verified,2026-12-20
-398,Juicy J,Juicy J,https://www.grammy.com/artists/juicy-j/18520/,0,Verified,2026-12-20
-399,Mark Ronson,Mark Ronson,https://www.grammy.com/artists/mark-ronson/17323/,9,Verified,2026-12-20
-400,Kelly Clarkson,Kelly Clarkson,https://www.grammy.com/artists/kelly-clarkson/11249/,3,Verified,2026-12-20
-401,The Offspring,,,,No verified profile,2026-12-20
-402,Bonez MC,,,,No verified profile,2026-12-20
-403,Bibi Blocksberg,,,,No verified profile,2026-12-20
-404,Milo j,Milo J,https://www.grammy.com/artists/milo-j/,0,Verified,2026-12-20
-405,Jay Wheeler,,,,No verified profile,2026-12-20
-406,felix jaehn,,,,No verified profile,2026-12-20
-407,Niall Horan,,,,No verified profile,2026-12-20
-408,6ix9ine,,,,No verified profile,2026-12-20
-409,Nate Dogg,Nate Dogg,https://www.grammy.com/artists/nate-dogg/15636/,0,Verified,2026-12-20
-410,Noriel,,,,No verified profile,2026-12-20
-411,Vicente Fernández,Vicente Fernandez,https://www.grammy.com/artists/vicente-fernandez/9037/,4,Verified,2026-12-20
-412,Three Days Grace,,,,No verified profile,2026-12-20
-413,Aerosmith,Aerosmith,https://www.grammy.com/artists/aerosmith/16289/,4,Verified,2026-12-20
-414,Bee Gees,Bee Gees,https://www.grammy.com/artists/bee-gees/7576/,5,Verified,2026-12-20
-415,Udit Narayan,,,,No verified profile,2026-12-20
-416,Piso 21,,,,No verified profile,2026-12-20
-417,Rod Wave,Rod Wave,https://www.grammy.com/artists/rodarius-green/61249/,0,Verified,2026-12-20
-418,Vance Joy,,,,No verified profile,2026-12-20
-419,Bon Iver,Bon Iver,https://www.grammy.com/artists/bon-iver/8342/,2,Verified,2026-12-20
-420,Eslabon Armado,,,,No verified profile,2026-12-20
-421,JENNIE,JENNIE,https://www.grammy.com/artists/jennie/,0,Verified,2026-12-20
-422,Russ,,,,No verified profile,2026-12-20
-423,Rae Sremmurd,,,,No verified profile,2026-12-20
-424,Jess Glynne,Jess Glynne,https://www.grammy.com/artists/jess-glynne/18434/,1,Verified,2026-12-20
-425,The Smiths,,,,No verified profile,2026-12-20
-426,Eagles,Eagles,https://www.grammy.com/artists/eagles/8213/,6,Verified,2026-12-20
-427,The Police,Police,https://www.grammy.com/artists/police/8039/,5,Verified,2026-12-20
-428,Phil Collins,Phil Collins,https://www.grammy.com/artists/phil-collins/1525/,8,Verified,2026-12-20
-429,The Strokes,The Strokes,https://www.grammy.com/artists/strokes/287788/,1,Verified,2026-12-20
-430,Atif Aslam,,,,No verified profile,2026-12-20
-431,Ovy On The Drums,Ovy On The Drums,https://www.grammy.com/artists/ovy-on-the-drums/54824/,1,Verified,2026-12-20
-432,Olivia Dean,Olivia Dean,https://www.grammy.com/artists/olivia-dean/61201/,1,Verified,2026-12-20
-433,Dire Straits,Dire Straits,https://www.grammy.com/artists/dire-straits/10580/,2,Verified,2026-12-20
-434,NewJeans,,,,No verified profile,2026-12-20
-435,Avenged Sevenfold,,,,No verified profile,2026-12-20
-436,Ricardo Arjona,Ricardo Arjona,https://www.grammy.com/artists/ricardo-arjona/82/,1,Verified,2026-12-20
-437,Los Ángeles Azules,Los Angeles Azules,https://www.grammy.com/artists/los-angeles-azules/18221/,0,Verified,2026-12-20
-438,Rex Orange County,,,,No verified profile,2026-12-20
-439,ScHoolboy Q,Schoolboy Q,https://www.grammy.com/artists/schoolboy-q/18108/,0,Verified,2026-12-20
-440,6LACK,6LACK,https://www.grammy.com/artists/6lack/186846/,0,Verified,2026-12-20
-441,Disclosure,Disclosure,https://www.grammy.com/artists/disclosure/18202/,0,Verified,2026-12-20
-442,Brytiago,,,,No verified profile,2026-12-20
-443,Alesso,Alesso,https://www.grammy.com/artists/alesso/17731/,0,Verified,2026-12-20
-444,RAF Camora,,,,No verified profile,2026-12-20
-445,Nelly,Nelly,https://www.grammy.com/artists/nelly/4788/,3,Verified,2026-12-20
-446,Mumford & Sons,Mumford & Sons,https://www.grammy.com/artists/mumford-sons/13099/,2,Verified,2026-12-20
-447,Kumaar,,,,No verified profile,2026-12-20
-448,Pearl Jam,Pearl Jam,https://www.grammy.com/artists/pearl-jam/8448/,1,Verified,2026-12-20
-449,Zion,,,,No verified profile,2026-12-20
-450,Ryan Castro,Ryan Castro,https://www.grammy.com/artists/ryan-castro/,0,Verified,2026-12-20
-451,Nelly Furtado,Nelly Furtado,https://www.grammy.com/artists/nelly-furtado/12610/,1,Verified,2026-12-20
-452,Wesley Safadão,,,,No verified profile,2026-12-20
-453,Disturbed,Disturbed,https://www.grammy.com/artists/disturbed/14678/,0,Verified,2026-12-20
-454,H.E.R.,H.E.R.,https://www.grammy.com/artists/her/243298/,5,Verified,2026-12-20
-455,Rita Ora,,,,No verified profile,2026-12-20
-456,Kevin Gates,,,,No verified profile,2026-12-20
-457,beabadoobee,,,,No verified profile,2026-12-20
-458,Karan Aujla,,,,No verified profile,2026-12-20
-459,Céline Dion,Celine Dion,https://www.grammy.com/artists/celine-dion/1762/,5,Verified,2026-12-20
-460,Bryan Adams,Bryan Adams,https://www.grammy.com/artists/bryan-adams/420/,1,Verified,2026-12-20
-461,ENHYPEN,,,,No verified profile,2026-12-20
-462,Dominic Fike,Dominic Fike,https://www.grammy.com/artists/dominic-fike/38073/,0,Verified,2026-12-20
-463,Ana Castela,,,,No verified profile,2026-12-20
-464,LANY,,,,No verified profile,2026-12-20
-465,Johnny Cash,Johnny Cash,https://www.grammy.com/artists/johnny-cash/8163/,13,Verified,2026-12-20
-466,B.o.B,B.o.B.,https://www.grammy.com/artists/bob/2900/,0,Verified,2026-12-20
-467,Jason Aldean,Jason Aldean,https://www.grammy.com/artists/jason-aldean/376/,0,Verified,2026-12-20
-468,Luan Santana,,,,No verified profile,2026-12-20
-469,KHEA,,,,No verified profile,2026-12-20
-470,Maiara & Maraisa,,,,No verified profile,2026-12-20
-471,Mc IG,,,,No verified profile,2026-12-20
-472,Tiago PZK,,,,No verified profile,2026-12-20
-473,Tom Odell,,,,No verified profile,2026-12-20
-474,Macklemore & Ryan Lewis,Macklemore & Ryan Lewis,https://www.grammy.com/artists/macklemore-ryan-lewis/17985/,3,Verified,2026-12-20
-475,Thomas Rhett,Thomas Rhett,https://www.grammy.com/artists/thomas-rhett/19963/,0,Verified,2026-12-20
-476,MØ,,,,No verified profile,2026-12-20
-477,Five Finger Death Punch,,,,No verified profile,2026-12-20
-478,Kane Brown,,,,No verified profile,2026-12-20
-479,Laufey,Laufey,https://www.grammy.com/artists/laufey/54021/,2,Verified,2026-12-20
-480,Grupo Menos É Mais,,,,No verified profile,2026-12-20
-481,Nicki Nicole,Nicki Nicole,https://www.grammy.com/artists/nicki-nicole/61387/,0,Verified,2026-12-20
-482,Moneybagg Yo,Moneybagg Yo,https://www.grammy.com/artists/moneybagg-yo/51998/,0,Verified,2026-12-20
-483,Magenta,,,,No verified profile,2026-12-20
-484,Ryan Lewis,Ryan Lewis,https://www.grammy.com/artists/ryan-lewis/17970/,4,Verified,2026-12-20
-485,Morad,,,,No verified profile,2026-12-20
-486,Calum Scott,,,,No verified profile,2026-12-20
-487,TOMORROW X TOGETHER,,,,No verified profile,2026-12-20
-488,Grupo Marca Registrada,,,,No verified profile,2026-12-20
-489,benny blanco,Benny Blanco,https://www.grammy.com/artists/benny-blanco/11722/,0,Verified,2026-12-20
-490,JID,J.I.D,https://www.grammy.com/artists/jid/251829/,0,Verified,2026-12-20
-491,YNW Melly,,,,No verified profile,2026-12-20
-492,Juan Gabriel,Juan Gabriel,https://www.grammy.com/artists/juan-gabriel/2140/,0,Verified,2026-12-20
-493,Los Temerarios,Los Temerarios,https://www.grammy.com/artists/los-temerarios/8311/,0,Verified,2026-12-20
-494,Jason Mraz,Jason Mraz,https://www.grammy.com/artists/jason-mraz/15569/,2,Verified,2026-12-20
-495,The Cure,Cure,https://www.grammy.com/artists/cure/10575/,2,Verified,2026-12-20
-496,The Marías,The Marías,https://www.grammy.com/artists/the-marias/52285/,0,Verified,2026-12-20
-497,Limp Bizkit,Limp Bizkit,https://www.grammy.com/artists/limp-bizkit/8431/,0,Verified,2026-12-20
-498,Korn,Korn,https://www.grammy.com/artists/korn/14750/,2,Verified,2026-12-20
-499,Omar Courtz,,,,No verified profile,2026-12-20
+Artist ID,Artist Name,Grammy artist name,Grammy artist URL,Grammy wins,Match status,Collected on,Archive searched names,Archive review,Identity source
+0,Drake,Drake,https://www.grammy.com/artists/drake/12370/,5,Verified,2026-12-20,,,
+1,Taylor Swift,Taylor Swift,https://www.grammy.com/artists/taylor-swift/15450/,14,Verified,2026-12-20,,,
+2,Bad Bunny,Bad Bunny,https://www.grammy.com/artists/bad-bunny/243129/,6,Verified,2026-12-20,,,
+3,The Weeknd,The Weeknd,https://www.grammy.com/artists/the-weeknd/24884/,4,Verified,2026-12-20,,,
+4,Justin Bieber,Justin Bieber,https://www.grammy.com/artists/justin-bieber/10220/,2,Verified,2026-12-20,,,
+5,Ariana Grande,Ariana Grande,https://www.grammy.com/artists/ariana-grande/18441/,3,Verified,2026-12-20,,,
+6,Travis Scott,Travis Scott,https://www.grammy.com/artists/travis-scott/24827/,0,Verified,2026-12-20,,,
+7,Kanye West,Kanye West,https://www.grammy.com/artists/kanye-west/6900/,24,Verified,2026-12-20,,,
+8,Ed Sheeran,Ed Sheeran,https://www.grammy.com/artists/ed-sheeran/6178/,4,Verified,2026-12-20,,,
+9,Eminem,Eminem,https://www.grammy.com/artists/eminem/8580/,15,Verified,2026-12-20,,,
+10,Rihanna,Rihanna,https://www.grammy.com/artists/rihanna/5943/,9,Verified,2026-12-20,,,
+11,Billie Eilish,Billie Eilish,https://www.grammy.com/artists/billie-eilish/251741/,10,Verified,2026-12-20,,,
+12,Bruno Mars,Bruno Mars,https://www.grammy.com/artists/bruno-mars/5082/,16,Verified,2026-12-20,,,
+13,Kendrick Lamar,Kendrick Lamar,https://www.grammy.com/artists/kendrick-lamar/17949/,27,Verified,2026-12-20,,,
+14,Post Malone,Post Malone,https://www.grammy.com/artists/post-malone/243389/,0,Verified,2026-12-20,,,
+15,J Balvin,J Balvin,https://www.grammy.com/artists/j-balvin/243132/,0,Verified,2026-12-20,,,
+16,Future,Future,https://www.grammy.com/artists/future/19716/,3,Verified,2026-12-20,,,
+17,BTS,BTS,https://www.grammy.com/artists/bts/287749/,0,Verified,2026-12-20,,,
+18,Ozuna,,,0,Archive no matched win,2026-12-20,Ozuna | Juan Carlos Ozuna Rosado,"The 2003 credit is Robert Ozuna, a different artist.",https://www.wikidata.org/wiki/Q28739901
+19,Coldplay,Coldplay,https://www.grammy.com/artists/coldplay/10952/,7,Verified,2026-12-20,,,
+20,Juice WRLD,,,0,Archive no matched win,2026-12-20,Juice WRLD | Jarad Anthony Higgins | JuicetheKidd,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q52151598
+21,Chris Brown,Chris Brown,https://www.grammy.com/artists/chris-brown/2927/,2,Verified,2026-12-20,,,
+22,Nicki Minaj,Nicki Minaj,https://www.grammy.com/artists/nicki-minaj/4579/,0,Verified,2026-12-20,,,
+23,Lana Del Rey,Lana Del Rey,https://www.grammy.com/artists/lana-del-rey/17822/,0,Verified,2026-12-20,,,
+24,David Guetta,David Guetta,https://www.grammy.com/artists/david-guetta/12848/,2,Verified,2026-12-20,,,
+25,Dua Lipa,Dua Lipa,https://www.grammy.com/artists/dua-lipa/243376/,3,Verified,2026-12-20,,,
+26,Daddy Yankee,Daddy Yankee,https://www.grammy.com/artists/daddy-yankee/9370/,0,Verified,2026-12-20,,,
+27,Rauw Alejandro,Rauw Alejandro,https://www.grammy.com/artists/rauw-alejandro/37876/,0,Verified,2026-12-20,,,
+28,Anuel AA,,,0,Archive no matched win,2026-12-20,Anuel AA | Anuel AA (El Dios Del Trap) | Emmanuel Gazmey Santiago,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q26690130
+29,XXXTENTACION,,,0,Archive no matched win,2026-12-20,XXXTENTACION | Jah | Jahseh Dwayne Ricardo Onfroy | Triple X | XXX | XXXTentacion | Young Dagger Dick,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q28561969
+30,Imagine Dragons,Imagine Dragons,https://www.grammy.com/artists/imagine-dragons/18215/,1,Verified,2026-12-20,,,
+31,Lil Wayne,Lil Wayne,https://www.grammy.com/artists/lil-wayne/4037/,5,Verified,2026-12-20,,,
+32,21 Savage,21 Savage,https://www.grammy.com/artists/21-savage/243580/,1,Verified,2026-12-20,,,
+33,SZA,SZA,https://www.grammy.com/artists/solana-rowe/32514/,7,Verified,2026-12-20,,,
+34,Arijit Singh,,,0,Archive no matched win,2026-12-20,Arijit Singh | King of Playback Singing | অরিজিৎ সিং,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q4790608
+35,Lady Gaga,Lady Gaga,https://www.grammy.com/artists/lady-gaga/3611/,16,Verified,2026-12-20,,,
+36,KAROL G,KAROL G,https://www.grammy.com/artists/karol-g/38087/,1,Verified,2026-12-20,,,
+37,Lil Baby,Lil Baby,https://www.grammy.com/artists/lil-baby/251874/,1,Verified,2026-12-20,,,
+38,Maroon 5,Maroon 5,https://www.grammy.com/artists/maroon-5/13090/,3,Verified,2026-12-20,,,
+39,Khalid,Khalid,https://www.grammy.com/artists/khalid/187821/,0,Verified,2026-12-20,,,
+40,Beyoncé,Beyoncé,https://www.grammy.com/artists/beyonce-knowles/12474/,35,Verified,2026-12-20,,,
+41,Maluma,Maluma,https://www.grammy.com/artists/maluma/251895/,0,Verified,2026-12-20,,,
+42,Feid,Feid,https://www.grammy.com/artists/feid/57896/,0,Verified,2026-12-20,,,
+43,Calvin Harris,Calvin Harris,https://www.grammy.com/artists/calvin-harris/3679/,1,Verified,2026-12-20,,,
+44,Myke Towers,,,0,Archive no matched win,2026-12-20,Myke Towers | Michael Anthony Torres Monge,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q65550251
+45,Linkin Park,Linkin Park,https://www.grammy.com/artists/linkin-park/4003/,2,Verified,2026-12-20,,,
+46,Peso Pluma,Peso Pluma,https://www.grammy.com/artists/peso-pluma/54091/,1,Verified,2026-12-20,,,
+47,J. Cole,J. Cole,https://www.grammy.com/artists/j-cole/1324/,2,Verified,2026-12-20,,,
+48,Lil Uzi Vert,Lil Uzi Vert,https://www.grammy.com/artists/lil-uzi-vert/32368/,0,Verified,2026-12-20,,,
+49,Sia,Sia,https://www.grammy.com/artists/sia/15372/,0,Verified,2026-12-20,,,
+50,Doja Cat,Doja Cat,https://www.grammy.com/artists/doja-cat/287205/,1,Verified,2026-12-20,,,
+51,Shakira,Shakira,https://www.grammy.com/artists/shakira/17393/,4,Verified,2026-12-20,,,
+52,Morgan Wallen,Morgan Wallen,https://www.grammy.com/artists/morgan-wallen/58190/,0,Verified,2026-12-20,,,
+53,Young Thug,Young Thug,https://www.grammy.com/artists/jeffery-lamar-williams/245883/,1,Verified,2026-12-20,,,
+54,Farruko,Farruko,https://www.grammy.com/artists/farruko/51741/,0,Verified,2026-12-20,,,
+55,Shawn Mendes,Shawn Mendes,https://www.grammy.com/artists/shawn-mendes/243416/,0,Verified,2026-12-20,,,
+56,Harry Styles,Harry Styles,https://www.grammy.com/artists/harry-styles/287522/,3,Verified,2026-12-20,,,
+57,Queen,Queen,https://www.grammy.com/artists/queen/16364/,0,Verified,2026-12-20,,,
+58,Sam Smith,Sam Smith,https://www.grammy.com/artists/sam-smith/18713/,5,Verified,2026-12-20,,,
+59,One Direction,,,0,Archive no matched win,2026-12-20,One Direction,No matching name in the archive winner credits.,
+60,Metro Boomin,Metro Boomin,https://www.grammy.com/artists/metro-boomin/51984/,0,Verified,2026-12-20,,,
+61,Olivia Rodrigo,Olivia Rodrigo,https://www.grammy.com/artists/olivia-rodrigo/38411/,3,Verified,2026-12-20,,,
+62,Adele,Adele,https://www.grammy.com/artists/adele/528/,16,Verified,2026-12-20,,,
+63,Pritam,,,0,Archive no matched win,2026-12-20,Pritam | Pritam Chakraborty,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q3633978
+64,Katy Perry,Katy Perry,https://www.grammy.com/artists/katy-perry/5726/,0,Verified,2026-12-20,,,
+65,Gunna,Gunna,https://www.grammy.com/artists/gunna/251787/,0,Verified,2026-12-20,,,
+66,Arctic Monkeys,Arctic Monkeys,https://www.grammy.com/artists/arctic-monkeys/7618/,0,Verified,2026-12-20,,,
+67,Fuerza Regida,Fuerza Regida,https://www.grammy.com/artists/fuerza-regida/61549/,0,Verified,2026-12-20,,,
+68,Junior H,,,0,Archive no matched win,2026-12-20,Junior H | Antonio Herrera Pérez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q109569656
+69,"Tyler, The Creator","Tyler, The Creator",https://www.grammy.com/artists/tyler-creator/6629/,3,Verified,2026-12-20,,,
+70,Selena Gomez,Selena Gomez,https://www.grammy.com/artists/selena-gomez/38106/,0,Verified,2026-12-20,,,
+71,Ty Dolla $ign,Ty Dolla $ign,https://www.grammy.com/artists/ty-dolla-ign/252042/,0,Verified,2026-12-20,,,
+72,The Beatles,The Beatles,https://www.grammy.com/artists/beatles/16293/,8,Verified,2026-12-20,,,
+73,Pitbull,Pitbull,https://www.grammy.com/artists/pitbull/19292/,1,Verified,2026-12-20,,,
+74,Nicky Jam,,,0,Archive no matched win,2026-12-20,Nicky Jam | Nick Rivera | Nick Rivera Caminero,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q1374560
+75,Playboi Carti,Playboi Carti,https://www.grammy.com/artists/jordan-terrell-carter/38378/,0,Verified,2026-12-20,,,
+76,Halsey,Halsey,https://www.grammy.com/artists/halsey/19756/,0,Verified,2026-12-20,,,
+77,Wiz Khalifa,Wiz Khalifa,https://www.grammy.com/artists/cameron-thomaz/10512/,0,Verified,2026-12-20,,,
+78,Michael Jackson,Michael Jackson,https://www.grammy.com/artists/michael-jackson/13202/,13,Verified,2026-12-20,,,
+79,Sabrina Carpenter,Sabrina Carpenter,https://www.grammy.com/artists/sabrina-carpenter/57838/,2,Verified,2026-12-20,,,
+80,Frank Ocean,Frank Ocean,https://www.grammy.com/artists/frank-ocean/15669/,2,Verified,2026-12-20,,,
+81,Die drei ???,,,0,Archive no matched win,2026-12-20,Die drei ???,No matching name in the archive winner credits.,
+82,JAŸ-Z,Jay Z,https://www.grammy.com/artists/jay-z/9815/,25,Verified,2026-12-20,,,
+83,A$AP Rocky,A$AP Rocky,https://www.grammy.com/artists/rakim-mayers/17993/,0,Verified,2026-12-20,,,
+84,Miley Cyrus,Miley Cyrus,https://www.grammy.com/artists/miley-cyrus/18384/,3,Verified,2026-12-20,,,
+85,The Chainsmokers,The Chainsmokers,https://www.grammy.com/artists/chainsmokers/20109/,1,Verified,2026-12-20,,,
+86,Marshmello,Marshmello,https://www.grammy.com/artists/marshmello/38281/,0,Verified,2026-12-20,,,
+87,Cardi B,Cardi B,https://www.grammy.com/artists/cardi-b/186981/,1,Verified,2026-12-20,,,
+88,Twenty One Pilots,Twenty One Pilots,https://www.grammy.com/artists/twenty-one-pilots/20162/,1,Verified,2026-12-20,,,
+89,Disney,,,0,Archive no matched win,2026-12-20,Disney,No matching name in the archive winner credits.,
+90,Arcángel,,,0,Archive no matched win,2026-12-20,Arcángel | Austin Agustín Santos | Austin Agustín Santos Rosas | Austin Santos,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q638331
+91,Red Hot Chili Peppers,Red Hot Chili Peppers,https://www.grammy.com/artists/red-hot-chili-peppers/16367/,3,Verified,2026-12-20,,,
+92,Camila Cabello,Camila Cabello,https://www.grammy.com/artists/camila-cabello/243167/,0,Verified,2026-12-20,,,
+93,$uicideboy$,,,0,Archive no matched win,2026-12-20,$uicideboy$ | Suicideboys,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q30196568
+94,OneRepublic,OneRepublic,https://www.grammy.com/artists/onerepublic/17690/,0,Verified,2026-12-20,,,
+95,Avicii,Avicii,https://www.grammy.com/artists/avicii/1146/,0,Verified,2026-12-20,,,
+96,Diplo,Diplo,https://www.grammy.com/artists/diplo/8548/,3,Verified,2026-12-20,,,
+97,Snoop Dogg,Snoop Dogg,https://www.grammy.com/artists/calvin-broadus/14274/,0,Verified,2026-12-20,,,
+98,Romeo Santos,Romeo Santos,https://www.grammy.com/artists/romeo-santos/6143/,0,Verified,2026-12-20,,,
+99,50 Cent,50 Cent,https://www.grammy.com/artists/50-cent/2468/,1,Verified,2026-12-20,,,
+100,Natanael Cano,,,0,Archive no matched win,2026-12-20,Natanael Cano | Nathanahel Rubén Cano Monge de Jesús Emanuel,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q104904549
+101,YoungBoy Never Broke Again,Youngboy Never Broke Again,https://www.grammy.com/artists/youngboy-never-broke-again/38591/,0,Verified,2026-12-20,,,
+102,Mac Miller,Mac Miller,https://www.grammy.com/artists/mac-miller/243424/,0,Verified,2026-12-20,,,
+103,DaBaby,DaBaby,https://www.grammy.com/artists/dababy/251721/,0,Verified,2026-12-20,,,
+104,Don Toliver,Don Toliver,https://www.grammy.com/artists/caleb-zackery-toliver/38521/,0,Verified,2026-12-20,,,
+105,Zach Bryan,Zach Bryan,https://www.grammy.com/artists/zach-bryan/51631/,1,Verified,2026-12-20,,,
+106,Kygo,,,0,Archive no matched win,2026-12-20,Kygo | Kyrre Gørvell-Dahll,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q16845512
+107,Sech,,,0,Archive no matched win,2026-12-20,Sech | Carlos Isaías Morales Williams,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q63285288
+108,The Neighbourhood,,,0,Archive no matched win,2026-12-20,The Neighbourhood | NBHD | Neighbourhood,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q7753383
+109,Quavo,Quavo,https://www.grammy.com/artists/quavo/188366/,0,Verified,2026-12-20,,,
+110,Henrique & Juliano,,,0,Archive no matched win,2026-12-20,Henrique & Juliano | Henrique e Juliano,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q18275695
+111,Luke Combs,Luke Combs,https://www.grammy.com/artists/luke-combs/243187/,0,Verified,2026-12-20,,,
+112,Elton John,Elton John,https://www.grammy.com/artists/elton-john/12074/,5,Verified,2026-12-20,,,
+113,Manuel Turizo,,,0,Archive no matched win,2026-12-20,Manuel Turizo | Manuel Turizo Zapata | MTZ,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q38460106
+114,Trippie Redd,,,0,Archive no matched win,2026-12-20,Trippie Redd | 1400 | Big 14 | Big Daddy 14 | Lil 14 | Michael Lamar White | Michael Lamar White IV | Slippy Redd | Tr666,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q40890697
+115,Tate McRae,Tate McRae,https://www.grammy.com/artists/tate-mcrae/61355/,0,Verified,2026-12-20,,,
+116,Lil Peep,,,0,Archive no matched win,2026-12-20,Lil Peep | Gus | Gustav E. Åhr | Gustav Elijah Åhr | Peep | trap goose,"The Gus credits are Gus Pollek, Gus Polleck and Gus Oberg, different people.",https://www.wikidata.org/wiki/Q29388200
+117,Metallica,Metallica,https://www.grammy.com/artists/metallica/10686/,9,Verified,2026-12-20,,,
+118,Don Omar,,,0,Archive no matched win,2026-12-20,Don Omar | King of Kings | King of Reggaeton | Kong | The King | William Omar Landrón Rivera,"The King matches The King’s Singers, a different group.",https://www.wikidata.org/wiki/Q310539
+119,USHER,Usher,https://www.grammy.com/artists/usher/16167/,8,Verified,2026-12-20,,,
+120,Charlie Puth,Charlie Puth,https://www.grammy.com/artists/charlie-puth/19302/,0,Verified,2026-12-20,,,
+121,Justin Timberlake,Justin Timberlake,https://www.grammy.com/artists/justin-timberlake/15478/,10,Verified,2026-12-20,,,
+122,Tiësto,Tiësto,https://www.grammy.com/artists/tiesto/12687/,1,Verified,2026-12-20,,,
+123,Sean Paul,Sean Paul,https://www.grammy.com/artists/sean-paul/5496/,1,Verified,2026-12-20,,,
+124,Tyga,Tyga,https://www.grammy.com/artists/tyga/7007/,0,Verified,2026-12-20,,,
+125,Kali Uchis,Kali Uchis,https://www.grammy.com/artists/kali-uchis/188816/,1,Verified,2026-12-20,,,
+126,Kodak Black,Dieuson Octave,https://www.grammy.com/artists/dieuson-octave/187856/,0,Verified,2026-12-20,,Official profile recovered by legal name.,
+127,Jason Derulo,,,0,Archive no matched win,2026-12-20,Jason Derulo | Jason Joel Desrouleaux,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q243639
+128,BLACKPINK,,,0,Archive no matched win,2026-12-20,BLACKPINK | Black Pink | Blackpink | BLΛƆKPIИK,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q25056945
+129,JHAYCO,,,0,Archive no matched win,2026-12-20,JHAYCO | Jesús Manuel Nieves Cortés | Jhay Cortez | Jhayco,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q75997191
+130,Bebe Rexha,Bebe Rexha,https://www.grammy.com/artists/bebe-rexha/243493/,0,Verified,2026-12-20,,,
+131,Daft Punk,Daft Punk,https://www.grammy.com/artists/daft-punk/8207/,6,Verified,2026-12-20,,,
+132,Luis Miguel,Luis Miguel,https://www.grammy.com/artists/luis-miguel/13087/,6,Verified,2026-12-20,,,
+133,Demi Lovato,Demi Lovato,https://www.grammy.com/artists/demi-lovato/19851/,0,Verified,2026-12-20,,,
+134,Akon,Akon,https://www.grammy.com/artists/akon/1615/,0,Verified,2026-12-20,,,
+135,AC/DC,AC/DC,https://www.grammy.com/artists/acdc/7121/,1,Verified,2026-12-20,,,
+136,Sebastian Yatra,Sebastian Yatra,https://www.grammy.com/artists/sebastian-yatra/252066/,0,Verified,2026-12-20,,,
+137,Carín León,Carín León,https://www.grammy.com/artists/carin-leon/58001/,2,Verified,2026-12-20,,,
+138,Alan Walker,,,0,Archive no matched win,2026-12-20,Alan Walker | Alan Olav Walker | DJ Walkzz | Walkzz,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q21808729
+139,A Boogie Wit da Hoodie,,,0,Archive no matched win,2026-12-20,A Boogie Wit da Hoodie | A Boogie | A Boogie wit da Hoodie,"Named in the winning producer’s repertoire, not as the recipient.",https://www.wikidata.org/wiki/Q27927826
+140,Fleetwood Mac,Fleetwood Mac,https://www.grammy.com/artists/fleetwood-mac/7759/,2,Verified,2026-12-20,,,
+141,Hozier,Andrew Hozier-Byrne,https://www.grammy.com/artists/andrew-hozier-byrne/18491/,0,Verified,2026-12-20,,,
+142,Ellie Goulding,Ellie Goulding,https://www.grammy.com/artists/ellie-goulding/19043/,0,Verified,2026-12-20,,,
+143,Radiohead,Radiohead,https://www.grammy.com/artists/radiohead/8042/,3,Verified,2026-12-20,,,
+144,Big Sean,Big Sean,https://www.grammy.com/artists/big-sean/355/,0,Verified,2026-12-20,,,
+145,Flo Rida,Flo Rida,https://www.grammy.com/artists/flo-rida/2119/,0,Verified,2026-12-20,,,
+146,P!nk,P!nk,https://www.grammy.com/artists/pink/5361/,3,Verified,2026-12-20,,,
+147,Nirvana,Nirvana,https://www.grammy.com/artists/nirvana/8026/,1,Verified,2026-12-20,,,
+148,Pop Smoke,Pop Smoke,https://www.grammy.com/artists/smoke/6486/,0,Verified,2026-12-20,,,
+149,Britney Spears,Britney Spears,https://www.grammy.com/artists/britney-spears/15406/,1,Verified,2026-12-20,,,
+150,James Arthur,,,0,Archive no matched win,2026-12-20,James Arthur | James Andrew Arthur,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q717626
+151,Tory Lanez,Daystar Peterson,https://www.grammy.com/artists/daystar-peterson/19939/,0,Verified,2026-12-20,,,
+152,Pharrell Williams,Pharrell Williams,https://www.grammy.com/artists/pharrell-williams/7310/,14,Verified,2026-12-20,,,
+153,DJ Snake,DJ Snake,https://www.grammy.com/artists/dj-snake/8927/,0,Verified,2026-12-20,,,
+154,Daniel Caesar,Daniel Caesar,https://www.grammy.com/artists/daniel-caesar/186956/,1,Verified,2026-12-20,,,
+155,Black Eyed Peas,Black Eyed Peas,https://www.grammy.com/artists/black-eyed-peas/8292/,6,Verified,2026-12-20,,,
+156,Swae Lee,Khalif Brown,https://www.grammy.com/artists/khalif-brown/19591/,0,Verified,2026-12-20,,,
+157,Shreya Ghoshal,,,0,Archive no matched win,2026-12-20,Shreya Ghoshal | শ্রেয়া ঘোষাল,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2050788
+158,Duki,,,0,Archive no matched win,2026-12-20,Duki | Mauro Ezequiel Lombardo | Mauro Ezequiel Lombardo Quiroga,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q62024032
+159,Bizarrap,,,0,Archive no matched win,2026-12-20,Bizarrap | Gonzalo Julián Conde,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q99937928
+160,Migos,Migos,https://www.grammy.com/artists/migos/189136/,0,Verified,2026-12-20,,,
+161,The Kid LAROI,The Kid LAROI,https://www.grammy.com/artists/charlton-kenneth/38213/,0,Verified,2026-12-20,,,
+162,Marília Mendonça,,,0,Archive no matched win,2026-12-20,Marília Mendonça | Marília Dias Mendonça,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q24040310
+163,Anitta,Anitta,https://www.grammy.com/artists/anitta/51568/,0,Verified,2026-12-20,,,
+164,Green Day,Green Day,https://www.grammy.com/artists/green-day/7433/,4,Verified,2026-12-20,,,
+165,Lil Durk,Lil Durk,https://www.grammy.com/artists/durk-banks/35965/,1,Verified,2026-12-20,,,
+166,Polo G,,,0,Archive no matched win,2026-12-20,Polo G | Balawi | Bernard Tremani Bartlett | It's Capalot | Kolo G | Lil Capalot | Mr. Doodoo bug | Polo Capalot | Taurus Tremani Bartlett,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q62953486
+167,A.R. Rahman,A.R. Rahman,https://www.grammy.com/artists/ar-rahman/6529/,2,Verified,2026-12-20,,,
+168,G-Eazy,,,0,Archive no matched win,2026-12-20,G-Eazy | G Eazy | Gerald Earl Gillum | Gerald Gillum,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q5511893
+169,Kid Cudi,Kid Cudi,https://www.grammy.com/artists/kid-cudi/3807/,1,Verified,2026-12-20,,,
+170,Justin Quiles,,,0,Archive no matched win,2026-12-20,Justin Quiles | J Quiles | Justin Rafael Quiles | Justin Rafael Quiles Rivera,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q21003516
+171,Bob Marley & The Wailers,,,0,Archive no matched win,2026-12-20,Bob Marley & The Wailers | Bob Marley and the Wailers | The Teenagers | The Wailers | The Wailing Rudeboys | The Wailing Wailers,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2525354
+172,Stray Kids,,,0,Archive no matched win,2026-12-20,Stray Kids | SKZ,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q46134670
+173,Anirudh Ravichander,,,0,Archive no matched win,2026-12-20,Anirudh Ravichander | Anirudh | அனிருத் ரவிச்சந்திரன்,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q4765271
+174,Ne-Yo,Ne-Yo,https://www.grammy.com/artists/ne-yo/5109/,3,Verified,2026-12-20,,,
+175,Gucci Mane,Gucci Mane,https://www.grammy.com/artists/gucci-mane/251784/,0,Verified,2026-12-20,,,
+176,ROSALÍA,ROSALÍA,https://www.grammy.com/artists/rosalia/251995/,2,Verified,2026-12-20,,,
+177,Charli xcx,Charli XCX,https://www.grammy.com/artists/charli-xcx/18360/,3,Verified,2026-12-20,,,
+178,Joji,,,0,Archive no matched win,2026-12-20,Joji | Filthy Frank | Joji Kusunoki | Joji Miller | Pink Guy,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q23826617
+179,Fall Out Boy,Fall Out Boy,https://www.grammy.com/artists/fall-out-boy/14688/,0,Verified,2026-12-20,,,
+180,PARTYNEXTDOOR,Jahron Anthony Brathwaite,https://www.grammy.com/artists/jahron-anthony-brathwaite/19931/,0,Verified,2026-12-20,,Official profile recovered by legal name.,
+181,Jorge & Mateus,,,0,Archive no matched win,2026-12-20,Jorge & Mateus | Jorge and Mateus,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q10308035
+182,Offset,Offset,https://www.grammy.com/artists/offset/32424/,0,Verified,2026-12-20,,,
+183,Panic! At The Disco,Panic At The Disco,https://www.grammy.com/artists/panic-disco/7935/,0,Verified,2026-12-20,,,
+184,Tame Impala,Tame Impala,https://www.grammy.com/artists/tame-impala/18245/,2,Verified,2026-12-20,,,
+185,Quevedo,,,0,Archive no matched win,2026-12-20,Quevedo | maria carmen Luis Domínguez Quevedo | Pedro Luis Domínguez Quevedo,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q112913522
+186,Morat,,,0,Archive no matched win,2026-12-20,Morat,No matching name in the archive winner credits.,
+187,Zara Larsson,Zara Larsson,https://www.grammy.com/artists/zara-larsson/61319/,0,Verified,2026-12-20,,,
+188,Tito Double P,Tito Double P,https://www.grammy.com/artists/tito-double-p/,0,Verified,2026-12-20,,,
+189,Jul,,,0,Archive no matched win,2026-12-20,Jul | Juliano 135 | Julien François Alain Mari | Julien Mari,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q16730480
+190,2Pac,2Pac,https://www.grammy.com/artists/2pac/7233/,0,Verified,2026-12-20,,,
+191,Gorillaz,Gorillaz,https://www.grammy.com/artists/gorillaz/10597/,1,Verified,2026-12-20,,,
+192,Lewis Capaldi,Lewis Capaldi,https://www.grammy.com/artists/lewis-capaldi/251691/,0,Verified,2026-12-20,,,
+193,Grupo Frontera,Grupo Frontera,https://www.grammy.com/artists/grupo-frontera/61551/,0,Verified,2026-12-20,,,
+194,Camilo,Camilo,https://www.grammy.com/artists/camilo/287164/,0,Verified,2026-12-20,,,
+195,Lenny Tavárez,,,0,Archive no matched win,2026-12-20,Lenny Tavárez | Julio Manuel González Tavárez | Juliò Manuel González Tavárez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q54850195
+196,2 Chainz,2 Chainz,https://www.grammy.com/artists/tauheed-epps/7645/,1,Verified,2026-12-20,,,
+197,NF,,,0,Archive no matched win,2026-12-20,NF | Nate Feuerstein | Nathan Feuerstein | Nathan John Feuerstein,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q19571648
+198,Bryson Tiller,Bryson Tiller,https://www.grammy.com/artists/bryson-tiller/20036/,0,Verified,2026-12-20,,,
+199,Rels B,,,0,Archive no matched win,2026-12-20,Rels B | Daniel Heredia Vidal | Skinny flakk,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q105812925
+200,Roddy Ricch,Roddy Ricch,https://www.grammy.com/artists/rodrick-moore/34887/,1,Verified,2026-12-20,,,
+201,Guns N' Roses,Guns N’ Roses,https://www.grammy.com/artists/guns-n-roses/7805/,0,Verified,2026-12-20,,,
+202,Mariah Carey,Mariah Carey,https://www.grammy.com/artists/mariah-carey/856/,5,Verified,2026-12-20,,,
+203,Noah Kahan,Noah Kahan,https://www.grammy.com/artists/noah-kahan/54009/,0,Verified,2026-12-20,,,
+204,Megan Thee Stallion,Megan Thee Stallion,https://www.grammy.com/artists/megan-pete/35996/,3,Verified,2026-12-20,,,
+205,Christian Nodal,Christian Nodal,https://www.grammy.com/artists/christian-nodal/287422/,0,Verified,2026-12-20,,,
+206,Brent Faiyaz,Brent Faiyaz,https://www.grammy.com/artists/brent-faiyaz/187316/,0,Verified,2026-12-20,,,
+207,Martin Garrix,,,0,Archive no matched win,2026-12-20,Martin Garrix | GRX | Martijn Garritsen | Martijn Gerard Garritsen | Ytram,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q14544318
+208,Banda MS de Sergio Lizárraga,,,0,Archive no matched win,2026-12-20,Banda MS de Sergio Lizárraga | Banda MS | Banda Sinaloense de Sergio Lizárraga | Banda Sinaloense MS | Banda Sinaloense MS de Sergio Lizárraga,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q17274366
+209,Pink Floyd,Pink Floyd,https://www.grammy.com/artists/pink-floyd/15905/,1,Verified,2026-12-20,,,
+210,mgk,Machine Gun Kelly,https://www.grammy.com/artists/machine-gun-kelly/51936/,0,Verified,2026-12-20,,,
+211,Wisin & Yandel,Wisin y Yandel,https://www.grammy.com/artists/wisin-y-yandel/16389/,1,Verified,2026-12-20,,,
+212,Dr. Dre,Dr. Dre,https://www.grammy.com/artists/dr-dre/2199/,7,Verified,2026-12-20,,,
+213,Mora,Mora,https://www.grammy.com/artists/mora/52001/,0,Verified,2026-12-20,,,
+214,Cigarettes After Sex,,,0,Archive no matched win,2026-12-20,Cigarettes After Sex,No matching name in the archive winner credits.,
+215,Childish Gambino,Childish Gambino,https://www.grammy.com/artists/childish-gambino/18365/,5,Verified,2026-12-20,,,
+216,Wisin,Juan Morera,https://www.grammy.com/artists/juan-morera/4758/,1,Verified,2026-12-20,,Official profile recovered by legal name.,
+217,Major Lazer,Major Lazer,https://www.grammy.com/artists/major-lazer/38620/,0,Verified,2026-12-20,,,
+218,John Mayer,John Mayer,https://www.grammy.com/artists/john-mayer/14891/,7,Verified,2026-12-20,,,
+219,Miguel,Miguel,https://www.grammy.com/artists/miguel/4571/,1,Verified,2026-12-20,,,
+220,Lil Nas X,Lil Nas X,https://www.grammy.com/artists/montero-lamar-hill/251875/,2,Verified,2026-12-20,,,
+221,System Of A Down,System Of A Down,https://www.grammy.com/artists/system-down/6694/,1,Verified,2026-12-20,,,
+222,Logic,Logic,https://www.grammy.com/artists/sir-robert-bryson-hall-ii/32370/,0,Verified,2026-12-20,,,
+223,ABBA,ABBA,https://www.grammy.com/artists/abba/38599/,0,Verified,2026-12-20,,,
+224,Becky G,,,0,Archive no matched win,2026-12-20,Becky G | Becky Gomez | Rebbeca Marie Gomez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q1393997
+225,Yandel,Yandel,https://www.grammy.com/artists/yandel/61534/,1,Verified,2026-12-20,,,
+226,Enrique Iglesias,Enrique Iglesias,https://www.grammy.com/artists/enrique-iglesias/13583/,1,Verified,2026-12-20,,,
+227,Lil Yachty,Lil Yachty,https://www.grammy.com/artists/lil-yachty/19847/,0,Verified,2026-12-20,,,
+228,Luis R Conriquez,,,0,Archive no matched win,2026-12-20,Luis R Conriquez | Luis R. Conriquez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q124004728
+229,Zion & Lennox,,,0,Archive no matched win,2026-12-20,Zion & Lennox,No matching name in the archive winner credits.,
+230,5 Seconds of Summer,,,0,Archive no matched win,2026-12-20,5 Seconds of Summer | 5 seconds of summer | 5SOS | Five Seconds of Summer,"Named in the winning producer’s repertoire, not as the recipient.",https://www.wikidata.org/wiki/Q4641147
+231,Jack Harlow,Jack Harlow,https://www.grammy.com/artists/jack-harlow/287276/,0,Verified,2026-12-20,,,
+232,TWICE,,,0,Archive no matched win,2026-12-20,TWICE | Twice | 트와이스,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q20645861
+233,Ñengo Flow,,,0,Archive no matched win,2026-12-20,Ñengo Flow | Edwin Laureano Rosa Vázquez Ortiz | Edwin Rosa Vázquez | Nengo Flow,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q16221464
+234,Ava Max,,,0,Archive no matched win,2026-12-20,Ava Max | Amanda Ava Koci | Amanda Ava Koçi | Amanda Koçi,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q56755505
+235,ZAYN,,,0,Archive no matched win,2026-12-20,ZAYN | Bradford Bad Boy | DJ Malik | Zain Javadd Malik | Zayn | Zayn Javadd Malik | Zayn Malik,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q3626950
+236,Michael Bublé,Michael Bublé,https://www.grammy.com/artists/michael-buble/2074/,5,Verified,2026-12-20,,,
+237,Macklemore,Macklemore,https://www.grammy.com/artists/ben-haggerty/17984/,4,Verified,2026-12-20,,,
+238,Anne-Marie,Anne-Marie,https://www.grammy.com/artists/anne-marie/53852/,0,Verified,2026-12-20,,,
+239,The Rolling Stones,Rolling Stones,https://www.grammy.com/artists/rolling-stones/8331/,4,Verified,2026-12-20,,,
+240,Frank Sinatra,Frank Sinatra,https://www.grammy.com/artists/frank-sinatra/6581/,9,Verified,2026-12-20,,,
+241,Robin Schulz,Robin Schulz,https://www.grammy.com/artists/robin-schulz/18684/,0,Verified,2026-12-20,,,
+242,Bryant Myers,,,0,Archive no matched win,2026-12-20,Bryant Myers | Bryan Robert Rohena Pérez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q53567275
+243,Gusttavo Lima,,,0,Archive no matched win,2026-12-20,Gusttavo Lima | Nivaldo Batista Lima,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q380821
+244,Eladio Carrion,,,0,Archive no matched win,2026-12-20,Eladio Carrion | Eladio Carrión | Eladio Carrión Morales,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q109953383
+245,Grupo Firme,,,0,Archive no matched win,2026-12-20,Grupo Firme,No matching name in the archive winner credits.,
+246,Amitabh Bhattacharya,,,0,Archive no matched win,2026-12-20,Amitabh Bhattacharya,No matching name in the archive winner credits.,
+247,Alicia Keys,Alicia Keys,https://www.grammy.com/artists/alicia-keys/12104/,17,Verified,2026-12-20,,,
+248,Kesha,Kesha,https://www.grammy.com/artists/kesha/187816/,0,Verified,2026-12-20,,,
+249,LAUV,,,0,Archive no matched win,2026-12-20,LAUV | Ari Staprans Leff | Lauv,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q30122224
+250,Madonna,Madonna,https://www.grammy.com/artists/madonna/5068/,7,Verified,2026-12-20,,,
+251,Reik,,,0,Archive no matched win,2026-12-20,Reik,No matching name in the archive winner credits.,
+252,John Legend,John Legend,https://www.grammy.com/artists/john-legend/16994/,13,Verified,2026-12-20,,,
+253,Meghan Trainor,Meghan Trainor,https://www.grammy.com/artists/meghan-trainor/18740/,1,Verified,2026-12-20,,,
+254,Lil Tecca,,,0,Archive no matched win,2026-12-20,Lil Tecca | Tyler-Justin Anthony Sharpe,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q65054660
+255,Lorde,Lorde,https://www.grammy.com/artists/lorde/17976/,2,Verified,2026-12-20,,,
+256,MC Ryan SP,,,0,Archive no matched win,2026-12-20,MC Ryan SP | Gordinho do Bololô | Ryan Santana dos Santos | Tubarão Gigante,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q115170010
+257,Chris Stapleton,Chris Stapleton,https://www.grammy.com/artists/chris-stapleton/15418/,12,Verified,2026-12-20,,,
+258,French Montana,Karim Kharbouch,https://www.grammy.com/artists/karim-kharbouch/19122/,0,Verified,2026-12-20,,,
+259,Melanie Martinez,,,0,Archive no matched win,2026-12-20,Melanie Martinez | Melanie Adele Martinez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q16211162
+260,Elvis Presley,Elvis Presley,https://www.grammy.com/artists/elvis-presley/6033/,3,Verified,2026-12-20,,,
+261,Rick Ross,Rick Ross,https://www.grammy.com/artists/rick-ross/17331/,0,Verified,2026-12-20,,,
+262,Cris MJ,,,0,Archive no matched win,2026-12-20,Cris MJ | Christopher Andrés Álvarez García | Christopher Andrés Álvarez García​,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q111425015
+263,Zedd,Zedd,https://www.grammy.com/artists/zedd/18186/,1,Verified,2026-12-20,,,
+264,Paramore,Paramore,https://www.grammy.com/artists/paramore/7833/,2,Verified,2026-12-20,,,
+265,Chance the Rapper,Chance the Rapper,https://www.grammy.com/artists/chancelor-bennett/19614/,3,Verified,2026-12-20,,,
+266,Ninho,,,0,Archive no matched win,2026-12-20,Ninho | William Nzobazola,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q41789930
+267,blackbear,,,0,Archive no matched win,2026-12-20,blackbear | Matthew Tyler Musto,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q22974007
+268,Creedence Clearwater Revival,,,0,Archive no matched win,2026-12-20,Creedence Clearwater Revival | CCR | Creedence,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q192463
+269,T-Pain,T-Pain,https://www.grammy.com/artists/t-pain/6998/,2,Verified,2026-12-20,,,
+270,Jung Kook,Jungkook,https://www.grammy.com/artists/jungkook/287325/,0,Verified,2026-12-20,,,
+271,Skrillex,Skrillex,https://www.grammy.com/artists/skrillex/6363/,9,Verified,2026-12-20,,,
+272,DJ Khaled,DJ Khaled,https://www.grammy.com/artists/dj-khaled/1860/,1,Verified,2026-12-20,,,
+273,Wizkid,Wizkid,https://www.grammy.com/artists/wizkid/20080/,1,Verified,2026-12-20,,,
+274,Oasis,Oasis,https://www.grammy.com/artists/oasis/8322/,0,Verified,2026-12-20,,,
+275,Christina Aguilera,Christina Aguilera,https://www.grammy.com/artists/christina-aguilera/1097/,5,Verified,2026-12-20,,,
+276,Slipknot,Slipknot,https://www.grammy.com/artists/slipknot/8390/,1,Verified,2026-12-20,,,
+277,Irshad Kamil,,,0,Archive no matched win,2026-12-20,Irshad Kamil,No matching name in the archive winner credits.,
+278,Little Mix,,,0,Archive no matched win,2026-12-20,Little Mix | Rhythmix,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q158419
+279,Beéle,,,0,Archive no matched win,2026-12-20,Beéle | Brandon de Jesús López Orozco,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q129961760
+280,The Notorious B.I.G.,Notorious B.I.G.,https://www.grammy.com/artists/notorious-big/5241/,0,Verified,2026-12-20,,,
+281,Mitski,Mitski Miyawaki,https://www.grammy.com/artists/mitski-miyawaki/,0,Verified,2026-12-20,,,
+282,Tainy,Tainy,https://www.grammy.com/artists/tainy/243564/,3,Verified,2026-12-20,,,
+283,Zé Neto & Cristiano,,,0,Archive no matched win,2026-12-20,Zé Neto & Cristiano,No matching name in the archive winner credits.,
+284,Rammstein,Rammstein,https://www.grammy.com/artists/rammstein/10702/,0,Verified,2026-12-20,,,
+285,Labrinth,Labrinth,https://www.grammy.com/artists/labrinth/19143/,0,Verified,2026-12-20,,,
+286,Chencho Corleone,Chencho Corleone,https://www.grammy.com/artists/chencho-corleone/51673/,0,Verified,2026-12-20,,,
+287,Darell,,,0,Archive no matched win,2026-12-20,Darell | Osvaldo Elías Castro Hernández,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q56467651
+288,Bon Jovi,Bon Jovi,https://www.grammy.com/artists/bon-jovi/15794/,1,Verified,2026-12-20,,,
+289,The Killers,The Killers,https://www.grammy.com/artists/killers/8297/,0,Verified,2026-12-20,,,
+290,blink-182,Blink-182,https://www.grammy.com/artists/blink-182/20104/,0,Verified,2026-12-20,,,
+291,Summer Walker,Summer Walker,https://www.grammy.com/artists/summer-walker/52213/,0,Verified,2026-12-20,,,
+292,Jhené Aiko,Jhené Aiko,https://www.grammy.com/artists/jhene-aiko/18275/,0,Verified,2026-12-20,,,
+293,Kehlani,Kehlani,https://www.grammy.com/artists/kehlani/19118/,2,Verified,2026-12-20,,,
+294,Clean Bandit,Clean Bandit,https://www.grammy.com/artists/clean-bandit/18807/,1,Verified,2026-12-20,,,
+295,David Bowie,David Bowie,https://www.grammy.com/artists/david-bowie/4819/,5,Verified,2026-12-20,,,
+296,U2,U2,https://www.grammy.com/artists/u2/7858/,22,Verified,2026-12-20,,,
+297,Aventura,,,0,Archive no matched win,2026-12-20,Aventura,No matching name in the archive winner credits.,
+298,Foo Fighters,Foo Fighters,https://www.grammy.com/artists/foo-fighters/14694/,15,Verified,2026-12-20,,,
+299,The 1975,,,0,Archive no matched win,2026-12-20,The 1975 | 1975,"Named in the winning producer’s repertoire, not as the recipient.",https://www.wikidata.org/wiki/Q2811247
+300,Maria Becerra,,,0,Archive no matched win,2026-12-20,Maria Becerra | María Becerra | María de los Ángeles Becerra,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q69821388
+301,Plan B,,,0,Archive no matched win,2026-12-20,Plan B | Ben Drew | Benjamin Drew | Benjamin Paul Ballance-Drew,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q552341
+302,Steve Lacy,Steve Lacy,https://www.grammy.com/artists/steve-lacy-moya/19144/,1,Verified,2026-12-20,,,
+303,De La Ghetto,,,0,Archive no matched win,2026-12-20,De La Ghetto | De la Ghetto | Rafael Castillo Torres,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q328437
+304,Troye Sivan,Troye Sivan,https://www.grammy.com/artists/troye-sivan/54138/,0,Verified,2026-12-20,,,
+305,Conan Gray,,,0,Archive no matched win,2026-12-20,Conan Gray | Conan Lee Gray,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q65214814
+306,Ludacris,Ludacris,https://www.grammy.com/artists/ludacris/4060/,3,Verified,2026-12-20,,,
+307,Burna Boy,Burna Boy,https://www.grammy.com/artists/burna-boy/251682/,1,Verified,2026-12-20,,,
+308,Danny Ocean,,,0,Archive no matched win,2026-12-20,Danny Ocean | Daniel Alejandro Morales Reyes | Daniel Morales | Daniel Morales Reyes,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q30031434
+309,Meek Mill,Meek Mill,https://www.grammy.com/artists/meek-mill/251911/,0,Verified,2026-12-20,,,
+310,My Chemical Romance,,,0,Archive no matched win,2026-12-20,My Chemical Romance | My Chem Romance,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q483285
+311,Alessia Cara,Alessia Cara,https://www.grammy.com/artists/alessia-cara/186976/,1,Verified,2026-12-20,,,
+312,Vishal-Shekhar,,,0,Archive no matched win,2026-12-20,Vishal-Shekhar | Vishal & Shekhar | Vishal–Shekhar,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q3135937
+313,Paulo Londra,,,0,Archive no matched win,2026-12-20,Paulo Londra | Paulo Ezequiel Londra | Paulo Ezequiel Londra Farías,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q56246495
+314,La Arrolladora Banda El Limón De Rene Camacho,La Arrolladora Banda El Limón,https://www.grammy.com/artists/la-arrolladora-banda-el-limon/8299/,0,Verified,2026-12-20,,,
+315,Yeat,,,0,Archive no matched win,2026-12-20,Yeat | Noah Olivier Smith,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q108761978
+316,Matheus & Kauan,,,0,Archive no matched win,2026-12-20,Matheus & Kauan | Matheus e Kauan,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q16940763
+317,Alok,,,0,Archive no matched win,2026-12-20,Alok | Alok Achkar Peres Petrillo | Alok Achkar Petrillo | Alok DJ | Alok Petrillo | DJ Alok,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q28007321
+318,Bring Me The Horizon,Bring Me The Horizon,https://www.grammy.com/artists/bring-me-horizon/252091/,0,Verified,2026-12-20,,,
+319,Central Cee,,,0,Archive no matched win,2026-12-20,Central Cee | Oakley Neil H T Caesar-Su | Oakley Neil H. T. Caesar-Su,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q106078330
+320,League of Legends,,,0,Archive no matched win,2026-12-20,League of Legends | League | LoL,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q223341
+321,Mac DeMarco,,,0,Archive no matched win,2026-12-20,Mac DeMarco | McBriare Samuel Lanyon DeMarco | Vernor Winfield McBriare Smith | Vernor Winfield McBriare Smith IV,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q14517
+322,Benson Boone,Benson Boone,https://www.grammy.com/artists/benson-boone/57823/,0,Verified,2026-12-20,,,
+323,Dalex,,,0,Archive no matched win,2026-12-20,Dalex | Pedro David Daleccio Torres | Pedro Torres,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q35493307
+324,Nickelback,Nickelback,https://www.grammy.com/artists/nickelback/7471/,0,Verified,2026-12-20,,,
+325,Marc Anthony,Marc Anthony,https://www.grammy.com/artists/marc-anthony/448/,4,Verified,2026-12-20,,,
+326,Maná,Mana,https://www.grammy.com/artists/mana/8434/,4,Verified,2026-12-20,,,
+327,Led Zeppelin,Led Zeppelin,https://www.grammy.com/artists/led-zeppelin/7821/,1,Verified,2026-12-20,,,
+328,Måneskin,Måneskin,https://www.grammy.com/artists/maneskin/52284/,0,Verified,2026-12-20,,,
+329,Florida Georgia Line,Florida Georgia Line,https://www.grammy.com/artists/florida-georgia-line/243646/,0,Verified,2026-12-20,,,
+330,Luis Fonsi,Luis Fonsi,https://www.grammy.com/artists/luis-fonsi/3346/,0,Verified,2026-12-20,,,
+331,RAYE,RAYE,https://www.grammy.com/artists/rachel-keen/58098/,0,Verified,2026-12-20,,,
+332,Neton Vega,,,0,Archive no matched win,2026-12-20,Neton Vega | Luis Ernesto Vega Carvajal | Netón Vega,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q129208676
+333,Gracie Abrams,Gracie Abrams,https://www.grammy.com/artists/gracie-abrams/53843/,0,Verified,2026-12-20,,,
+334,Timbaland,Timbaland,https://www.grammy.com/artists/tim-mosley/14404/,4,Verified,2026-12-20,,,
+335,Jeremih,Jeremih,https://www.grammy.com/artists/jeremih/19099/,0,Verified,2026-12-20,,,
+336,The Lumineers,The Lumineers,https://www.grammy.com/artists/lumineers/14762/,0,Verified,2026-12-20,,,
+337,Oscar Maydon,,,0,Archive no matched win,2026-12-20,Oscar Maydon | Óscar Maydon | Óscar René Maydon Mesa,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q130241052
+338,Anderson .Paak,Anderson .Paak,https://www.grammy.com/artists/anderson-paak/19926/,9,Verified,2026-12-20,,,
+339,Chase Atlantic,,,0,Archive no matched win,2026-12-20,Chase Atlantic,No matching name in the archive winner credits.,
+340,Julión Álvarez y su Norteño Banda,Julión Álvarez Y Su Norteño Banda,https://www.grammy.com/artists/julion-alvarez-y-su-norteno-banda/33180/,0,Verified,2026-12-20,,,
+341,Prince Royce,,,0,Archive no matched win,2026-12-20,Prince Royce | El Príncipe | Geoffrey Royce Rojas | Geoffrey Royce Rojas de León,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2636976
+342,Bastille,Bastille,https://www.grammy.com/artists/bastille/18796/,0,Verified,2026-12-20,,,
+343,Sfera Ebbasta,,,0,Archive no matched win,2026-12-20,Sfera Ebbasta | Gionata Boschetti,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q27683931
+344,Florence + The Machine,Florence & The Machine,https://www.grammy.com/artists/florence-machine/15810/,0,Verified,2026-12-20,,,
+345,YG,YG,https://www.grammy.com/artists/keenon-daequan-ray-jackson/38589/,0,Verified,2026-12-20,,,
+346,Alejandro Sanz,Alejandro Sanz,https://www.grammy.com/artists/alejandro-sanz/6144/,4,Verified,2026-12-20,,,
+347,Lil Tjay,,,0,Archive no matched win,2026-12-20,Lil Tjay | Tione Jayden Meritt | Tione Jayden Merritt | Tione Kenyon Jayden Merritt | Tione Merritt,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q61670761
+348,GIVĒON,Givēon,https://www.grammy.com/artists/giveon/287256/,0,Verified,2026-12-20,,,
+349,Billy Joel,Billy Joel,https://www.grammy.com/artists/billy-joel/12071/,5,Verified,2026-12-20,,,
+350,Luke Bryan,,,0,Archive no matched win,2026-12-20,Luke Bryan | Thomas Luther Bryan,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q166197
+351,Muse,Muse,https://www.grammy.com/artists/muse/13100/,2,Verified,2026-12-20,,,
+352,Jonas Blue,,,0,Archive no matched win,2026-12-20,Jonas Blue | Guy James Robin | Guy Robin,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q22246459
+353,Teddy Swims,Teddy Swims,https://www.grammy.com/artists/teddy-swims/58158/,0,Verified,2026-12-20,,,
+354,Juanes,Juanes,https://www.grammy.com/artists/juanes/9195/,4,Verified,2026-12-20,,,
+355,Jennifer Lopez,Jennifer Lopez,https://www.grammy.com/artists/jennifer-lopez/14846/,0,Verified,2026-12-20,,,
+356,Cartel De Santa,,,0,Archive no matched win,2026-12-20,Cartel De Santa | Cartel de Santa,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2940549
+357,T.I.,T.I.,https://www.grammy.com/artists/ti/6720/,3,Verified,2026-12-20,,,
+358,Gabito Ballesteros,,,0,Archive no matched win,2026-12-20,Gabito Ballesteros | Gabriel Ballesteros Abril,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q118119939
+359,El Alfa,,,0,Archive no matched win,2026-12-20,El Alfa | El Alfa El Jefe | El Alfa el Jefe | El Criminal | El Jefe | Emanuel Herrera Batista | La Bestia | The Best,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q58257004
+360,Alka Yagnik,,,0,Archive no matched win,2026-12-20,Alka Yagnik | Alka Yagnik Kapoor | अलका याज्ञनिक,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q466826
+361,Blessd,,,0,Archive no matched win,2026-12-20,Blessd | Stiven Mesa Londoño,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q110855304
+362,NATTI NATASHA,,,0,Archive no matched win,2026-12-20,NATTI NATASHA | Natalia Alexandra Gutiérrez Batista | Natti Natasha,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q6980368
+363,Bruce Springsteen,Bruce Springsteen,https://www.grammy.com/artists/bruce-springsteen/6389/,20,Verified,2026-12-20,,,
+364,Alfredo Olivas,,,0,Archive no matched win,2026-12-20,Alfredo Olivas | Alfredito Olivas | El Patroncito | José Alfredo Olivas Rojas,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q20714558
+365,Jonas Brothers,Jonas Brothers,https://www.grammy.com/artists/jonas-brothers/10608/,0,Verified,2026-12-20,,,
+366,Hans Zimmer,Hans Zimmer,https://www.grammy.com/artists/hans-zimmer/15721/,5,Verified,2026-12-20,,,
+367,Julia Michaels,Julia Michaels,https://www.grammy.com/artists/julia-michaels/188121/,0,Verified,2026-12-20,,,
+368,Deftones,Deftones,https://www.grammy.com/artists/deftones/7145/,1,Verified,2026-12-20,,,
+369,Clairo,Clairo,https://www.grammy.com/artists/clairo/57848/,0,Verified,2026-12-20,,,
+370,Whitney Houston,Whitney Houston,https://www.grammy.com/artists/whitney-houston/3899/,6,Verified,2026-12-20,,,
+371,Tove Lo,Tove Lo,https://www.grammy.com/artists/tove-lo/19251/,0,Verified,2026-12-20,,,
+372,DJ Luian,,,0,Archive no matched win,2026-12-20,DJ Luian | Luian Malavé Nieves,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q51901916
+373,Amy Winehouse,Amy Winehouse,https://www.grammy.com/artists/amy-winehouse/15694/,6,Verified,2026-12-20,,,
+374,TV Girl,,,0,Archive no matched win,2026-12-20,TV Girl,No matching name in the archive winner credits.,
+375,Tanishk Bagchi,,,0,Archive no matched win,2026-12-20,Tanishk Bagchi,No matching name in the archive winner credits.,
+376,Dave,Dave,https://www.grammy.com/artists/dave/19643/,0,Verified,2026-12-20,,,
+377,Avril Lavigne,Avril Lavigne,https://www.grammy.com/artists/avril-lavigne/9267/,0,Verified,2026-12-20,,,
+378,Lost Frequencies,,,0,Archive no matched win,2026-12-20,Lost Frequencies | Felix De Laet,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q18857432
+379,Kings of Leon,Kings Of Leon,https://www.grammy.com/artists/kings-leon/7815/,4,Verified,2026-12-20,,,
+380,Joan Sebastian,Joan Sebastian,https://www.grammy.com/artists/joan-sebastian/14170/,4,Verified,2026-12-20,,,
+381,Alejandro Fernández,Alejandro Fernandez,https://www.grammy.com/artists/alejandro-fernandez/2536/,0,Verified,2026-12-20,,,
+382,Glass Animals,Glass Animals,https://www.grammy.com/artists/glass-animals/38608/,0,Verified,2026-12-20,,,
+383,Sachin-Jigar,,,0,Archive no matched win,2026-12-20,Sachin-Jigar | Sachin Sanghvi and Jigar Saraiya | Sachin–Jigar,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q17080301
+384,Fetty Wap,Fetty Wap,https://www.grammy.com/artists/fetty-wap/19017/,0,Verified,2026-12-20,,,
+385,NAV,,,0,Archive no matched win,2026-12-20,NAV | Beats by Nav | Nav | Navraj Beats | Navraj Singh Goraya,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q28831246
+386,Jack Johnson,Jack Johnson,https://www.grammy.com/artists/jack-johnson/3741/,0,Verified,2026-12-20,,,
+387,SEVENTEEN,,,0,Archive no matched win,2026-12-20,SEVENTEEN | Seventeen,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q14524548
+388,The Script,,,0,Archive no matched win,2026-12-20,The Script | Script,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q459585
+389,TINI,,,0,Archive no matched win,2026-12-20,TINI | Martina Stoessel | Tini | Tini Stoessel,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2699591
+390,Backstreet Boys,Backstreet Boys,https://www.grammy.com/artists/backstreet-boys/12933/,0,Verified,2026-12-20,,,
+391,Jimin,Jimin,https://www.grammy.com/artists/jimin/287315/,0,Verified,2026-12-20,,,
+392,Mambo Kingz,,,0,Archive no matched win,2026-12-20,Mambo Kingz,No matching name in the archive winner credits.,
+393,NLE Choppa,,,0,Archive no matched win,2026-12-20,NLE Choppa | Bryson Lashun Potts | Bryson Potts,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q64009351
+394,GIMS,,,0,Archive no matched win,2026-12-20,GIMS | G.I. | Gandhi Alimasi Djuna | Gandhi Bilel Djuna | Gandhi Djuna | Gims | Le Monstre Marin | Le Woubi Max | Maitre Gims | Maître Gims | Meugiwarano | Vortex | Warano,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q3303251
+395,Calibre 50,Calibre 50,https://www.grammy.com/artists/calibre-50/243633/,0,Verified,2026-12-20,,,
+396,Chappell Roan,Chappell Roan,https://www.grammy.com/artists/chappell-roan/56864/,1,Verified,2026-12-20,,,
+397,Stevie Wonder,Stevie Wonder,https://www.grammy.com/artists/stevie-wonder/8257/,25,Verified,2026-12-20,,,
+398,Juicy J,Juicy J,https://www.grammy.com/artists/juicy-j/18520/,0,Verified,2026-12-20,,,
+399,Mark Ronson,Mark Ronson,https://www.grammy.com/artists/mark-ronson/17323/,9,Verified,2026-12-20,,,
+400,Kelly Clarkson,Kelly Clarkson,https://www.grammy.com/artists/kelly-clarkson/11249/,3,Verified,2026-12-20,,,
+401,The Offspring,,,0,Archive no matched win,2026-12-20,The Offspring | Manic Subsidal | Offspring,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q157041
+402,Bonez MC,,,0,Archive no matched win,2026-12-20,Bonez MC | John Lorenz Moser,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2662960
+403,Bibi Blocksberg,,,0,Archive no matched win,2026-12-20,Bibi Blocksberg,No matching name in the archive winner credits.,
+404,Milo j,Milo J,https://www.grammy.com/artists/milo-j/,0,Verified,2026-12-20,,,
+405,Jay Wheeler,,,0,Archive no matched win,2026-12-20,Jay Wheeler | José Ángel López Martínez,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q77438487
+406,felix jaehn,,,0,Archive no matched win,2026-12-20,felix jaehn | Felix Jaehn | Felix Jähn | Felix Kurt Jähn,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q18943660
+407,Niall Horan,,,0,Archive no matched win,2026-12-20,"Niall Horan | Niall James Horan | Nialler, Neil",No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q775231
+408,6ix9ine,,,0,Archive no matched win,2026-12-20,6ix9ine | 6IX9INE | Daniel Hernandez | Daniel Hernández | Six Nine | Teka$hi | Teka$hi 6ix9ine | Teka$hi69 | Tekashi | Tekashi 69 | Tekashi 6ix9ine | Tekashi69 | Wallah Dan,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q44479972
+409,Nate Dogg,Nate Dogg,https://www.grammy.com/artists/nate-dogg/15636/,0,Verified,2026-12-20,,,
+410,Noriel,,,0,Archive no matched win,2026-12-20,"Noriel | Noel Santos Roman corea | Noel Santos Román | Noriel, El Danger",No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q55641280
+411,Vicente Fernández,Vicente Fernandez,https://www.grammy.com/artists/vicente-fernandez/9037/,4,Verified,2026-12-20,,,
+412,Three Days Grace,,,0,Archive no matched win,2026-12-20,Three Days Grace | 3 Days Grace | 3DG | Groundswell | TDG,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q486825
+413,Aerosmith,Aerosmith,https://www.grammy.com/artists/aerosmith/16289/,4,Verified,2026-12-20,,,
+414,Bee Gees,Bee Gees,https://www.grammy.com/artists/bee-gees/7576/,5,Verified,2026-12-20,,,
+415,Udit Narayan,,,0,Archive no matched win,2026-12-20,Udit Narayan | Udit Narayan Jha,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q469818
+416,Piso 21,,,0,Archive no matched win,2026-12-20,Piso 21,No matching name in the archive winner credits.,
+417,Rod Wave,Rod Wave,https://www.grammy.com/artists/rodarius-green/61249/,0,Verified,2026-12-20,,,
+418,Vance Joy,,,0,Archive no matched win,2026-12-20,Vance Joy | James Gabriel Keogh,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q15044005
+419,Bon Iver,Bon Iver,https://www.grammy.com/artists/bon-iver/8342/,2,Verified,2026-12-20,,,
+420,Eslabon Armado,,,0,Archive no matched win,2026-12-20,Eslabon Armado | Eslabón Armado,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q112702265
+421,JENNIE,JENNIE,https://www.grammy.com/artists/jennie/,0,Verified,2026-12-20,,,
+422,Russ,,,0,Archive no matched win,2026-12-20,Russ | Russell James Vitale | Russell Vitale,"All hits are different people (Russ Elevado, Robert Russ, Russ Titelman, Russ Taff and Russ Payne).",https://www.wikidata.org/wiki/Q26706877
+423,Rae Sremmurd,,,0,Archive no matched win,2026-12-20,Rae Sremmurd | Dem Outta ST8 Boyz,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q18123226
+424,Jess Glynne,Jess Glynne,https://www.grammy.com/artists/jess-glynne/18434/,1,Verified,2026-12-20,,,
+425,The Smiths,,,0,Archive no matched win,2026-12-20,The Smiths | Smiths,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q180598
+426,Eagles,Eagles,https://www.grammy.com/artists/eagles/8213/,6,Verified,2026-12-20,,,
+427,The Police,Police,https://www.grammy.com/artists/police/8039/,5,Verified,2026-12-20,,,
+428,Phil Collins,Phil Collins,https://www.grammy.com/artists/phil-collins/1525/,8,Verified,2026-12-20,,,
+429,The Strokes,The Strokes,https://www.grammy.com/artists/strokes/287788/,1,Verified,2026-12-20,,,
+430,Atif Aslam,,,0,Archive no matched win,2026-12-20,Atif Aslam | Muhammad Atif Aslam,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q755830
+431,Ovy On The Drums,Ovy On The Drums,https://www.grammy.com/artists/ovy-on-the-drums/54824/,1,Verified,2026-12-20,,,
+432,Olivia Dean,Olivia Dean,https://www.grammy.com/artists/olivia-dean/61201/,1,Verified,2026-12-20,,,
+433,Dire Straits,Dire Straits,https://www.grammy.com/artists/dire-straits/10580/,2,Verified,2026-12-20,,,
+434,NewJeans,,,0,Archive no matched win,2026-12-20,NewJeans | NJZ,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q113189277
+435,Avenged Sevenfold,,,0,Archive no matched win,2026-12-20,Avenged Sevenfold | A7X,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q165193
+436,Ricardo Arjona,Ricardo Arjona,https://www.grammy.com/artists/ricardo-arjona/82/,1,Verified,2026-12-20,,,
+437,Los Ángeles Azules,Los Angeles Azules,https://www.grammy.com/artists/los-angeles-azules/18221/,0,Verified,2026-12-20,,,
+438,Rex Orange County,,,0,Archive no matched win,2026-12-20,Rex Orange County | Alex O'Connor | Alexander James O’Connor | Alexander O'Connor,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q46994463
+439,ScHoolboy Q,Schoolboy Q,https://www.grammy.com/artists/schoolboy-q/18108/,0,Verified,2026-12-20,,,
+440,6LACK,6LACK,https://www.grammy.com/artists/6lack/186846/,0,Verified,2026-12-20,,,
+441,Disclosure,Disclosure,https://www.grammy.com/artists/disclosure/18202/,0,Verified,2026-12-20,,,
+442,Brytiago,,,0,Archive no matched win,2026-12-20,Brytiago | Bryan Cancel Santiago,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q55606063
+443,Alesso,Alesso,https://www.grammy.com/artists/alesso/17731/,0,Verified,2026-12-20,,,
+444,RAF Camora,,,0,Archive no matched win,2026-12-20,RAF Camora | RAF 3.0 | Raphael Ragucci,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q2123936
+445,Nelly,Nelly,https://www.grammy.com/artists/nelly/4788/,3,Verified,2026-12-20,,,
+446,Mumford & Sons,Mumford & Sons,https://www.grammy.com/artists/mumford-sons/13099/,2,Verified,2026-12-20,,,
+447,Kumaar,,,0,Archive no matched win,2026-12-20,Kumaar | Rakesh Kumar,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q6443363
+448,Pearl Jam,Pearl Jam,https://www.grammy.com/artists/pearl-jam/8448/,1,Verified,2026-12-20,,,
+449,Zion,,,0,Archive no matched win,2026-12-20,Zion | Felix Ortiz | Félix Ortiz,No matching name in the archive winner credits.,
+450,Ryan Castro,Ryan Castro,https://www.grammy.com/artists/ryan-castro/,0,Verified,2026-12-20,,,
+451,Nelly Furtado,Nelly Furtado,https://www.grammy.com/artists/nelly-furtado/12610/,1,Verified,2026-12-20,,,
+452,Wesley Safadão,,,0,Archive no matched win,2026-12-20,Wesley Safadão | Safadão | Wesley Oliveira da Silva,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q18379958
+453,Disturbed,Disturbed,https://www.grammy.com/artists/disturbed/14678/,0,Verified,2026-12-20,,,
+454,H.E.R.,H.E.R.,https://www.grammy.com/artists/her/243298/,5,Verified,2026-12-20,,,
+455,Rita Ora,,,0,Archive no matched win,2026-12-20,Rita Ora | Rita Sahatçiu | Rita Sahatçiu Ora,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q229760
+456,Kevin Gates,,,0,Archive no matched win,2026-12-20,Kevin Gates | Kevin Gilyard | Kevin Jerome Gilyard,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q6396353
+457,beabadoobee,,,0,Archive no matched win,2026-12-20,beabadoobee | Bea Kristi | Beabadoobee | Beatrice Kristi Ilejay Laus | Beatrice Kristi Laus | Beatrice Laus,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q66817366
+458,Karan Aujla,,,0,Archive no matched win,2026-12-20,Karan Aujla | Jaskaran Singh Aujla,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q58008320
+459,Céline Dion,Celine Dion,https://www.grammy.com/artists/celine-dion/1762/,5,Verified,2026-12-20,,,
+460,Bryan Adams,Bryan Adams,https://www.grammy.com/artists/bryan-adams/420/,1,Verified,2026-12-20,,,
+461,ENHYPEN,,,0,Archive no matched win,2026-12-20,ENHYPEN | Enhypens | Kim Sophia Lauren Tanner,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q99479445
+462,Dominic Fike,Dominic Fike,https://www.grammy.com/artists/dominic-fike/38073/,0,Verified,2026-12-20,,,
+463,Ana Castela,,,0,Archive no matched win,2026-12-20,Ana Castela | Ana Flávia Castela,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q114279907
+464,LANY,,,0,Archive no matched win,2026-12-20,LANY,No matching name in the archive winner credits.,
+465,Johnny Cash,Johnny Cash,https://www.grammy.com/artists/johnny-cash/8163/,13,Verified,2026-12-20,,,
+466,B.o.B,B.o.B.,https://www.grammy.com/artists/bob/2900/,0,Verified,2026-12-20,,,
+467,Jason Aldean,Jason Aldean,https://www.grammy.com/artists/jason-aldean/376/,0,Verified,2026-12-20,,,
+468,Luan Santana,,,0,Archive no matched win,2026-12-20,Luan Santana | Luan Rafael Domingos Santana,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q353853
+469,KHEA,,,0,Archive no matched win,2026-12-20,KHEA | Ivo Alfredo Thomas Serué | Khea | Pablo Lescano,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q63400248
+470,Maiara & Maraisa,,,0,Archive no matched win,2026-12-20,Maiara & Maraisa,No matching name in the archive winner credits.,
+471,Mc IG,,,0,Archive no matched win,2026-12-20,Mc IG | MC IG,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q130411048
+472,Tiago PZK,,,0,Archive no matched win,2026-12-20,Tiago PZK | Gotti | Tiago PZK Buitre | Tiago Uriel Pacheco Lezcano,"The Gotti hit is Irv Gotti, a different artist.",https://www.wikidata.org/wiki/Q110492305
+473,Tom Odell,,,0,Archive no matched win,2026-12-20,Tom Odell | Thomas Peter Odell | Tom O'Dell,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q4027095
+474,Macklemore & Ryan Lewis,Macklemore & Ryan Lewis,https://www.grammy.com/artists/macklemore-ryan-lewis/17985/,3,Verified,2026-12-20,,,
+475,Thomas Rhett,Thomas Rhett,https://www.grammy.com/artists/thomas-rhett/19963/,0,Verified,2026-12-20,,,
+476,MØ,,,0,Archive no matched win,2026-12-20,MØ | Karen Marie Aagaard Ørsted Andersen | Karen Marie Ørsted,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q10670047
+477,Five Finger Death Punch,,,0,Archive no matched win,2026-12-20,Five Finger Death Punch | 5FDP | FFDP,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q749502
+478,Kane Brown,,,0,Archive no matched win,2026-12-20,Kane Brown | Kane Allen Brown,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q21620939
+479,Laufey,Laufey,https://www.grammy.com/artists/laufey/54021/,2,Verified,2026-12-20,,,
+480,Grupo Menos É Mais,,,0,Archive no matched win,2026-12-20,Grupo Menos É Mais,No matching name in the archive winner credits.,
+481,Nicki Nicole,Nicki Nicole,https://www.grammy.com/artists/nicki-nicole/61387/,0,Verified,2026-12-20,,,
+482,Moneybagg Yo,Moneybagg Yo,https://www.grammy.com/artists/moneybagg-yo/51998/,0,Verified,2026-12-20,,,
+483,Magenta,,,0,Archive no matched win,2026-12-20,Magenta,No matching name in the archive winner credits.,
+484,Ryan Lewis,Ryan Lewis,https://www.grammy.com/artists/ryan-lewis/17970/,4,Verified,2026-12-20,,,
+485,Morad,,,0,Archive no matched win,2026-12-20,Morad | M.D.L.R | MDLR | Morad El Khattouti El Horami,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q97057650
+486,Calum Scott,,,0,Archive no matched win,2026-12-20,Calum Scott,No matching name in the archive winner credits.,
+487,TOMORROW X TOGETHER,,,0,Archive no matched win,2026-12-20,TOMORROW X TOGETHER | Tomorrow X Together | TXT,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q60550265
+488,Grupo Marca Registrada,,,0,Archive no matched win,2026-12-20,Grupo Marca Registrada,No matching name in the archive winner credits.,
+489,benny blanco,Benny Blanco,https://www.grammy.com/artists/benny-blanco/11722/,0,Verified,2026-12-20,,,
+490,JID,J.I.D,https://www.grammy.com/artists/jid/251829/,0,Verified,2026-12-20,,,
+491,YNW Melly,,,0,Archive no matched win,2026-12-20,YNW Melly | Jamell Demons | Jamell Maurice Demons | Melly | Melly the Menace | Melvin,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q56276347
+492,Juan Gabriel,Juan Gabriel,https://www.grammy.com/artists/juan-gabriel/2140/,0,Verified,2026-12-20,,,
+493,Los Temerarios,Los Temerarios,https://www.grammy.com/artists/los-temerarios/8311/,0,Verified,2026-12-20,,,
+494,Jason Mraz,Jason Mraz,https://www.grammy.com/artists/jason-mraz/15569/,2,Verified,2026-12-20,,,
+495,The Cure,Cure,https://www.grammy.com/artists/cure/10575/,2,Verified,2026-12-20,,,
+496,The Marías,The Marías,https://www.grammy.com/artists/the-marias/52285/,0,Verified,2026-12-20,,,
+497,Limp Bizkit,Limp Bizkit,https://www.grammy.com/artists/limp-bizkit/8431/,0,Verified,2026-12-20,,,
+498,Korn,Korn,https://www.grammy.com/artists/korn/14750/,2,Verified,2026-12-20,,,
+499,Omar Courtz,,,0,Archive no matched win,2026-12-20,Omar Courtz | Joshua Omar Medina Cortés,No matching name in the archive winner credits.,https://www.wikidata.org/wiki/Q128797144
