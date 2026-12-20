@@ -129,7 +129,7 @@ code{font-size:.92em;color:var(--white)}
   <nav aria-label="Dashboard sections">
     <button data-view="overview" aria-current="page">Overview</button>
     <button data-view="map">Archetype map</button>
-    <button data-view="awards">Awards vs streams</button>
+    <button data-view="awards">Grammy wins vs streams</button>
     <button data-view="artists">Artists</button>
     <button data-view="method">Method and sources</button>
   </nav>
@@ -141,7 +141,7 @@ code{font-size:.92em;color:var(--white)}
   <div class="metric"><span>Artists shown</span><strong id="m-artists">—</strong></div>
   <div class="metric"><span>Reported streams</span><strong id="m-streams">—</strong></div>
   <div class="metric"><span>Median solo share</span><strong id="m-solo">—</strong></div>
-  <div class="metric"><span>Awards on record</span><strong id="m-awards">—</strong></div>
+  <div class="metric"><span title="Sum of wins credited to matched artists; shared credits can overlap">Grammy wins (artist sum)</span><strong id="m-awards">—</strong></div>
   <div class="metric"><span>Mapped origins</span><strong id="m-mapped">—</strong></div>
 </section>
 <section class="filters" aria-label="Filters">
@@ -213,19 +213,19 @@ code{font-size:.92em;color:var(--white)}
       <p class="note">Correlations require at least ten paired observations and variation in both measures. Annual rates share the same career-year denominator, which can create or strengthen a correlation.</p>
     </section>
     <section class="card">
-      <div class="card-head"><h2>Awards and streams</h2><div class="seg" role="group" aria-label="Award measures"><button id="award-lifetime" aria-pressed="true">Lifetime</button><button id="award-annual" aria-pressed="false">Per career year</button></div></div>
+      <div class="card-head"><h2>Grammy wins and streams</h2><div class="seg" role="group" aria-label="Grammy win measures"><button id="award-lifetime" aria-pressed="true">Lifetime</button><button id="award-annual" aria-pressed="false">Per career year</button></div></div>
       <div id="c-awards" class="chart tall"></div>
-      <p class="note">Awards are the entries under "award received" on each artist's Wikidata item. Wikidata is incomplete: many artists have none listed, so read this as "awards on record", not every award won.</p>
+      <p class="note">Wins are from the Recording Academy’s artist profiles through the 68th Grammy Awards (2026). Only verified profiles enter the analysis. Missing profiles are unavailable.</p>
     </section>
     <div class="two">
       <section class="card">
-        <div class="card-head"><h2>Median streams by award count</h2></div>
+        <div class="card-head"><h2>Median streams by Grammy wins</h2></div>
         <div id="c-buckets" class="chart"></div>
       </section>
       <section class="card">
-        <div class="card-head"><h2>Most awarded</h2><span class="muted">Of the artists shown</span></div>
+        <div class="card-head"><h2>Most Grammy wins</h2><span class="muted">Of the artists shown</span></div>
         <div class="table-scroll"><table>
-          <thead><tr><th>Artist</th><th class="number">Awards</th><th class="number">Streams</th><th class="number">Streams rank</th></tr></thead>
+          <thead><tr><th>Artist</th><th class="number">Grammy wins</th><th class="number">Streams</th><th class="number">Streams rank</th></tr></thead>
           <tbody id="top-awarded"></tbody>
         </table></div>
       </section>
@@ -239,7 +239,7 @@ code{font-size:.92em;color:var(--white)}
         <thead><tr>
           <th><button data-sort="name">Artist</button></th><th><button data-sort="genre">Genre</button></th>
           <th><button data-sort="arch">Archetype</button></th><th><button data-sort="country">Country</button></th>
-          <th class="number"><button data-sort="total">Streams</button></th><th class="number"><button data-sort="awards">Awards</button></th>
+          <th class="number"><button data-sort="total">Streams</button></th><th class="number"><button data-sort="awards">Grammy wins</button></th>
           <th class="number"><button data-sort="years">Career</button></th><th class="number"><button data-sort="perYear">Per year</button></th>
         </tr></thead>
         <tbody id="rows"></tbody>
@@ -263,9 +263,9 @@ code{font-size:.92em;color:var(--white)}
       <p id="coverage-text"></p>
 
 
-      <p><strong>Awards.</strong> Count of "award received" (P166) statements on the Wikidata item linked from each artist's English Wikipedia article, collected with <code>collect_awards.py</code> and saved in <code>artist_awards.csv</code>. Artists without a usable Wikidata match or count are excluded from the charts. A zero is no P166 award statement in the saved snapshot. The correlation shown is Spearman's rank correlation, recalculated for the artists shown.</p>
+      <p><strong>Grammy wins.</strong> The Recording Academy’s artist profile has a numeric Wins counter. The saved CSV records its value and profile URL. Zero means the official profile reports zero wins. Artists without a verified official profile are unavailable and excluded from the correlation. Awards from other ceremonies and nominations are excluded. Spearman correlation is calculated for the artists with verified counts.</p>
       <p><strong>Map.</strong> Origins are the Wikipedia-confirmed places in <code>artist_locations.csv</code>. Regions group the dataset's country column and are only used for comparison.</p>
-      <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.wikidata.org/">Wikidata</a> for awards, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
+      <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.grammy.com/awards/">Recording Academy</a> for Grammy wins, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
     </div></section>
   </div>
 
@@ -287,7 +287,7 @@ const SPLIT = {solo:{label:'Solo songs',color:'#c9f56c'}, host:{label:'Headlinin
 const VIEWS = {
   overview:['lilac','Overview','Who is in the sample, how they earn their streams and which success archetype they fall into.'],
   map:['lime','Archetype map','Compare the mix of profiles among mapped artists in the sample.'],
-  awards:['coral','Awards vs streams','Explore the association between recorded awards and streams.'],
+  awards:['coral','Grammy wins vs streams','Explore the association between verified Grammy wins and streams.'],
   artists:['lilac','Artists','Search, sort and open any artist.'],
   method:['lime','Method and sources','How the figures in this dashboard were made.']};
 const state = {view:'overview', selected:null, mixBy:'country', awardMode:'lifetime', sort:'total', dir:-1, page:0};
@@ -361,7 +361,7 @@ function drawSummary(){
     <td>${r['Minimum seed agreement (ARI)'].toFixed(3)}</td></tr>`).join('');
   $('silhouette-text').textContent=`The dashboard uses ${DATA.chosen} profiles. This choice has the higher mean silhouette across the five seeds in the shared notebook model.`;
   const c=DATA.coverage;
-  $('coverage-text').textContent=`Location snapshot: ${c.locationDates.join(', ')} (${c.locationUnresolved} unresolved). Awards snapshot: ${c.awardDates.join(', ')} (${c.awardUnavailable} unavailable in this sample).`;
+  $('coverage-text').textContent=`Location snapshot: ${c.locationDates.join(', ')} (${c.locationUnresolved} unresolved). Grammy snapshot: ${c.awardDates.join(', ')} (${c.awardUnavailable} unavailable in this sample).`;
 }
 
 function traceFor(rows, k, x, y, extra){ const g=rows.filter(a=>a.arch===k);
@@ -431,13 +431,13 @@ function drawAwards(rows){
   const x=annual ? a=>a.awardRate : a=>a.awards;
   const y=annual ? a=>a.perYear : a=>a.total;
   const pairedCorrelation=(rows,x,y)=>spearman(rows.map(x),rows.map(y));
-  if(!plotted.length) empty('c-awards','No usable award and stream pairs for this selection');
+  if(!plotted.length) empty('c-awards','No usable Grammy win and stream pairs for this selection');
   else {
     Plotly.react('c-awards', [{type:'scatter',mode:'markers',x:plotted.map(x),y:plotted.map(y),
       text:plotted.map(a=>esc(a.name)),customdata:plotted.map(a=>a.id),
       marker:{color:plotted.map(a=>ARCH[a.arch]?.color ?? '#c4c4c4'),size:8,opacity:.75},
-      hovertemplate:'%{text}<br>Awards: %{x:.2f}<br>Streams: %{y:.2f} bn<extra></extra>'}],
-      Object.assign({}, base, {xaxis:axis({title:{text:annual?'Awards per career year':'Awards on record'}}),
+      hovertemplate:'%{text}<br>Grammy wins: %{x:.2f}<br>Streams: %{y:.2f} bn<extra></extra>'}],
+      Object.assign({}, base, {xaxis:axis({title:{text:annual?'Grammy wins per career year':'Grammy wins'}}),
         yaxis:axis({title:{text:annual?'Streams per career year (bn)':'Total streams (bn)'}})}), CFG)
       .then(()=>onPick('c-awards',p=>p.customdata));
   }
@@ -451,14 +451,14 @@ function drawAwards(rows){
   const groups=BUCKETS.map(b=>aw.filter(a=>b[1](a.awards)));
   Plotly.react('c-buckets', [{type:'bar', x:BUCKETS.map((b,i)=>`${b[0]}<br>(${groups[i].length} artists)`), y:groups.map(g=>median(g.map(a=>a.total))), marker:{color:'#eb7d81'},
     text:groups.map(g=>g.length?median(g.map(a=>a.total)).toFixed(1):''), textposition:'outside', textfont:{color:'#ffffff'}, cliponaxis:false, hovertemplate:'Median %{y:.1f} bn<extra></extra>'}],
-    Object.assign({}, base, {margin:{l:56,r:16,t:26,b:60}, yaxis:axis({title:{text:'Median streams (billions)'}}), xaxis:axis({title:{text:'Awards on record'}, tickfont:{color:'#ffffff'}})}), CFG);
+    Object.assign({}, base, {margin:{l:56,r:16,t:26,b:60}, yaxis:axis({title:{text:'Median streams (billions)'}}), xaxis:axis({title:{text:'Grammy wins'}, tickfont:{color:'#ffffff'}})}), CFG);
   $('top-awarded').innerHTML=[...aw].sort((a,b)=>b.awards-a.awards||b.total-a.total).slice(0,10).map(a=>
     `<tr class="row" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button></td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
   const zero=rows.filter(a=>a.awardStatus==='Zero on record').length;
   const missing=rows.filter(a=>a.awardStatus==='Unavailable').length;
   const any=rows.length-zero-missing;
   const correlation=pairedCorrelation(plotted,x,y);
-  $('awards-finding').textContent=`${zero} artists have zero awards on record, ${any} have at least one, and ${missing} have unavailable award data. This chart includes ${plotted.length} artists. `
+  $('awards-finding').textContent=`${zero} artists have zero verified Grammy wins, ${any} have at least one, and ${missing} have unavailable Grammy win counts. This chart includes ${plotted.length} artists. `
     + (correlation==null ? 'There are too few usable pairs or too little variation for a correlation.'
       : `Spearman ρ = ${correlation.toFixed(2)} for the selected measure. This describes association.`);
 
@@ -485,8 +485,8 @@ function drawDetails(){
     <div class="legend">${Object.keys(SPLIT).map(k=>`<span><span class="dot" style="background:${SPLIT[k].color}"></span>${SPLIT[k].label} ${pct(a[k])}</span>`).join('')}</div>
     ${a.mismatch?'<p class="muted" style="font-size:12px;margin-top:8px">Split mismatch: the lead and feature figures for this artist do not add up to the total.</p>':''}
     <dl><dt>Total streams</dt><dd>${fmtB(a.total)} (#${a.rank})</dd><dt>Debut</dt><dd>${a.debut} · ${a.years} yrs</dd><dt>Streams per career year</dt><dd>${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</dd>
-    <dt>Awards on record</dt><dd>${a.awards??'unavailable'}</dd><dt>Awards per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Nominations on record</dt><dd>${a.noms??'no data'}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
-    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.wikidata?`<a href="https://www.wikidata.org/wiki/${esc(a.wikidata)}" target="_blank" rel="noopener">Wikidata item (awards)</a>`:''}</div>`;
+    <dt>Grammy wins</dt><dd>${a.awards??'unavailable'}</dd><dt>Grammy wins per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
+    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.grammyUrl?`<a href="${esc(a.grammyUrl)}" target="_blank" rel="noopener">Recording Academy artist profile</a>`:''}</div>`;
 }
 function select(id){ state.selected=Number(id); drawDetails(); if(state.view==='artists') drawTable(filtered()); }
 

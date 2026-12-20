@@ -112,9 +112,9 @@ def build(folder, topology_file, output_file):
         'Country': 'country', 'Region': 'region', 'Artist Type': 'type', 'Debut Year': 'debut',
         'Career Length': 'years', 'Total Streams (billions)': 'total', 'Billions per year': 'perYear',
         'Solo %': 'solo', 'Host %': 'host', 'Feature %': 'feat', 'Split mismatch': 'mismatch',
-        'Archetype': 'arch', 'Fast riser': 'fast', 'Awards': 'awards', 'Nominations': 'noms',
+        'Archetype': 'arch', 'Fast riser': 'fast', 'Awards': 'awards',
         'Awards per year': 'awardRate', 'Awards status': 'awardStatus', 'Debut era': 'era',
-        'Collaborative (%)': 'collab', 'Wikidata item': 'wikidata', 'Place': 'place', 'Latitude': 'lat', 'Longitude': 'lon',
+        'Collaborative (%)': 'collab', 'Grammy artist URL': 'grammyUrl', 'Place': 'place', 'Latitude': 'lat', 'Longitude': 'lon',
         'Wikipedia article': 'artistUrl', 'Wikipedia place': 'placeUrl',
     }
     table = table[list(columns)].rename(columns=columns).round({'total': 3, 'perYear': 3, 'solo': 1, 'host': 1, 'feat': 1})

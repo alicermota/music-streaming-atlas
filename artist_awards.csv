@@ -1,495 +1,501 @@
-Artist ID,Artist Name,Wikipedia article,Wikidata item,Awards,Nominations,Collected on
-0,Drake,https://en.wikipedia.org/wiki/Drake_(musician),Q33240,13.0,1.0,2026-12-17
-1,Taylor Swift,https://en.wikipedia.org/wiki/Taylor_Swift,Q26876,57.0,2.0,2026-12-17
-2,Bad Bunny,https://en.wikipedia.org/wiki/Bad_Bunny,Q44333953,18.0,3.0,2026-12-17
-3,The Weeknd,https://en.wikipedia.org/wiki/The_Weeknd,Q2121062,11.0,9.0,2026-12-17
-4,Justin Bieber,https://en.wikipedia.org/wiki/Justin_Bieber,Q34086,12.0,9.0,2026-12-17
-5,Ariana Grande,https://en.wikipedia.org/wiki/Ariana_Grande,Q151892,6.0,1.0,2026-12-17
-6,Travis Scott,https://en.wikipedia.org/wiki/Travis_Scott,Q13605596,2.0,0.0,2026-12-17
-7,Kanye West,https://en.wikipedia.org/wiki/Kanye_West,Q15935,14.0,20.0,2026-12-17
-8,Ed Sheeran,https://en.wikipedia.org/wiki/Ed_Sheeran,Q47447,18.0,1.0,2026-12-17
-9,Eminem,https://en.wikipedia.org/wiki/Eminem,Q5608,4.0,0.0,2026-12-17
-10,Rihanna,https://en.wikipedia.org/wiki/Rihanna,Q36844,15.0,1.0,2026-12-17
-11,Billie Eilish,https://en.wikipedia.org/wiki/Billie_Eilish,Q29564107,32.0,11.0,2026-12-17
-12,Bruno Mars,https://en.wikipedia.org/wiki/Bruno_Mars,Q1450,3.0,0.0,2026-12-17
-13,Kendrick Lamar,https://en.wikipedia.org/wiki/Kendrick_Lamar,Q130798,14.0,17.0,2026-12-17
-14,Post Malone,https://en.wikipedia.org/wiki/Post_Malone,Q21621919,1.0,11.0,2026-12-17
-15,J Balvin,https://en.wikipedia.org/wiki/J_Balvin,Q966845,4.0,0.0,2026-12-17
-16,Future,https://en.wikipedia.org/wiki/Future_(rapper),Q3445057,0.0,0.0,2026-12-17
-17,BTS,https://en.wikipedia.org/wiki/BTS,Q13580495,17.0,4.0,2026-12-17
-18,Ozuna,https://en.wikipedia.org/wiki/Ozuna,Q28739901,2.0,0.0,2026-12-17
-19,Coldplay,https://en.wikipedia.org/wiki/Coldplay,Q45188,4.0,0.0,2026-12-17
-20,Juice WRLD,https://en.wikipedia.org/wiki/Juice_Wrld,Q52151598,1.0,0.0,2026-12-17
-21,Chris Brown,https://en.wikipedia.org/wiki/Chris_Brown,Q155700,5.0,1.0,2026-12-17
-22,Nicki Minaj,https://en.wikipedia.org/wiki/Nicki_Minaj,Q162202,28.0,34.0,2026-12-17
-23,Lana Del Rey,https://en.wikipedia.org/wiki/Lana_Del_Rey,Q37150,0.0,0.0,2026-12-17
-24,David Guetta,https://en.wikipedia.org/wiki/David_Guetta,Q8298,5.0,0.0,2026-12-17
-25,Dua Lipa,https://en.wikipedia.org/wiki/Dua_Lipa,Q21914464,7.0,8.0,2026-12-17
-26,Daddy Yankee,https://en.wikipedia.org/wiki/Daddy_Yankee,Q272591,9.0,0.0,2026-12-17
-27,Rauw Alejandro,https://en.wikipedia.org/wiki/Rauw_Alejandro,Q61586861,2.0,4.0,2026-12-17
-28,Anuel AA,https://en.wikipedia.org/wiki/Anuel_AA,Q26690130,0.0,0.0,2026-12-17
-29,XXXTENTACION,https://en.wikipedia.org/wiki/XXXTentacion,Q28561969,3.0,0.0,2026-12-17
-30,Imagine Dragons,https://en.wikipedia.org/wiki/Imagine_Dragons,Q391348,10.0,0.0,2026-12-17
-31,Lil Wayne,https://en.wikipedia.org/wiki/Lil_Wayne,Q15615,0.0,0.0,2026-12-17
-32,21 Savage,https://en.wikipedia.org/wiki/21_Savage,Q25095399,0.0,0.0,2026-12-17
-33,SZA,https://en.wikipedia.org/wiki/SZA,Q16210722,0.0,2.0,2026-12-17
-34,Arijit Singh,https://en.wikipedia.org/wiki/Arijit_Singh,Q4790608,2.0,0.0,2026-12-17
-35,Lady Gaga,https://en.wikipedia.org/wiki/Lady_Gaga,Q19848,36.0,10.0,2026-12-17
-36,KAROL G,https://en.wikipedia.org/wiki/Karol_G,Q22001324,9.0,0.0,2026-12-17
-37,Lil Baby,https://en.wikipedia.org/wiki/Lil_Baby,Q50527563,0.0,0.0,2026-12-17
-38,Maroon 5,https://en.wikipedia.org/wiki/Maroon_5,Q182223,6.0,2.0,2026-12-17
-39,Khalid,https://en.wikipedia.org/wiki/Khalid_(singer),Q28816483,0.0,1.0,2026-12-17
-40,Beyoncé,https://en.wikipedia.org/wiki/Beyonc%C3%A9,Q36153,61.0,7.0,2026-12-17
-41,Maluma,https://en.wikipedia.org/wiki/Maluma,Q17517186,2.0,1.0,2026-12-17
-42,Feid,https://en.wikipedia.org/wiki/Feid,Q29649988,2.0,0.0,2026-12-17
-43,Calvin Harris,https://en.wikipedia.org/wiki/Calvin_Harris,Q81637,0.0,0.0,2026-12-17
-44,Myke Towers,https://en.wikipedia.org/wiki/Myke_Towers,Q65550251,0.0,0.0,2026-12-17
-45,Linkin Park,https://en.wikipedia.org/wiki/Linkin_Park,Q261,24.0,63.0,2026-12-17
-46,Peso Pluma,https://en.wikipedia.org/wiki/Peso_Pluma,Q117242724,1.0,0.0,2026-12-17
-47,J. Cole,https://en.wikipedia.org/wiki/J._Cole,Q204018,0.0,1.0,2026-12-17
-48,Lil Uzi Vert,https://en.wikipedia.org/wiki/Lil_Uzi_Vert,Q23771950,0.0,1.0,2026-12-17
-49,Sia,https://en.wikipedia.org/wiki/Sia,Q181484,3.0,0.0,2026-12-17
-50,Doja Cat,https://en.wikipedia.org/wiki/Doja_Cat,Q51120673,11.0,1.0,2026-12-17
-51,Shakira,https://en.wikipedia.org/wiki/Shakira,Q34424,29.0,0.0,2026-12-17
-52,Morgan Wallen,https://en.wikipedia.org/wiki/Morgan_Wallen,Q29561472,0.0,0.0,2026-12-17
-53,Young Thug,https://en.wikipedia.org/wiki/Young_Thug,Q15637814,0.0,0.0,2026-12-17
-54,Farruko,https://en.wikipedia.org/wiki/Farruko,Q5436372,0.0,0.0,2026-12-17
-55,Shawn Mendes,https://en.wikipedia.org/wiki/Shawn_Mendes,Q17198340,6.0,0.0,2026-12-17
-56,Harry Styles,https://en.wikipedia.org/wiki/Harry_Styles,Q3626966,0.0,0.0,2026-12-17
-57,Queen,https://en.wikipedia.org/wiki/Queen_(band),Q15862,6.0,0.0,2026-12-17
-58,Sam Smith,https://en.wikipedia.org/wiki/Sam_Smith,Q15123969,9.0,8.0,2026-12-17
-59,One Direction,https://en.wikipedia.org/wiki/One_Direction,Q146027,15.0,21.0,2026-12-17
-60,Metro Boomin,https://en.wikipedia.org/wiki/Metro_Boomin,Q16235273,0.0,0.0,2026-12-17
-61,Olivia Rodrigo,https://en.wikipedia.org/wiki/Olivia_Rodrigo,Q63243883,17.0,20.0,2026-12-17
-62,Adele,https://en.wikipedia.org/wiki/Adele,Q23215,20.0,6.0,2026-12-17
-63,Pritam,https://en.wikipedia.org/wiki/Pritam_Chakraborty,Q3633978,1.0,0.0,2026-12-17
-64,Katy Perry,https://en.wikipedia.org/wiki/Katy_Perry,Q42493,15.0,13.0,2026-12-17
-65,Gunna,https://en.wikipedia.org/wiki/Gunna_(rapper),Q55613105,0.0,0.0,2026-12-17
-66,Arctic Monkeys,https://en.wikipedia.org/wiki/Arctic_Monkeys,Q170599,7.0,8.0,2026-12-17
-67,Fuerza Regida,https://en.wikipedia.org/wiki/Fuerza_Regida,Q118466501,0.0,0.0,2026-12-17
-68,Junior H,https://en.wikipedia.org/wiki/Junior_H,Q109569656,0.0,0.0,2026-12-17
-69,"Tyler, The Creator","https://en.wikipedia.org/wiki/Tyler,_the_Creator",Q167635,1.0,0.0,2026-12-17
-70,Selena Gomez,https://en.wikipedia.org/wiki/Selena_Gomez,Q83287,13.0,1.0,2026-12-17
-71,Ty Dolla $ign,https://en.wikipedia.org/wiki/Ty_Dolla_Sign,Q7859785,0.0,0.0,2026-12-17
-72,The Beatles,https://en.wikipedia.org/wiki/The_Beatles,Q1299,9.0,3.0,2026-12-17
-73,Pitbull,https://en.wikipedia.org/wiki/Pitbull_(rapper),Q187844,3.0,0.0,2026-12-17
-74,Nicky Jam,https://en.wikipedia.org/wiki/Nicky_Jam,Q1374560,2.0,0.0,2026-12-17
-75,Playboi Carti,https://en.wikipedia.org/wiki/Playboi_Carti,Q27671080,0.0,0.0,2026-12-17
-76,Halsey,https://en.wikipedia.org/wiki/Halsey_(singer),Q18534249,4.0,0.0,2026-12-17
-77,Wiz Khalifa,https://en.wikipedia.org/wiki/Wiz_Khalifa,Q117139,2.0,12.0,2026-12-17
-78,Michael Jackson,https://en.wikipedia.org/wiki/Michael_Jackson,Q2831,24.0,3.0,2026-12-17
-79,Sabrina Carpenter,https://en.wikipedia.org/wiki/Sabrina_Carpenter,Q7396400,0.0,0.0,2026-12-17
-80,Frank Ocean,https://en.wikipedia.org/wiki/Frank_Ocean,Q357645,2.0,1.0,2026-12-17
-81,Die drei ???,https://en.wikipedia.org/wiki/The_Three_Investigators#Germany,,,,2026-12-17
-82,JAŸ-Z,https://en.wikipedia.org/wiki/Jay-Z,Q62766,6.0,0.0,2026-12-17
-83,A$AP Rocky,https://en.wikipedia.org/wiki/ASAP_Rocky,Q129910,0.0,0.0,2026-12-17
-84,Miley Cyrus,https://en.wikipedia.org/wiki/Miley_Cyrus,Q4235,5.0,0.0,2026-12-17
-85,The Chainsmokers,https://en.wikipedia.org/wiki/The_Chainsmokers,Q7721993,0.0,1.0,2026-12-17
-86,Marshmello,https://en.wikipedia.org/wiki/Marshmello,Q26334949,3.0,0.0,2026-12-17
-87,Cardi B,https://en.wikipedia.org/wiki/Cardi_B,Q29033668,31.0,32.0,2026-12-17
-88,Twenty One Pilots,https://en.wikipedia.org/wiki/Twenty_One_Pilots,Q7857806,9.0,0.0,2026-12-17
-90,Arcángel,https://en.wikipedia.org/wiki/Arc%C3%A1ngel,Q638331,0.0,0.0,2026-12-17
-91,Red Hot Chili Peppers,https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers,Q10708,20.0,64.0,2026-12-17
-92,Camila Cabello,https://en.wikipedia.org/wiki/Camila_Cabello,Q18810940,22.0,2.0,2026-12-17
-93,$uicideboy$,https://en.wikipedia.org/wiki/Suicideboys,Q30196568,0.0,0.0,2026-12-17
-94,OneRepublic,https://en.wikipedia.org/wiki/OneRepublic,Q1438730,0.0,0.0,2026-12-17
-95,Avicii,https://en.wikipedia.org/wiki/Avicii,Q505476,6.0,0.0,2026-12-17
-96,Diplo,https://en.wikipedia.org/wiki/Diplo,Q533781,3.0,0.0,2026-12-17
-97,Snoop Dogg,https://en.wikipedia.org/wiki/Snoop_Dogg,Q6096,8.0,0.0,2026-12-17
-98,Romeo Santos,https://en.wikipedia.org/wiki/Romeo_Santos,Q2570042,7.0,0.0,2026-12-17
-99,50 Cent,https://en.wikipedia.org/wiki/50_Cent,Q6060,9.0,3.0,2026-12-17
-100,Natanael Cano,https://en.wikipedia.org/wiki/Natanael_Cano,Q104904549,0.0,0.0,2026-12-17
-101,YoungBoy Never Broke Again,https://en.wikipedia.org/wiki/YoungBoy_Never_Broke_Again,Q36490532,0.0,0.0,2026-12-17
-102,Mac Miller,https://en.wikipedia.org/wiki/Mac_Miller,Q324726,0.0,0.0,2026-12-17
-103,DaBaby,https://en.wikipedia.org/wiki/DaBaby,Q62107457,0.0,0.0,2026-12-17
-104,Don Toliver,https://en.wikipedia.org/wiki/Don_Toliver,Q56513383,0.0,0.0,2026-12-17
-105,Zach Bryan,https://en.wikipedia.org/wiki/Zach_Bryan,Q106770023,0.0,0.0,2026-12-17
-106,Kygo,https://en.wikipedia.org/wiki/Kygo,Q16845512,5.0,2.0,2026-12-17
-107,Sech,https://en.wikipedia.org/wiki/Sech_(singer),Q63285288,0.0,0.0,2026-12-17
-108,The Neighbourhood,https://en.wikipedia.org/wiki/The_Neighbourhood,Q7753383,0.0,0.0,2026-12-17
-109,Quavo,https://en.wikipedia.org/wiki/Quavo,Q30072039,0.0,0.0,2026-12-17
-110,Henrique & Juliano,https://en.wikipedia.org/wiki/Henrique_%26_Juliano,Q18275695,0.0,0.0,2026-12-17
-111,Luke Combs,https://en.wikipedia.org/wiki/Luke_Combs,Q23884740,2.0,2.0,2026-12-17
-112,Elton John,https://en.wikipedia.org/wiki/Elton_John,Q2808,31.0,10.0,2026-12-17
-113,Manuel Turizo,https://en.wikipedia.org/wiki/Manuel_Turizo,Q38460106,0.0,0.0,2026-12-17
-114,Trippie Redd,https://en.wikipedia.org/wiki/Trippie_Redd,Q40890697,0.0,0.0,2026-12-17
-115,Tate McRae,https://en.wikipedia.org/wiki/Tate_McRae,Q95129121,0.0,0.0,2026-12-17
-116,Lil Peep,https://en.wikipedia.org/wiki/Lil_Peep,Q29388200,0.0,0.0,2026-12-17
-117,Metallica,https://en.wikipedia.org/wiki/Metallica,Q15920,2.0,0.0,2026-12-17
-118,Don Omar,https://en.wikipedia.org/wiki/Don_Omar,Q310539,2.0,0.0,2026-12-17
-119,USHER,https://en.wikipedia.org/wiki/Usher_(musician),Q165911,6.0,0.0,2026-12-17
-120,Charlie Puth,https://en.wikipedia.org/wiki/Charlie_Puth,Q19810390,11.0,1.0,2026-12-17
-121,Justin Timberlake,https://en.wikipedia.org/wiki/Justin_Timberlake,Q43432,5.0,1.0,2026-12-17
-122,Tiësto,https://en.wikipedia.org/wiki/Ti%C3%ABsto,Q183508,8.0,0.0,2026-12-17
-123,Sean Paul,https://en.wikipedia.org/wiki/Sean_Paul,Q200577,1.0,2.0,2026-12-17
-124,Tyga,https://en.wikipedia.org/wiki/Tyga,Q358087,0.0,0.0,2026-12-17
-125,Kali Uchis,https://en.wikipedia.org/wiki/Kali_Uchis,Q19004484,0.0,0.0,2026-12-17
-126,Kodak Black,https://en.wikipedia.org/wiki/Kodak_Black,Q22005867,0.0,0.0,2026-12-17
-127,Jason Derulo,https://en.wikipedia.org/wiki/Jason_Derulo,Q243639,1.0,0.0,2026-12-17
-128,BLACKPINK,https://en.wikipedia.org/wiki/Blackpink,Q25056945,1.0,0.0,2026-12-17
-129,JHAYCO,https://en.wikipedia.org/wiki/Jhayco,Q75997191,0.0,0.0,2026-12-17
-130,Bebe Rexha,https://en.wikipedia.org/wiki/Bebe_Rexha,Q16185856,13.0,1.0,2026-12-17
-131,Daft Punk,https://en.wikipedia.org/wiki/Daft_Punk,Q185828,4.0,0.0,2026-12-17
-132,Luis Miguel,https://en.wikipedia.org/wiki/Luis_Miguel,Q1069140,16.0,18.0,2026-12-17
-133,Demi Lovato,https://en.wikipedia.org/wiki/Demi_Lovato,Q41173,2.0,0.0,2026-12-17
-134,Akon,https://en.wikipedia.org/wiki/Akon,Q32849,0.0,0.0,2026-12-17
-135,AC/DC,https://en.wikipedia.org/wiki/AC/DC,Q27593,1.0,0.0,2026-12-17
-136,Sebastian Yatra,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Yatra,Q17478270,2.0,0.0,2026-12-17
-137,Carín León,https://en.wikipedia.org/wiki/Car%C3%ADn_Le%C3%B3n,Q97014977,2.0,0.0,2026-12-17
-138,Alan Walker,https://en.wikipedia.org/wiki/Alan_Walker,Q21808729,4.0,0.0,2026-12-17
-139,A Boogie Wit da Hoodie,https://en.wikipedia.org/wiki/A_Boogie_wit_da_Hoodie,Q27927826,0.0,0.0,2026-12-17
-140,Fleetwood Mac,https://en.wikipedia.org/wiki/Fleetwood_Mac,Q106648,8.0,14.0,2026-12-17
-141,Hozier,https://en.wikipedia.org/wiki/Hozier,Q16233232,1.0,0.0,2026-12-17
-142,Ellie Goulding,https://en.wikipedia.org/wiki/Ellie_Goulding,Q31164,0.0,0.0,2026-12-17
-143,Radiohead,https://en.wikipedia.org/wiki/Radiohead,Q44190,4.0,1.0,2026-12-17
-144,Big Sean,https://en.wikipedia.org/wiki/Big_Sean,Q367634,1.0,9.0,2026-12-17
-145,Flo Rida,https://en.wikipedia.org/wiki/Flo_Rida,Q213538,0.0,0.0,2026-12-17
-146,P!nk,https://en.wikipedia.org/wiki/Pink_(singer),Q160009,19.0,0.0,2026-12-17
-147,Nirvana,https://en.wikipedia.org/wiki/Nirvana_(band),Q11649,8.0,18.0,2026-12-17
-148,Pop Smoke,https://en.wikipedia.org/wiki/Pop_Smoke,Q81698554,0.0,0.0,2026-12-17
-149,Britney Spears,https://en.wikipedia.org/wiki/Britney_Spears,Q11975,42.0,2.0,2026-12-17
-150,James Arthur,https://en.wikipedia.org/wiki/James_Arthur,Q717626,1.0,0.0,2026-12-17
-151,Tory Lanez,https://en.wikipedia.org/wiki/Tory_Lanez,Q18353558,1.0,0.0,2026-12-17
-152,Pharrell Williams,https://en.wikipedia.org/wiki/Pharrell_Williams,Q14313,8.0,2.0,2026-12-17
-153,DJ Snake,https://en.wikipedia.org/wiki/DJ_Snake,Q16728588,17.0,24.0,2026-12-17
-154,Daniel Caesar,https://en.wikipedia.org/wiki/Daniel_Caesar,Q29589083,0.0,0.0,2026-12-17
-155,Black Eyed Peas,https://en.wikipedia.org/wiki/Black_Eyed_Peas,Q134541,0.0,0.0,2026-12-17
-156,Swae Lee,https://en.wikipedia.org/wiki/Swae_Lee,Q30103025,0.0,0.0,2026-12-17
-157,Shreya Ghoshal,https://en.wikipedia.org/wiki/Shreya_Ghoshal,Q2050788,4.0,0.0,2026-12-17
-158,Duki,https://en.wikipedia.org/wiki/Duki_(rapper),Q62024032,0.0,0.0,2026-12-17
-159,Bizarrap,https://en.wikipedia.org/wiki/Bizarrap,Q99937928,3.0,0.0,2026-12-17
-160,Migos,https://en.wikipedia.org/wiki/Migos,Q15777045,0.0,0.0,2026-12-17
-161,The Kid LAROI,https://en.wikipedia.org/wiki/The_Kid_Laroi,Q82890761,1.0,0.0,2026-12-17
-162,Marília Mendonça,https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a,Q24040310,3.0,0.0,2026-12-17
-163,Anitta,https://en.wikipedia.org/wiki/Anitta_(singer),Q13476301,1.0,1.0,2026-12-17
-164,Green Day,https://en.wikipedia.org/wiki/Green_Day,Q47871,1.0,1.0,2026-12-17
-165,Lil Durk,https://en.wikipedia.org/wiki/Lil_Durk,Q2899818,0.0,0.0,2026-12-17
-166,Polo G,https://en.wikipedia.org/wiki/Polo_G,Q62953486,0.0,0.0,2026-12-17
-167,A.R. Rahman,https://en.wikipedia.org/wiki/A._R._Rahman,Q108560,67.0,5.0,2026-12-17
-168,G-Eazy,https://en.wikipedia.org/wiki/G-Eazy,Q5511893,0.0,0.0,2026-12-17
-169,Kid Cudi,https://en.wikipedia.org/wiki/Kid_Cudi,Q299138,1.0,0.0,2026-12-17
-170,Justin Quiles,https://en.wikipedia.org/wiki/Justin_Quiles,Q21003516,0.0,0.0,2026-12-17
-171,Bob Marley & The Wailers,https://en.wikipedia.org/wiki/Bob_Marley_and_the_Wailers,Q2525354,0.0,0.0,2026-12-17
-172,Stray Kids,https://en.wikipedia.org/wiki/Stray_Kids,Q46134670,17.0,0.0,2026-12-17
-173,Anirudh Ravichander,https://en.wikipedia.org/wiki/Anirudh_Ravichander,Q4765271,1.0,0.0,2026-12-17
-174,Ne-Yo,https://en.wikipedia.org/wiki/Ne-Yo,Q193710,1.0,0.0,2026-12-17
-175,Gucci Mane,https://en.wikipedia.org/wiki/Gucci_Mane,Q206032,0.0,0.0,2026-12-17
-176,ROSALÍA,https://en.wikipedia.org/wiki/Rosal%C3%ADa,Q28843759,21.0,1.0,2026-12-17
-177,Charli xcx,https://en.wikipedia.org/wiki/Charli_XCX,Q5084390,0.0,0.0,2026-12-17
-178,Joji,https://en.wikipedia.org/wiki/Joji_(musician),Q23826617,0.0,0.0,2026-12-17
-179,Fall Out Boy,https://en.wikipedia.org/wiki/Fall_Out_Boy,Q485811,14.0,1.0,2026-12-17
-180,PARTYNEXTDOOR,https://en.wikipedia.org/wiki/PartyNextDoor,Q15929398,0.0,0.0,2026-12-17
-181,Jorge & Mateus,https://en.wikipedia.org/wiki/Jorge_%26_Mateus,Q10308035,0.0,1.0,2026-12-17
-182,Offset,https://en.wikipedia.org/wiki/Offset_(rapper),Q30612480,0.0,0.0,2026-12-17
-183,Panic! At The Disco,https://en.wikipedia.org/wiki/Panic!_at_the_Disco,Q277551,1.0,0.0,2026-12-17
-184,Tame Impala,https://en.wikipedia.org/wiki/Tame_Impala,Q9619,0.0,0.0,2026-12-17
-185,Quevedo,https://en.wikipedia.org/wiki/Quevedo_(singer),Q112913522,1.0,0.0,2026-12-17
-186,Morat,https://en.wikipedia.org/wiki/Morat_(band),Q27535132,1.0,0.0,2026-12-17
-187,Zara Larsson,https://en.wikipedia.org/wiki/Zara_Larsson,Q4177928,5.0,5.0,2026-12-17
-188,Tito Double P,https://en.wikipedia.org/wiki/Tito_Double_P,Q130272194,0.0,0.0,2026-12-17
-189,Jul,https://en.wikipedia.org/wiki/Jul_(rapper),Q16730480,4.0,0.0,2026-12-17
-190,2Pac,https://en.wikipedia.org/wiki/Tupac_Shakur,Q6107,5.0,0.0,2026-12-17
-191,Gorillaz,https://en.wikipedia.org/wiki/Gorillaz,Q189991,0.0,1.0,2026-12-17
-192,Lewis Capaldi,https://en.wikipedia.org/wiki/Lewis_Capaldi,Q42315001,2.0,0.0,2026-12-17
-193,Grupo Frontera,https://en.wikipedia.org/wiki/Grupo_Frontera,Q118141487,1.0,0.0,2026-12-17
-194,Camilo,https://en.wikipedia.org/wiki/Camilo_(singer),Q5644523,6.0,0.0,2026-12-17
-195,Lenny Tavárez,https://en.wikipedia.org/wiki/Lenny_Tav%C3%A1rez,Q54850195,0.0,0.0,2026-12-17
-196,2 Chainz,https://en.wikipedia.org/wiki/2_Chainz,Q129668,1.0,10.0,2026-12-17
-197,NF,https://en.wikipedia.org/wiki/NF_(rapper),Q19571648,0.0,0.0,2026-12-17
-198,Bryson Tiller,https://en.wikipedia.org/wiki/Bryson_Tiller,Q21066641,0.0,0.0,2026-12-17
-199,Rels B,https://en.wikipedia.org/wiki/Rels_B,Q105812925,0.0,0.0,2026-12-17
-200,Roddy Ricch,https://en.wikipedia.org/wiki/Roddy_Ricch,Q59209423,0.0,0.0,2026-12-17
-201,Guns N' Roses,https://en.wikipedia.org/wiki/Guns_N%27_Roses,Q11895,4.0,0.0,2026-12-17
-202,Mariah Carey,https://en.wikipedia.org/wiki/Mariah_Carey,Q41076,22.0,1.0,2026-12-17
-203,Noah Kahan,https://en.wikipedia.org/wiki/Noah_Kahan,Q53832755,0.0,0.0,2026-12-17
-204,Megan Thee Stallion,https://en.wikipedia.org/wiki/Megan_Thee_Stallion,Q59268408,2.0,1.0,2026-12-17
-205,Christian Nodal,https://en.wikipedia.org/wiki/Christian_Nodal,Q30905763,4.0,0.0,2026-12-17
-206,Brent Faiyaz,https://en.wikipedia.org/wiki/Brent_Faiyaz,Q41816524,0.0,0.0,2026-12-17
-207,Martin Garrix,https://en.wikipedia.org/wiki/Martin_Garrix,Q14544318,3.0,0.0,2026-12-17
-208,Banda MS de Sergio Lizárraga,https://en.wikipedia.org/wiki/Banda_MS,Q17274366,0.0,0.0,2026-12-17
-209,Pink Floyd,https://en.wikipedia.org/wiki/Pink_Floyd,Q2306,5.0,6.0,2026-12-17
-210,mgk,https://en.wikipedia.org/wiki/MGK,Q1354843,0.0,0.0,2026-12-17
-211,Wisin & Yandel,https://en.wikipedia.org/wiki/Wisin_%26_Yandel,Q910354,2.0,0.0,2026-12-17
-212,Dr. Dre,https://en.wikipedia.org/wiki/Dr._Dre,Q6078,2.0,0.0,2026-12-17
-213,Mora,https://en.wikipedia.org/wiki/Mora_(singer),Q111546121,0.0,0.0,2026-12-17
-214,Cigarettes After Sex,https://en.wikipedia.org/wiki/Cigarettes_After_Sex,Q25349372,0.0,0.0,2026-12-17
-215,Childish Gambino,https://en.wikipedia.org/wiki/Donald_Glover,Q1239933,9.0,1.0,2026-12-17
-216,Wisin,https://en.wikipedia.org/wiki/Wisin,Q6168030,1.0,0.0,2026-12-17
-217,Major Lazer,https://en.wikipedia.org/wiki/Major_Lazer,Q2604214,0.0,0.0,2026-12-17
-218,John Mayer,https://en.wikipedia.org/wiki/John_Mayer,Q215215,7.0,24.0,2026-12-17
-219,Miguel,https://en.wikipedia.org/wiki/Miguel_(singer),Q73463,0.0,0.0,2026-12-17
-220,Lil Nas X,https://en.wikipedia.org/wiki/Lil_Nas_X,Q62591281,8.0,1.0,2026-12-17
-221,System Of A Down,https://en.wikipedia.org/wiki/System_of_a_Down,Q45165,1.0,3.0,2026-12-17
-222,Logic,https://en.wikipedia.org/wiki/Logic_(rapper),Q6667429,1.0,0.0,2026-12-17
-223,ABBA,https://en.wikipedia.org/wiki/ABBA,Q18233,4.0,1.0,2026-12-17
-224,Becky G,https://en.wikipedia.org/wiki/Becky_G,Q1393997,5.0,0.0,2026-12-17
-225,Yandel,https://en.wikipedia.org/wiki/Yandel,Q955032,2.0,0.0,2026-12-17
-226,Enrique Iglesias,https://en.wikipedia.org/wiki/Enrique_Iglesias,Q47122,15.0,0.0,2026-12-17
-227,Lil Yachty,https://en.wikipedia.org/wiki/Lil_Yachty,Q23772141,0.0,0.0,2026-12-17
-228,Luis R Conriquez,https://en.wikipedia.org/wiki/Luis_R._Conriquez,Q124004728,0.0,0.0,2026-12-17
-229,Zion & Lennox,https://en.wikipedia.org/wiki/Zion_%26_Lennox,Q205352,0.0,0.0,2026-12-17
-230,5 Seconds of Summer,https://en.wikipedia.org/wiki/5_Seconds_of_Summer,Q4641147,9.0,3.0,2026-12-17
-231,Jack Harlow,https://en.wikipedia.org/wiki/Jack_Harlow,Q59727812,1.0,16.0,2026-12-17
-232,TWICE,https://en.wikipedia.org/wiki/Twice,Q20645861,3.0,0.0,2026-12-17
-233,Ñengo Flow,https://en.wikipedia.org/wiki/%C3%91engo_Flow,Q16221464,0.0,0.0,2026-12-17
-234,Ava Max,https://en.wikipedia.org/wiki/Ava_Max,Q56755505,1.0,0.0,2026-12-17
-235,ZAYN,https://en.wikipedia.org/wiki/Zayn_Malik,Q3626950,3.0,0.0,2026-12-17
-236,Michael Bublé,https://en.wikipedia.org/wiki/Michael_Bubl%C3%A9,Q153694,7.0,0.0,2026-12-17
-237,Macklemore,https://en.wikipedia.org/wiki/Macklemore,Q484874,5.0,1.0,2026-12-17
-238,Anne-Marie,https://en.wikipedia.org/wiki/Anne-Marie,Q25396976,0.0,0.0,2026-12-17
-239,The Rolling Stones,https://en.wikipedia.org/wiki/The_Rolling_Stones,Q11036,15.0,17.0,2026-12-17
-240,Frank Sinatra,https://en.wikipedia.org/wiki/Frank_Sinatra,Q40912,21.0,2.0,2026-12-17
-241,Robin Schulz,https://en.wikipedia.org/wiki/Robin_Schulz,Q16231940,0.0,0.0,2026-12-17
-242,Bryant Myers,https://en.wikipedia.org/wiki/Bryant_Myers,Q53567275,0.0,0.0,2026-12-17
-243,Gusttavo Lima,https://en.wikipedia.org/wiki/Gusttavo_Lima,Q380821,0.0,0.0,2026-12-17
-244,Eladio Carrion,https://en.wikipedia.org/wiki/Eladio_Carri%C3%B3n,Q109953383,0.0,0.0,2026-12-17
-245,Grupo Firme,https://en.wikipedia.org/wiki/Grupo_Firme,Q99733765,0.0,0.0,2026-12-17
-246,Amitabh Bhattacharya,https://en.wikipedia.org/wiki/Amitabh_Bhattacharya,Q4746910,0.0,0.0,2026-12-17
-247,Alicia Keys,https://en.wikipedia.org/wiki/Alicia_Keys,Q121507,8.0,0.0,2026-12-17
-248,Kesha,https://en.wikipedia.org/wiki/Kesha,Q33605,2.0,0.0,2026-12-17
-249,LAUV,https://en.wikipedia.org/wiki/Lauv,Q30122224,2.0,0.0,2026-12-17
-250,Madonna,https://en.wikipedia.org/wiki/Madonna,Q1744,18.0,4.0,2026-12-17
-251,Reik,https://en.wikipedia.org/wiki/Reik,Q2357594,0.0,0.0,2026-12-17
-252,John Legend,https://en.wikipedia.org/wiki/John_Legend,Q44857,7.0,2.0,2026-12-17
-253,Meghan Trainor,https://en.wikipedia.org/wiki/Meghan_Trainor,Q17403494,5.0,1.0,2026-12-17
-254,Lil Tecca,https://en.wikipedia.org/wiki/Lil_Tecca,Q65054660,0.0,0.0,2026-12-17
-255,Lorde,https://en.wikipedia.org/wiki/Lorde,Q13476175,5.0,0.0,2026-12-17
-256,MC Ryan SP,https://en.wikipedia.org/wiki/MC_Ryan_SP,Q115170010,0.0,0.0,2026-12-17
-257,Chris Stapleton,https://en.wikipedia.org/wiki/Chris_Stapleton,Q5108148,1.0,0.0,2026-12-17
-258,French Montana,https://en.wikipedia.org/wiki/French_Montana,Q1455261,0.0,0.0,2026-12-17
-259,Melanie Martinez,https://en.wikipedia.org/wiki/Melanie_Martinez,Q16211162,0.0,0.0,2026-12-17
-260,Elvis Presley,https://en.wikipedia.org/wiki/Elvis_Presley,Q303,7.0,0.0,2026-12-17
-261,Rick Ross,https://en.wikipedia.org/wiki/Rick_Ross,Q297831,0.0,0.0,2026-12-17
-262,Cris MJ,https://en.wikipedia.org/wiki/Cris_MJ,Q111425015,1.0,0.0,2026-12-17
-263,Zedd,https://en.wikipedia.org/wiki/Zedd,Q21088,0.0,0.0,2026-12-17
-264,Paramore,https://en.wikipedia.org/wiki/Paramore,Q473466,0.0,1.0,2026-12-17
-265,Chance the Rapper,https://en.wikipedia.org/wiki/Chance_the_Rapper,Q12470060,5.0,1.0,2026-12-17
-266,Ninho,https://en.wikipedia.org/wiki/Ninho,Q41789930,0.0,0.0,2026-12-17
-267,blackbear,https://en.wikipedia.org/wiki/Blackbear_(musician),Q22974007,0.0,0.0,2026-12-17
-268,Creedence Clearwater Revival,https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival,Q192463,1.0,0.0,2026-12-17
-269,T-Pain,https://en.wikipedia.org/wiki/T-Pain,Q221155,0.0,0.0,2026-12-17
-270,Jung Kook,https://en.wikipedia.org/wiki/Jung_Kook,Q22338877,0.0,0.0,2026-12-17
-271,Skrillex,https://en.wikipedia.org/wiki/Skrillex,Q19004,8.0,1.0,2026-12-17
-272,DJ Khaled,https://en.wikipedia.org/wiki/DJ_Khaled,Q80805,0.0,0.0,2026-12-17
-273,Wizkid,https://en.wikipedia.org/wiki/Wizkid,Q16233663,9.0,0.0,2026-12-17
-274,Oasis,https://en.wikipedia.org/wiki/Oasis_(band),Q382890,4.0,0.0,2026-12-17
-275,Christina Aguilera,https://en.wikipedia.org/wiki/Christina_Aguilera,Q41594,10.0,1.0,2026-12-17
-276,Slipknot,https://en.wikipedia.org/wiki/Slipknot_(band),Q254138,0.0,0.0,2026-12-17
-277,Irshad Kamil,https://en.wikipedia.org/wiki/Irshad_Kamil,Q6073919,1.0,0.0,2026-12-17
-278,Little Mix,https://en.wikipedia.org/wiki/Little_Mix,Q158419,2.0,0.0,2026-12-17
-279,Beéle,https://en.wikipedia.org/wiki/Be%C3%A9le,Q129961760,0.0,0.0,2026-12-17
-280,The Notorious B.I.G.,https://en.wikipedia.org/wiki/The_Notorious_B.I.G.,Q179157,1.0,0.0,2026-12-17
-281,Mitski,https://en.wikipedia.org/wiki/Mitski,Q23761694,1.0,1.0,2026-12-17
-282,Tainy,https://en.wikipedia.org/wiki/Tainy,Q2541526,1.0,1.0,2026-12-17
-284,Rammstein,https://en.wikipedia.org/wiki/Rammstein,Q25177,4.0,5.0,2026-12-17
-285,Labrinth,https://en.wikipedia.org/wiki/Labrinth,Q48959,1.0,0.0,2026-12-17
-286,Chencho Corleone,https://en.wikipedia.org/wiki/Chencho_Corleone,Q113625582,0.0,0.0,2026-12-17
-287,Darell,https://en.wikipedia.org/wiki/Darell_(rapper),Q56467651,0.0,0.0,2026-12-17
-288,Bon Jovi,https://en.wikipedia.org/wiki/Bon_Jovi,Q259254,3.0,0.0,2026-12-17
-289,The Killers,https://en.wikipedia.org/wiki/The_Killers,Q220730,0.0,0.0,2026-12-17
-290,blink-182,https://en.wikipedia.org/wiki/Blink-182,Q482477,0.0,0.0,2026-12-17
-291,Summer Walker,https://en.wikipedia.org/wiki/Summer_Walker,Q61959478,0.0,0.0,2026-12-17
-292,Jhené Aiko,https://en.wikipedia.org/wiki/Jhen%C3%A9_Aiko,Q15929781,1.0,2.0,2026-12-17
-293,Kehlani,https://en.wikipedia.org/wiki/Kehlani,Q20657541,2.0,0.0,2026-12-17
-294,Clean Bandit,https://en.wikipedia.org/wiki/Clean_Bandit,Q11838808,1.0,0.0,2026-12-17
-295,David Bowie,https://en.wikipedia.org/wiki/David_Bowie,Q5383,13.0,0.0,2026-12-17
-296,U2,https://en.wikipedia.org/wiki/U2,Q396,10.0,0.0,2026-12-17
-297,Aventura,https://en.wikipedia.org/wiki/Aventura_(band),Q782889,0.0,0.0,2026-12-17
-298,Foo Fighters,https://en.wikipedia.org/wiki/Foo_Fighters,Q483718,3.0,0.0,2026-12-17
-299,The 1975,https://en.wikipedia.org/wiki/The_1975,Q2811247,0.0,0.0,2026-12-17
-300,Maria Becerra,https://en.wikipedia.org/wiki/Mar%C3%ADa_Becerra,Q69821388,1.0,2.0,2026-12-17
-301,Plan B,https://en.wikipedia.org/wiki/Plan_B_(musician),Q552341,0.0,0.0,2026-12-17
-302,Steve Lacy,https://en.wikipedia.org/wiki/Steve_Lacy,Q56733980,0.0,0.0,2026-12-17
-303,De La Ghetto,https://en.wikipedia.org/wiki/De_la_Ghetto,Q328437,0.0,0.0,2026-12-17
-304,Troye Sivan,https://en.wikipedia.org/wiki/Troye_Sivan,Q1362028,13.0,0.0,2026-12-17
-305,Conan Gray,https://en.wikipedia.org/wiki/Conan_Gray,Q65214814,0.0,1.0,2026-12-17
-306,Ludacris,https://en.wikipedia.org/wiki/Ludacris,Q193676,2.0,0.0,2026-12-17
-307,Burna Boy,https://en.wikipedia.org/wiki/Burna_Boy,Q17305712,11.0,0.0,2026-12-17
-308,Danny Ocean,https://en.wikipedia.org/wiki/Danny_Ocean_(singer),Q30031434,0.0,0.0,2026-12-17
-309,Meek Mill,https://en.wikipedia.org/wiki/Meek_Mill,Q1897911,0.0,0.0,2026-12-17
-310,My Chemical Romance,https://en.wikipedia.org/wiki/My_Chemical_Romance,Q483285,0.0,0.0,2026-12-17
-311,Alessia Cara,https://en.wikipedia.org/wiki/Alessia_Cara,Q20090091,2.0,1.0,2026-12-17
-312,Vishal-Shekhar,https://en.wikipedia.org/wiki/Vishal%E2%80%93Shekhar,Q3135937,0.0,0.0,2026-12-17
-313,Paulo Londra,https://en.wikipedia.org/wiki/Paulo_Londra,Q56246495,0.0,1.0,2026-12-17
-315,Yeat,https://en.wikipedia.org/wiki/Yeat,Q108761978,0.0,0.0,2026-12-17
-316,Matheus & Kauan,https://en.wikipedia.org/wiki/Matheus_%26_Kauan,Q16940763,0.0,0.0,2026-12-17
-317,Alok,https://en.wikipedia.org/wiki/Alok_(DJ),Q28007321,0.0,0.0,2026-12-17
-318,Bring Me The Horizon,https://en.wikipedia.org/wiki/Bring_Me_the_Horizon,Q494784,0.0,0.0,2026-12-17
-319,Central Cee,https://en.wikipedia.org/wiki/Central_Cee,Q106078330,1.0,0.0,2026-12-17
-320,League of Legends,https://en.wikipedia.org/wiki/League_of_Legends,Q223341,5.0,15.0,2026-12-17
-321,Mac DeMarco,https://en.wikipedia.org/wiki/Mac_DeMarco,Q14517,0.0,0.0,2026-12-17
-322,Benson Boone,https://en.wikipedia.org/wiki/Benson_Boone,Q110008128,2.0,1.0,2026-12-17
-323,Dalex,https://en.wikipedia.org/wiki/Dalex,Q35493307,0.0,0.0,2026-12-17
-324,Nickelback,https://en.wikipedia.org/wiki/Nickelback,Q483802,2.0,0.0,2026-12-17
-325,Marc Anthony,https://en.wikipedia.org/wiki/Marc_Anthony,Q26625,21.0,0.0,2026-12-17
-326,Maná,https://en.wikipedia.org/wiki/Man%C3%A1,Q584066,15.0,0.0,2026-12-17
-327,Led Zeppelin,https://en.wikipedia.org/wiki/Led_Zeppelin,Q2331,4.0,1.0,2026-12-17
-328,Måneskin,https://en.wikipedia.org/wiki/M%C3%A5neskin,Q56884561,6.0,6.0,2026-12-17
-329,Florida Georgia Line,https://en.wikipedia.org/wiki/Florida_Georgia_Line,Q3644642,0.0,0.0,2026-12-17
-330,Luis Fonsi,https://en.wikipedia.org/wiki/Luis_Fonsi,Q1387726,12.0,6.0,2026-12-17
-331,RAYE,https://en.wikipedia.org/wiki/Raye,Q28071144,2.0,4.0,2026-12-17
-332,Neton Vega,https://en.wikipedia.org/wiki/Net%C3%B3n_Vega,Q129208676,0.0,0.0,2026-12-17
-333,Gracie Abrams,https://en.wikipedia.org/wiki/Gracie_Abrams,Q106301562,0.0,0.0,2026-12-17
-334,Timbaland,https://en.wikipedia.org/wiki/Timbaland,Q179257,2.0,0.0,2026-12-17
-335,Jeremih,https://en.wikipedia.org/wiki/Jeremih,Q472891,0.0,0.0,2026-12-17
-336,The Lumineers,https://en.wikipedia.org/wiki/The_Lumineers,Q496101,0.0,1.0,2026-12-17
-337,Oscar Maydon,https://en.wikipedia.org/wiki/%C3%93scar_Maydon,Q130241052,0.0,0.0,2026-12-17
-338,Anderson .Paak,https://en.wikipedia.org/wiki/Anderson_.Paak,Q20810369,0.0,1.0,2026-12-17
-339,Chase Atlantic,https://en.wikipedia.org/wiki/Chase_Atlantic,Q46537070,0.0,0.0,2026-12-17
-340,Julión Álvarez y su Norteño Banda,https://en.wikipedia.org/wiki/Juli%C3%B3n_%C3%81lvarez,Q17635809,1.0,0.0,2026-12-17
-341,Prince Royce,https://en.wikipedia.org/wiki/Prince_Royce,Q2636976,0.0,0.0,2026-12-17
-342,Bastille,https://en.wikipedia.org/wiki/Bastille_(band),Q689,0.0,1.0,2026-12-17
-343,Sfera Ebbasta,https://en.wikipedia.org/wiki/Sfera_Ebbasta,Q27683931,0.0,0.0,2026-12-17
-344,Florence + The Machine,https://en.wikipedia.org/wiki/Florence_and_the_Machine,Q217360,0.0,1.0,2026-12-17
-345,YG,https://en.wikipedia.org/wiki/YG_(rapper),Q3076050,0.0,1.0,2026-12-17
-346,Alejandro Sanz,https://en.wikipedia.org/wiki/Alejandro_Sanz,Q276170,34.0,0.0,2026-12-17
-347,Lil Tjay,https://en.wikipedia.org/wiki/Lil_Tjay,Q61670761,0.0,0.0,2026-12-17
-348,GIVĒON,https://en.wikipedia.org/wiki/Giveon,Q96418479,0.0,0.0,2026-12-17
-349,Billy Joel,https://en.wikipedia.org/wiki/Billy_Joel,Q194333,17.0,0.0,2026-12-17
-350,Luke Bryan,https://en.wikipedia.org/wiki/Luke_Bryan,Q166197,0.0,0.0,2026-12-17
-351,Muse,https://en.wikipedia.org/wiki/Muse_(band),Q22151,2.0,0.0,2026-12-17
-352,Jonas Blue,https://en.wikipedia.org/wiki/Jonas_Blue,Q22246459,0.0,0.0,2026-12-17
-353,Teddy Swims,https://en.wikipedia.org/wiki/Teddy_Swims,Q105542333,1.0,0.0,2026-12-17
-354,Juanes,https://en.wikipedia.org/wiki/Juanes,Q43189,27.0,0.0,2026-12-17
-355,Jennifer Lopez,https://en.wikipedia.org/wiki/Jennifer_Lopez,Q40715,5.0,5.0,2026-12-17
-356,Cartel De Santa,https://en.wikipedia.org/wiki/Cartel_de_Santa,Q2940549,0.0,0.0,2026-12-17
-357,T.I.,https://en.wikipedia.org/wiki/T.I.,Q214227,9.0,1.0,2026-12-17
-358,Gabito Ballesteros,https://en.wikipedia.org/wiki/Gabito_Ballesteros,Q118119939,0.0,0.0,2026-12-17
-359,El Alfa,https://en.wikipedia.org/wiki/El_Alfa,Q58257004,0.0,0.0,2026-12-17
-360,Alka Yagnik,https://en.wikipedia.org/wiki/Alka_Yagnik,Q466826,1.0,0.0,2026-12-17
-361,Blessd,https://en.wikipedia.org/wiki/Blessd,Q110855304,0.0,0.0,2026-12-17
-362,NATTI NATASHA,https://en.wikipedia.org/wiki/Natti_Natasha,Q6980368,0.0,0.0,2026-12-17
-363,Bruce Springsteen,https://en.wikipedia.org/wiki/Bruce_Springsteen,Q1225,10.0,1.0,2026-12-17
-364,Alfredo Olivas,https://en.wikipedia.org/wiki/Alfredo_Olivas,Q20714558,0.0,0.0,2026-12-17
-365,Jonas Brothers,https://en.wikipedia.org/wiki/Jonas_Brothers,Q134233,3.0,1.0,2026-12-17
-366,Hans Zimmer,https://en.wikipedia.org/wiki/Hans_Zimmer,Q76364,12.0,13.0,2026-12-17
-367,Julia Michaels,https://en.wikipedia.org/wiki/Julia_Michaels,Q20051697,0.0,1.0,2026-12-17
-368,Deftones,https://en.wikipedia.org/wiki/Deftones,Q485039,0.0,0.0,2026-12-17
-369,Clairo,https://en.wikipedia.org/wiki/Clairo,Q52433533,0.0,0.0,2026-12-17
-370,Whitney Houston,https://en.wikipedia.org/wiki/Whitney_Houston,Q34389,6.0,0.0,2026-12-17
-371,Tove Lo,https://en.wikipedia.org/wiki/Tove_Lo,Q15948790,3.0,0.0,2026-12-17
-372,DJ Luian,https://en.wikipedia.org/wiki/DJ_Luian,Q51901916,0.0,0.0,2026-12-17
-373,Amy Winehouse,https://en.wikipedia.org/wiki/Amy_Winehouse,Q15897,2.0,1.0,2026-12-17
-374,TV Girl,https://en.wikipedia.org/wiki/TV_Girl,Q18712591,0.0,0.0,2026-12-17
-375,Tanishk Bagchi,https://en.wikipedia.org/wiki/Tanishk_Bagchi,Q28675855,0.0,0.0,2026-12-17
-376,Dave,https://en.wikipedia.org/wiki/Dave_(rapper),Q27909736,0.0,0.0,2026-12-17
-377,Avril Lavigne,https://en.wikipedia.org/wiki/Avril_Lavigne,Q30449,4.0,1.0,2026-12-17
-378,Lost Frequencies,https://en.wikipedia.org/wiki/Lost_Frequencies,Q18857432,1.0,0.0,2026-12-17
-379,Kings of Leon,https://en.wikipedia.org/wiki/Kings_of_Leon,Q192486,9.0,1.0,2026-12-17
-380,Joan Sebastian,https://en.wikipedia.org/wiki/Joan_Sebastian,Q9012072,12.0,1.0,2026-12-17
-381,Alejandro Fernández,https://en.wikipedia.org/wiki/Alejandro_Fern%C3%A1ndez,Q553528,6.0,1.0,2026-12-17
-382,Glass Animals,https://en.wikipedia.org/wiki/Glass_Animals,Q16839267,0.0,0.0,2026-12-17
-383,Sachin-Jigar,https://en.wikipedia.org/wiki/Sachin%E2%80%93Jigar,Q17080301,0.0,0.0,2026-12-17
-384,Fetty Wap,https://en.wikipedia.org/wiki/Fetty_Wap,Q19361511,0.0,0.0,2026-12-17
-385,NAV,https://en.wikipedia.org/wiki/Nav_(rapper),Q28831246,0.0,0.0,2026-12-17
-386,Jack Johnson,https://en.wikipedia.org/wiki/Jack_Johnson_(musician),Q297097,0.0,0.0,2026-12-17
-387,SEVENTEEN,https://en.wikipedia.org/wiki/Seventeen_(South_Korean_band),Q14524548,0.0,0.0,2026-12-17
-388,The Script,https://en.wikipedia.org/wiki/The_Script,Q459585,0.0,0.0,2026-12-17
-389,TINI,https://en.wikipedia.org/wiki/Tini_(singer),Q2699591,1.0,0.0,2026-12-17
-390,Backstreet Boys,https://en.wikipedia.org/wiki/Backstreet_Boys,Q17140,8.0,1.0,2026-12-17
-391,Jimin,https://en.wikipedia.org/wiki/Jimin,Q20947093,0.0,0.0,2026-12-17
-393,NLE Choppa,https://en.wikipedia.org/wiki/NLE_Choppa,Q64009351,0.0,0.0,2026-12-17
-394,GIMS,https://en.wikipedia.org/wiki/Gims,Q3303251,0.0,0.0,2026-12-17
-395,Calibre 50,https://en.wikipedia.org/wiki/Calibre_50,Q30527623,4.0,0.0,2026-12-17
-396,Chappell Roan,https://en.wikipedia.org/wiki/Chappell_Roan,Q110281146,2.0,0.0,2026-12-17
-397,Stevie Wonder,https://en.wikipedia.org/wiki/Stevie_Wonder,Q714,13.0,0.0,2026-12-17
-398,Juicy J,https://en.wikipedia.org/wiki/Juicy_J,Q602779,1.0,0.0,2026-12-17
-399,Mark Ronson,https://en.wikipedia.org/wiki/Mark_Ronson,Q425821,4.0,2.0,2026-12-17
-400,Kelly Clarkson,https://en.wikipedia.org/wiki/Kelly_Clarkson,Q483507,19.0,0.0,2026-12-17
-401,The Offspring,https://en.wikipedia.org/wiki/The_Offspring,Q157041,0.0,0.0,2026-12-17
-402,Bonez MC,https://en.wikipedia.org/wiki/Bonez_MC,Q2662960,1.0,0.0,2026-12-17
-404,Milo j,https://en.wikipedia.org/wiki/Milo_J,Q120734926,3.0,0.0,2026-12-17
-405,Jay Wheeler,https://en.wikipedia.org/wiki/Jay_Wheeler,Q77438487,0.0,0.0,2026-12-17
-406,felix jaehn,https://en.wikipedia.org/wiki/Felix_Jaehn,Q18943660,0.0,0.0,2026-12-17
-407,Niall Horan,https://en.wikipedia.org/wiki/Niall_Horan,Q775231,1.0,0.0,2026-12-17
-408,6ix9ine,https://en.wikipedia.org/wiki/6ix9ine,Q44479972,0.0,0.0,2026-12-17
-409,Nate Dogg,https://en.wikipedia.org/wiki/Nate_Dogg,Q47159,0.0,0.0,2026-12-17
-410,Noriel,https://en.wikipedia.org/wiki/Noriel,Q55641280,0.0,0.0,2026-12-17
-411,Vicente Fernández,https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez,Q119069,15.0,0.0,2026-12-17
-412,Three Days Grace,https://en.wikipedia.org/wiki/Three_Days_Grace,Q486825,1.0,0.0,2026-12-17
-413,Aerosmith,https://en.wikipedia.org/wiki/Aerosmith,Q126826,1.0,0.0,2026-12-17
-414,Bee Gees,https://en.wikipedia.org/wiki/Bee_Gees,Q133405,4.0,2.0,2026-12-17
-415,Udit Narayan,https://en.wikipedia.org/wiki/Udit_Narayan,Q469818,3.0,0.0,2026-12-17
-416,Piso 21,https://en.wikipedia.org/wiki/Piso_21,Q28449583,0.0,0.0,2026-12-17
-417,Rod Wave,https://en.wikipedia.org/wiki/Rod_Wave,Q78754352,0.0,0.0,2026-12-17
-418,Vance Joy,https://en.wikipedia.org/wiki/Vance_Joy,Q15044005,0.0,0.0,2026-12-17
-419,Bon Iver,https://en.wikipedia.org/wiki/Bon_Iver,Q357340,2.0,1.0,2026-12-17
-420,Eslabon Armado,https://en.wikipedia.org/wiki/Eslab%C3%B3n_Armado,Q112702265,0.0,0.0,2026-12-17
-421,JENNIE,https://en.wikipedia.org/wiki/Jennie_(singer),Q26262599,3.0,0.0,2026-12-17
-422,Russ,https://en.wikipedia.org/wiki/Russ_(rapper),Q26706877,0.0,0.0,2026-12-17
-423,Rae Sremmurd,https://en.wikipedia.org/wiki/Rae_Sremmurd,Q18123226,0.0,0.0,2026-12-17
-424,Jess Glynne,https://en.wikipedia.org/wiki/Jess_Glynne,Q15744507,1.0,0.0,2026-12-17
-425,The Smiths,https://en.wikipedia.org/wiki/The_Smiths,Q180598,0.0,0.0,2026-12-17
-426,Eagles,https://en.wikipedia.org/wiki/Eagles_(band),Q189635,1.0,1.0,2026-12-17
-427,The Police,https://en.wikipedia.org/wiki/The_Police,Q178095,2.0,0.0,2026-12-17
-428,Phil Collins,https://en.wikipedia.org/wiki/Phil_Collins,Q144622,10.0,2.0,2026-12-17
-429,The Strokes,https://en.wikipedia.org/wiki/The_Strokes,Q211583,0.0,0.0,2026-12-17
-430,Atif Aslam,https://en.wikipedia.org/wiki/Atif_Aslam,Q755830,1.0,0.0,2026-12-17
-431,Ovy On The Drums,https://en.wikipedia.org/wiki/Ovy_on_the_Drums,Q116697951,0.0,0.0,2026-12-17
-432,Olivia Dean,https://en.wikipedia.org/wiki/Olivia_Dean,Q108106738,2.0,0.0,2026-12-17
-433,Dire Straits,https://en.wikipedia.org/wiki/Dire_Straits,Q50040,1.0,1.0,2026-12-17
-434,NewJeans,https://en.wikipedia.org/wiki/NewJeans,Q113189277,0.0,0.0,2026-12-17
-435,Avenged Sevenfold,https://en.wikipedia.org/wiki/Avenged_Sevenfold,Q165193,0.0,0.0,2026-12-17
-436,Ricardo Arjona,https://en.wikipedia.org/wiki/Ricardo_Arjona,Q719841,7.0,0.0,2026-12-17
-437,Los Ángeles Azules,https://en.wikipedia.org/wiki/Los_%C3%81ngeles_Azules,Q5981294,2.0,0.0,2026-12-17
-438,Rex Orange County,https://en.wikipedia.org/wiki/Rex_Orange_County,Q46994463,1.0,0.0,2026-12-17
-439,ScHoolboy Q,https://en.wikipedia.org/wiki/Schoolboy_Q,Q168633,0.0,0.0,2026-12-17
-440,6LACK,https://en.wikipedia.org/wiki/6lack,Q27886640,0.0,0.0,2026-12-17
-441,Disclosure,https://en.wikipedia.org/wiki/Disclosure_(band),Q1228440,1.0,0.0,2026-12-17
-442,Brytiago,https://en.wikipedia.org/wiki/Brytiago,Q55606063,0.0,0.0,2026-12-17
-443,Alesso,https://en.wikipedia.org/wiki/Alesso,Q965455,0.0,0.0,2026-12-17
-444,RAF Camora,https://en.wikipedia.org/wiki/RAF_Camora,Q2123936,6.0,0.0,2026-12-17
-445,Nelly,https://en.wikipedia.org/wiki/Nelly,Q218992,1.0,0.0,2026-12-17
-446,Mumford & Sons,https://en.wikipedia.org/wiki/Mumford_%26_Sons,Q953918,5.0,4.0,2026-12-17
-447,Kumaar,https://en.wikipedia.org/wiki/Kumaar,Q6443363,0.0,0.0,2026-12-17
-448,Pearl Jam,https://en.wikipedia.org/wiki/Pearl_Jam,Q142701,8.0,6.0,2026-12-17
-449,Zion,https://en.wikipedia.org/wiki/Zion_%26_Lennox,Q205352,0.0,0.0,2026-12-17
-450,Ryan Castro,https://en.wikipedia.org/wiki/Ryan_Castro,Q110890232,0.0,0.0,2026-12-17
-451,Nelly Furtado,https://en.wikipedia.org/wiki/Nelly_Furtado,Q80424,5.0,1.0,2026-12-17
-452,Wesley Safadão,https://en.wikipedia.org/wiki/Wesley_Safad%C3%A3o,Q18379958,0.0,0.0,2026-12-17
-453,Disturbed,https://en.wikipedia.org/wiki/Disturbed,Q131366,0.0,0.0,2026-12-17
-454,H.E.R.,https://en.wikipedia.org/wiki/H.E.R.,Q30639849,3.0,2.0,2026-12-17
-455,Rita Ora,https://en.wikipedia.org/wiki/Rita_Ora,Q229760,5.0,0.0,2026-12-17
-456,Kevin Gates,https://en.wikipedia.org/wiki/Kevin_Gates,Q6396353,0.0,0.0,2026-12-17
-457,beabadoobee,https://en.wikipedia.org/wiki/Beabadoobee,Q66817366,0.0,0.0,2026-12-17
-458,Karan Aujla,https://en.wikipedia.org/wiki/Karan_Aujla,Q58008320,0.0,0.0,2026-12-17
-459,Céline Dion,https://en.wikipedia.org/wiki/Celine_Dion,Q5105,30.0,0.0,2026-12-17
-460,Bryan Adams,https://en.wikipedia.org/wiki/Bryan_Adams,Q482907,23.0,85.0,2026-12-17
-461,ENHYPEN,https://en.wikipedia.org/wiki/Enhypen,Q99479445,1.0,0.0,2026-12-17
-462,Dominic Fike,https://en.wikipedia.org/wiki/Dominic_Fike,Q61906153,0.0,0.0,2026-12-17
-463,Ana Castela,https://en.wikipedia.org/wiki/Ana_Castela,Q114279907,1.0,0.0,2026-12-17
-464,LANY,https://en.wikipedia.org/wiki/LANY,Q25344715,0.0,0.0,2026-12-17
-465,Johnny Cash,https://en.wikipedia.org/wiki/Johnny_Cash,Q42775,11.0,0.0,2026-12-17
-466,B.o.B,https://en.wikipedia.org/wiki/B.o.B,Q45667,0.0,0.0,2026-12-17
-467,Jason Aldean,https://en.wikipedia.org/wiki/Jason_Aldean,Q195439,0.0,0.0,2026-12-17
-468,Luan Santana,https://en.wikipedia.org/wiki/Luan_Santana,Q353853,6.0,0.0,2026-12-17
-469,KHEA,https://en.wikipedia.org/wiki/Khea,Q63400248,0.0,0.0,2026-12-17
-470,Maiara & Maraisa,https://en.wikipedia.org/wiki/Maiara_%26_Maraisa,Q28677153,0.0,0.0,2026-12-17
-471,Mc IG,https://en.wikipedia.org/wiki/MC_IG,Q130411048,0.0,0.0,2026-12-17
-472,Tiago PZK,https://en.wikipedia.org/wiki/Tiago_PZK,Q110492305,0.0,0.0,2026-12-17
-473,Tom Odell,https://en.wikipedia.org/wiki/Tom_Odell,Q4027095,0.0,0.0,2026-12-17
-474,Macklemore & Ryan Lewis,https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis,Q16853301,10.0,18.0,2026-12-17
-475,Thomas Rhett,https://en.wikipedia.org/wiki/Thomas_Rhett,Q7793491,0.0,0.0,2026-12-17
-476,MØ,https://en.wikipedia.org/wiki/M%C3%98,Q10670047,1.0,0.0,2026-12-17
-477,Five Finger Death Punch,https://en.wikipedia.org/wiki/Five_Finger_Death_Punch,Q749502,0.0,0.0,2026-12-17
-478,Kane Brown,https://en.wikipedia.org/wiki/Kane_Brown,Q21620939,1.0,0.0,2026-12-17
-479,Laufey,https://en.wikipedia.org/wiki/Laufey_(singer),Q61973202,2.0,0.0,2026-12-17
-480,Grupo Menos É Mais,https://en.wikipedia.org/wiki/Menos_%C3%89_Mais,Q108088139,0.0,0.0,2026-12-17
-481,Nicki Nicole,https://en.wikipedia.org/wiki/Nicki_Nicole,Q75211884,0.0,0.0,2026-12-17
-482,Moneybagg Yo,https://en.wikipedia.org/wiki/Moneybagg_Yo,Q38459032,0.0,0.0,2026-12-17
-484,Ryan Lewis,https://en.wikipedia.org/wiki/Ryan_Lewis,Q1972952,3.0,1.0,2026-12-17
-485,Morad,https://en.wikipedia.org/wiki/Morad_(rapper),Q97057650,0.0,0.0,2026-12-17
-486,Calum Scott,https://en.wikipedia.org/wiki/Calum_Scott,Q20685460,0.0,0.0,2026-12-17
-487,TOMORROW X TOGETHER,https://en.wikipedia.org/wiki/Tomorrow_X_Together,Q60550265,1.0,0.0,2026-12-17
-488,Grupo Marca Registrada,https://en.wikipedia.org/wiki/Grupo_Marca_Registrada,Q118898062,0.0,0.0,2026-12-17
-489,benny blanco,https://en.wikipedia.org/wiki/Benny_Blanco,Q818048,0.0,0.0,2026-12-17
-490,JID,https://en.wikipedia.org/wiki/JID,Q29588830,0.0,0.0,2026-12-17
-491,YNW Melly,https://en.wikipedia.org/wiki/YNW_Melly,Q56276347,0.0,0.0,2026-12-17
-492,Juan Gabriel,https://en.wikipedia.org/wiki/Juan_Gabriel,Q738404,8.0,0.0,2026-12-17
-493,Los Temerarios,https://en.wikipedia.org/wiki/Los_Temerarios,Q3244395,2.0,0.0,2026-12-17
-494,Jason Mraz,https://en.wikipedia.org/wiki/Jason_Mraz,Q192515,7.0,0.0,2026-12-17
-495,The Cure,https://en.wikipedia.org/wiki/The_Cure,Q484427,1.0,0.0,2026-12-17
-496,The Marías,https://en.wikipedia.org/wiki/The_Mar%C3%ADas,Q85807852,0.0,0.0,2026-12-17
-497,Limp Bizkit,https://en.wikipedia.org/wiki/Limp_Bizkit,Q240767,0.0,0.0,2026-12-17
-498,Korn,https://en.wikipedia.org/wiki/Korn,Q80304,0.0,0.0,2026-12-17
-499,Omar Courtz,https://en.wikipedia.org/wiki/Omar_Courtz,Q128797144,0.0,0.0,2026-12-17
+Artist ID,Artist Name,Grammy artist name,Grammy artist URL,Grammy wins,Match status,Collected on
+0,Drake,Drake,https://www.grammy.com/artists/drake/12370/,5,Verified,2026-12-20
+1,Taylor Swift,Taylor Swift,https://www.grammy.com/artists/taylor-swift/15450/,14,Verified,2026-12-20
+2,Bad Bunny,Bad Bunny,https://www.grammy.com/artists/bad-bunny/243129/,6,Verified,2026-12-20
+3,The Weeknd,The Weeknd,https://www.grammy.com/artists/the-weeknd/24884/,4,Verified,2026-12-20
+4,Justin Bieber,Justin Bieber,https://www.grammy.com/artists/justin-bieber/10220/,2,Verified,2026-12-20
+5,Ariana Grande,Ariana Grande,https://www.grammy.com/artists/ariana-grande/18441/,3,Verified,2026-12-20
+6,Travis Scott,Travis Scott,https://www.grammy.com/artists/travis-scott/24827/,0,Verified,2026-12-20
+7,Kanye West,Kanye West,https://www.grammy.com/artists/kanye-west/6900/,24,Verified,2026-12-20
+8,Ed Sheeran,Ed Sheeran,https://www.grammy.com/artists/ed-sheeran/6178/,4,Verified,2026-12-20
+9,Eminem,Eminem,https://www.grammy.com/artists/eminem/8580/,15,Verified,2026-12-20
+10,Rihanna,Rihanna,https://www.grammy.com/artists/rihanna/5943/,9,Verified,2026-12-20
+11,Billie Eilish,Billie Eilish,https://www.grammy.com/artists/billie-eilish/251741/,10,Verified,2026-12-20
+12,Bruno Mars,Bruno Mars,https://www.grammy.com/artists/bruno-mars/5082/,16,Verified,2026-12-20
+13,Kendrick Lamar,Kendrick Lamar,https://www.grammy.com/artists/kendrick-lamar/17949/,27,Verified,2026-12-20
+14,Post Malone,Post Malone,https://www.grammy.com/artists/post-malone/243389/,0,Verified,2026-12-20
+15,J Balvin,J Balvin,https://www.grammy.com/artists/j-balvin/243132/,0,Verified,2026-12-20
+16,Future,Future,https://www.grammy.com/artists/future/19716/,3,Verified,2026-12-20
+17,BTS,BTS,https://www.grammy.com/artists/bts/287749/,0,Verified,2026-12-20
+18,Ozuna,,,,No verified profile,2026-12-20
+19,Coldplay,Coldplay,https://www.grammy.com/artists/coldplay/10952/,7,Verified,2026-12-20
+20,Juice WRLD,,,,No verified profile,2026-12-20
+21,Chris Brown,Chris Brown,https://www.grammy.com/artists/chris-brown/2927/,2,Verified,2026-12-20
+22,Nicki Minaj,Nicki Minaj,https://www.grammy.com/artists/nicki-minaj/4579/,0,Verified,2026-12-20
+23,Lana Del Rey,Lana Del Rey,https://www.grammy.com/artists/lana-del-rey/17822/,0,Verified,2026-12-20
+24,David Guetta,David Guetta,https://www.grammy.com/artists/david-guetta/12848/,2,Verified,2026-12-20
+25,Dua Lipa,Dua Lipa,https://www.grammy.com/artists/dua-lipa/243376/,3,Verified,2026-12-20
+26,Daddy Yankee,Daddy Yankee,https://www.grammy.com/artists/daddy-yankee/9370/,0,Verified,2026-12-20
+27,Rauw Alejandro,Rauw Alejandro,https://www.grammy.com/artists/rauw-alejandro/37876/,0,Verified,2026-12-20
+28,Anuel AA,,,,No verified profile,2026-12-20
+29,XXXTENTACION,,,,No verified profile,2026-12-20
+30,Imagine Dragons,Imagine Dragons,https://www.grammy.com/artists/imagine-dragons/18215/,1,Verified,2026-12-20
+31,Lil Wayne,Lil Wayne,https://www.grammy.com/artists/lil-wayne/4037/,5,Verified,2026-12-20
+32,21 Savage,21 Savage,https://www.grammy.com/artists/21-savage/243580/,1,Verified,2026-12-20
+33,SZA,SZA,https://www.grammy.com/artists/solana-rowe/32514/,7,Verified,2026-12-20
+34,Arijit Singh,,,,No verified profile,2026-12-20
+35,Lady Gaga,Lady Gaga,https://www.grammy.com/artists/lady-gaga/3611/,16,Verified,2026-12-20
+36,KAROL G,KAROL G,https://www.grammy.com/artists/karol-g/38087/,1,Verified,2026-12-20
+37,Lil Baby,Lil Baby,https://www.grammy.com/artists/lil-baby/251874/,1,Verified,2026-12-20
+38,Maroon 5,Maroon 5,https://www.grammy.com/artists/maroon-5/13090/,3,Verified,2026-12-20
+39,Khalid,Khalid,https://www.grammy.com/artists/khalid/187821/,0,Verified,2026-12-20
+40,Beyoncé,Beyoncé,https://www.grammy.com/artists/beyonce-knowles/12474/,35,Verified,2026-12-20
+41,Maluma,Maluma,https://www.grammy.com/artists/maluma/251895/,0,Verified,2026-12-20
+42,Feid,Feid,https://www.grammy.com/artists/feid/57896/,0,Verified,2026-12-20
+43,Calvin Harris,Calvin Harris,https://www.grammy.com/artists/calvin-harris/3679/,1,Verified,2026-12-20
+44,Myke Towers,,,,No verified profile,2026-12-20
+45,Linkin Park,Linkin Park,https://www.grammy.com/artists/linkin-park/4003/,2,Verified,2026-12-20
+46,Peso Pluma,Peso Pluma,https://www.grammy.com/artists/peso-pluma/54091/,1,Verified,2026-12-20
+47,J. Cole,J. Cole,https://www.grammy.com/artists/j-cole/1324/,2,Verified,2026-12-20
+48,Lil Uzi Vert,Lil Uzi Vert,https://www.grammy.com/artists/lil-uzi-vert/32368/,0,Verified,2026-12-20
+49,Sia,Sia,https://www.grammy.com/artists/sia/15372/,0,Verified,2026-12-20
+50,Doja Cat,Doja Cat,https://www.grammy.com/artists/doja-cat/287205/,1,Verified,2026-12-20
+51,Shakira,Shakira,https://www.grammy.com/artists/shakira/17393/,4,Verified,2026-12-20
+52,Morgan Wallen,Morgan Wallen,https://www.grammy.com/artists/morgan-wallen/58190/,0,Verified,2026-12-20
+53,Young Thug,Young Thug,https://www.grammy.com/artists/jeffery-lamar-williams/245883/,1,Verified,2026-12-20
+54,Farruko,Farruko,https://www.grammy.com/artists/farruko/51741/,0,Verified,2026-12-20
+55,Shawn Mendes,Shawn Mendes,https://www.grammy.com/artists/shawn-mendes/243416/,0,Verified,2026-12-20
+56,Harry Styles,Harry Styles,https://www.grammy.com/artists/harry-styles/287522/,3,Verified,2026-12-20
+57,Queen,Queen,https://www.grammy.com/artists/queen/16364/,0,Verified,2026-12-20
+58,Sam Smith,Sam Smith,https://www.grammy.com/artists/sam-smith/18713/,5,Verified,2026-12-20
+59,One Direction,,,,No verified profile,2026-12-20
+60,Metro Boomin,Metro Boomin,https://www.grammy.com/artists/metro-boomin/51984/,0,Verified,2026-12-20
+61,Olivia Rodrigo,Olivia Rodrigo,https://www.grammy.com/artists/olivia-rodrigo/38411/,3,Verified,2026-12-20
+62,Adele,Adele,https://www.grammy.com/artists/adele/528/,16,Verified,2026-12-20
+63,Pritam,,,,No verified profile,2026-12-20
+64,Katy Perry,Katy Perry,https://www.grammy.com/artists/katy-perry/5726/,0,Verified,2026-12-20
+65,Gunna,Gunna,https://www.grammy.com/artists/gunna/251787/,0,Verified,2026-12-20
+66,Arctic Monkeys,Arctic Monkeys,https://www.grammy.com/artists/arctic-monkeys/7618/,0,Verified,2026-12-20
+67,Fuerza Regida,Fuerza Regida,https://www.grammy.com/artists/fuerza-regida/61549/,0,Verified,2026-12-20
+68,Junior H,,,,No verified profile,2026-12-20
+69,"Tyler, The Creator","Tyler, The Creator",https://www.grammy.com/artists/tyler-creator/6629/,3,Verified,2026-12-20
+70,Selena Gomez,Selena Gomez,https://www.grammy.com/artists/selena-gomez/38106/,0,Verified,2026-12-20
+71,Ty Dolla $ign,Ty Dolla $ign,https://www.grammy.com/artists/ty-dolla-ign/252042/,0,Verified,2026-12-20
+72,The Beatles,The Beatles,https://www.grammy.com/artists/beatles/16293/,8,Verified,2026-12-20
+73,Pitbull,Pitbull,https://www.grammy.com/artists/pitbull/19292/,1,Verified,2026-12-20
+74,Nicky Jam,,,,No verified profile,2026-12-20
+75,Playboi Carti,Playboi Carti,https://www.grammy.com/artists/jordan-terrell-carter/38378/,0,Verified,2026-12-20
+76,Halsey,Halsey,https://www.grammy.com/artists/halsey/19756/,0,Verified,2026-12-20
+77,Wiz Khalifa,Wiz Khalifa,https://www.grammy.com/artists/cameron-thomaz/10512/,0,Verified,2026-12-20
+78,Michael Jackson,Michael Jackson,https://www.grammy.com/artists/michael-jackson/13202/,13,Verified,2026-12-20
+79,Sabrina Carpenter,Sabrina Carpenter,https://www.grammy.com/artists/sabrina-carpenter/57838/,2,Verified,2026-12-20
+80,Frank Ocean,Frank Ocean,https://www.grammy.com/artists/frank-ocean/15669/,2,Verified,2026-12-20
+81,Die drei ???,,,,No verified profile,2026-12-20
+82,JAŸ-Z,Jay Z,https://www.grammy.com/artists/jay-z/9815/,25,Verified,2026-12-20
+83,A$AP Rocky,A$AP Rocky,https://www.grammy.com/artists/rakim-mayers/17993/,0,Verified,2026-12-20
+84,Miley Cyrus,Miley Cyrus,https://www.grammy.com/artists/miley-cyrus/18384/,3,Verified,2026-12-20
+85,The Chainsmokers,The Chainsmokers,https://www.grammy.com/artists/chainsmokers/20109/,1,Verified,2026-12-20
+86,Marshmello,Marshmello,https://www.grammy.com/artists/marshmello/38281/,0,Verified,2026-12-20
+87,Cardi B,Cardi B,https://www.grammy.com/artists/cardi-b/186981/,1,Verified,2026-12-20
+88,Twenty One Pilots,Twenty One Pilots,https://www.grammy.com/artists/twenty-one-pilots/20162/,1,Verified,2026-12-20
+89,Disney,,,,No verified profile,2026-12-20
+90,Arcángel,,,,No verified profile,2026-12-20
+91,Red Hot Chili Peppers,Red Hot Chili Peppers,https://www.grammy.com/artists/red-hot-chili-peppers/16367/,3,Verified,2026-12-20
+92,Camila Cabello,Camila Cabello,https://www.grammy.com/artists/camila-cabello/243167/,0,Verified,2026-12-20
+93,$uicideboy$,,,,No verified profile,2026-12-20
+94,OneRepublic,OneRepublic,https://www.grammy.com/artists/onerepublic/17690/,0,Verified,2026-12-20
+95,Avicii,Avicii,https://www.grammy.com/artists/avicii/1146/,0,Verified,2026-12-20
+96,Diplo,Diplo,https://www.grammy.com/artists/diplo/8548/,3,Verified,2026-12-20
+97,Snoop Dogg,Snoop Dogg,https://www.grammy.com/artists/calvin-broadus/14274/,0,Verified,2026-12-20
+98,Romeo Santos,Romeo Santos,https://www.grammy.com/artists/romeo-santos/6143/,0,Verified,2026-12-20
+99,50 Cent,50 Cent,https://www.grammy.com/artists/50-cent/2468/,1,Verified,2026-12-20
+100,Natanael Cano,,,,No verified profile,2026-12-20
+101,YoungBoy Never Broke Again,Youngboy Never Broke Again,https://www.grammy.com/artists/youngboy-never-broke-again/38591/,0,Verified,2026-12-20
+102,Mac Miller,Mac Miller,https://www.grammy.com/artists/mac-miller/243424/,0,Verified,2026-12-20
+103,DaBaby,DaBaby,https://www.grammy.com/artists/dababy/251721/,0,Verified,2026-12-20
+104,Don Toliver,Don Toliver,https://www.grammy.com/artists/caleb-zackery-toliver/38521/,0,Verified,2026-12-20
+105,Zach Bryan,Zach Bryan,https://www.grammy.com/artists/zach-bryan/51631/,1,Verified,2026-12-20
+106,Kygo,,,,No verified profile,2026-12-20
+107,Sech,,,,No verified profile,2026-12-20
+108,The Neighbourhood,,,,No verified profile,2026-12-20
+109,Quavo,Quavo,https://www.grammy.com/artists/quavo/188366/,0,Verified,2026-12-20
+110,Henrique & Juliano,,,,No verified profile,2026-12-20
+111,Luke Combs,Luke Combs,https://www.grammy.com/artists/luke-combs/243187/,0,Verified,2026-12-20
+112,Elton John,Elton John,https://www.grammy.com/artists/elton-john/12074/,5,Verified,2026-12-20
+113,Manuel Turizo,,,,No verified profile,2026-12-20
+114,Trippie Redd,,,,No verified profile,2026-12-20
+115,Tate McRae,Tate McRae,https://www.grammy.com/artists/tate-mcrae/61355/,0,Verified,2026-12-20
+116,Lil Peep,,,,No verified profile,2026-12-20
+117,Metallica,Metallica,https://www.grammy.com/artists/metallica/10686/,9,Verified,2026-12-20
+118,Don Omar,,,,No verified profile,2026-12-20
+119,USHER,Usher,https://www.grammy.com/artists/usher/16167/,8,Verified,2026-12-20
+120,Charlie Puth,Charlie Puth,https://www.grammy.com/artists/charlie-puth/19302/,0,Verified,2026-12-20
+121,Justin Timberlake,Justin Timberlake,https://www.grammy.com/artists/justin-timberlake/15478/,10,Verified,2026-12-20
+122,Tiësto,Tiësto,https://www.grammy.com/artists/tiesto/12687/,1,Verified,2026-12-20
+123,Sean Paul,Sean Paul,https://www.grammy.com/artists/sean-paul/5496/,1,Verified,2026-12-20
+124,Tyga,Tyga,https://www.grammy.com/artists/tyga/7007/,0,Verified,2026-12-20
+125,Kali Uchis,Kali Uchis,https://www.grammy.com/artists/kali-uchis/188816/,1,Verified,2026-12-20
+126,Kodak Black,,,,No verified profile,2026-12-20
+127,Jason Derulo,,,,No verified profile,2026-12-20
+128,BLACKPINK,,,,No verified profile,2026-12-20
+129,JHAYCO,,,,No verified profile,2026-12-20
+130,Bebe Rexha,Bebe Rexha,https://www.grammy.com/artists/bebe-rexha/243493/,0,Verified,2026-12-20
+131,Daft Punk,Daft Punk,https://www.grammy.com/artists/daft-punk/8207/,6,Verified,2026-12-20
+132,Luis Miguel,Luis Miguel,https://www.grammy.com/artists/luis-miguel/13087/,6,Verified,2026-12-20
+133,Demi Lovato,Demi Lovato,https://www.grammy.com/artists/demi-lovato/19851/,0,Verified,2026-12-20
+134,Akon,Akon,https://www.grammy.com/artists/akon/1615/,0,Verified,2026-12-20
+135,AC/DC,AC/DC,https://www.grammy.com/artists/acdc/7121/,1,Verified,2026-12-20
+136,Sebastian Yatra,Sebastian Yatra,https://www.grammy.com/artists/sebastian-yatra/252066/,0,Verified,2026-12-20
+137,Carín León,Carín León,https://www.grammy.com/artists/carin-leon/58001/,2,Verified,2026-12-20
+138,Alan Walker,,,,No verified profile,2026-12-20
+139,A Boogie Wit da Hoodie,,,,No verified profile,2026-12-20
+140,Fleetwood Mac,Fleetwood Mac,https://www.grammy.com/artists/fleetwood-mac/7759/,2,Verified,2026-12-20
+141,Hozier,Andrew Hozier-Byrne,https://www.grammy.com/artists/andrew-hozier-byrne/18491/,0,Verified,2026-12-20
+142,Ellie Goulding,Ellie Goulding,https://www.grammy.com/artists/ellie-goulding/19043/,0,Verified,2026-12-20
+143,Radiohead,Radiohead,https://www.grammy.com/artists/radiohead/8042/,3,Verified,2026-12-20
+144,Big Sean,Big Sean,https://www.grammy.com/artists/big-sean/355/,0,Verified,2026-12-20
+145,Flo Rida,Flo Rida,https://www.grammy.com/artists/flo-rida/2119/,0,Verified,2026-12-20
+146,P!nk,P!nk,https://www.grammy.com/artists/pink/5361/,3,Verified,2026-12-20
+147,Nirvana,Nirvana,https://www.grammy.com/artists/nirvana/8026/,1,Verified,2026-12-20
+148,Pop Smoke,Pop Smoke,https://www.grammy.com/artists/smoke/6486/,0,Verified,2026-12-20
+149,Britney Spears,Britney Spears,https://www.grammy.com/artists/britney-spears/15406/,1,Verified,2026-12-20
+150,James Arthur,,,,No verified profile,2026-12-20
+151,Tory Lanez,Daystar Peterson,https://www.grammy.com/artists/daystar-peterson/19939/,0,Verified,2026-12-20
+152,Pharrell Williams,Pharrell Williams,https://www.grammy.com/artists/pharrell-williams/7310/,14,Verified,2026-12-20
+153,DJ Snake,DJ Snake,https://www.grammy.com/artists/dj-snake/8927/,0,Verified,2026-12-20
+154,Daniel Caesar,Daniel Caesar,https://www.grammy.com/artists/daniel-caesar/186956/,1,Verified,2026-12-20
+155,Black Eyed Peas,Black Eyed Peas,https://www.grammy.com/artists/black-eyed-peas/8292/,6,Verified,2026-12-20
+156,Swae Lee,Khalif Brown,https://www.grammy.com/artists/khalif-brown/19591/,0,Verified,2026-12-20
+157,Shreya Ghoshal,,,,No verified profile,2026-12-20
+158,Duki,,,,No verified profile,2026-12-20
+159,Bizarrap,,,,No verified profile,2026-12-20
+160,Migos,Migos,https://www.grammy.com/artists/migos/189136/,0,Verified,2026-12-20
+161,The Kid LAROI,The Kid LAROI,https://www.grammy.com/artists/charlton-kenneth/38213/,0,Verified,2026-12-20
+162,Marília Mendonça,,,,No verified profile,2026-12-20
+163,Anitta,Anitta,https://www.grammy.com/artists/anitta/51568/,0,Verified,2026-12-20
+164,Green Day,Green Day,https://www.grammy.com/artists/green-day/7433/,4,Verified,2026-12-20
+165,Lil Durk,Lil Durk,https://www.grammy.com/artists/durk-banks/35965/,1,Verified,2026-12-20
+166,Polo G,,,,No verified profile,2026-12-20
+167,A.R. Rahman,A.R. Rahman,https://www.grammy.com/artists/ar-rahman/6529/,2,Verified,2026-12-20
+168,G-Eazy,,,,No verified profile,2026-12-20
+169,Kid Cudi,Kid Cudi,https://www.grammy.com/artists/kid-cudi/3807/,1,Verified,2026-12-20
+170,Justin Quiles,,,,No verified profile,2026-12-20
+171,Bob Marley & The Wailers,,,,No verified profile,2026-12-20
+172,Stray Kids,,,,No verified profile,2026-12-20
+173,Anirudh Ravichander,,,,No verified profile,2026-12-20
+174,Ne-Yo,Ne-Yo,https://www.grammy.com/artists/ne-yo/5109/,3,Verified,2026-12-20
+175,Gucci Mane,Gucci Mane,https://www.grammy.com/artists/gucci-mane/251784/,0,Verified,2026-12-20
+176,ROSALÍA,ROSALÍA,https://www.grammy.com/artists/rosalia/251995/,2,Verified,2026-12-20
+177,Charli xcx,Charli XCX,https://www.grammy.com/artists/charli-xcx/18360/,3,Verified,2026-12-20
+178,Joji,,,,No verified profile,2026-12-20
+179,Fall Out Boy,Fall Out Boy,https://www.grammy.com/artists/fall-out-boy/14688/,0,Verified,2026-12-20
+180,PARTYNEXTDOOR,,,,No verified profile,2026-12-20
+181,Jorge & Mateus,,,,No verified profile,2026-12-20
+182,Offset,Offset,https://www.grammy.com/artists/offset/32424/,0,Verified,2026-12-20
+183,Panic! At The Disco,Panic At The Disco,https://www.grammy.com/artists/panic-disco/7935/,0,Verified,2026-12-20
+184,Tame Impala,Tame Impala,https://www.grammy.com/artists/tame-impala/18245/,2,Verified,2026-12-20
+185,Quevedo,,,,No verified profile,2026-12-20
+186,Morat,,,,No verified profile,2026-12-20
+187,Zara Larsson,Zara Larsson,https://www.grammy.com/artists/zara-larsson/61319/,0,Verified,2026-12-20
+188,Tito Double P,Tito Double P,https://www.grammy.com/artists/tito-double-p/,0,Verified,2026-12-20
+189,Jul,,,,No verified profile,2026-12-20
+190,2Pac,2Pac,https://www.grammy.com/artists/2pac/7233/,0,Verified,2026-12-20
+191,Gorillaz,Gorillaz,https://www.grammy.com/artists/gorillaz/10597/,1,Verified,2026-12-20
+192,Lewis Capaldi,Lewis Capaldi,https://www.grammy.com/artists/lewis-capaldi/251691/,0,Verified,2026-12-20
+193,Grupo Frontera,Grupo Frontera,https://www.grammy.com/artists/grupo-frontera/61551/,0,Verified,2026-12-20
+194,Camilo,Camilo,https://www.grammy.com/artists/camilo/287164/,0,Verified,2026-12-20
+195,Lenny Tavárez,,,,No verified profile,2026-12-20
+196,2 Chainz,2 Chainz,https://www.grammy.com/artists/tauheed-epps/7645/,1,Verified,2026-12-20
+197,NF,,,,No verified profile,2026-12-20
+198,Bryson Tiller,Bryson Tiller,https://www.grammy.com/artists/bryson-tiller/20036/,0,Verified,2026-12-20
+199,Rels B,,,,No verified profile,2026-12-20
+200,Roddy Ricch,Roddy Ricch,https://www.grammy.com/artists/rodrick-moore/34887/,1,Verified,2026-12-20
+201,Guns N' Roses,Guns N’ Roses,https://www.grammy.com/artists/guns-n-roses/7805/,0,Verified,2026-12-20
+202,Mariah Carey,Mariah Carey,https://www.grammy.com/artists/mariah-carey/856/,5,Verified,2026-12-20
+203,Noah Kahan,Noah Kahan,https://www.grammy.com/artists/noah-kahan/54009/,0,Verified,2026-12-20
+204,Megan Thee Stallion,Megan Thee Stallion,https://www.grammy.com/artists/megan-pete/35996/,3,Verified,2026-12-20
+205,Christian Nodal,Christian Nodal,https://www.grammy.com/artists/christian-nodal/287422/,0,Verified,2026-12-20
+206,Brent Faiyaz,Brent Faiyaz,https://www.grammy.com/artists/brent-faiyaz/187316/,0,Verified,2026-12-20
+207,Martin Garrix,,,,No verified profile,2026-12-20
+208,Banda MS de Sergio Lizárraga,,,,No verified profile,2026-12-20
+209,Pink Floyd,Pink Floyd,https://www.grammy.com/artists/pink-floyd/15905/,1,Verified,2026-12-20
+210,mgk,Machine Gun Kelly,https://www.grammy.com/artists/machine-gun-kelly/51936/,0,Verified,2026-12-20
+211,Wisin & Yandel,Wisin y Yandel,https://www.grammy.com/artists/wisin-y-yandel/16389/,1,Verified,2026-12-20
+212,Dr. Dre,Dr. Dre,https://www.grammy.com/artists/dr-dre/2199/,7,Verified,2026-12-20
+213,Mora,Mora,https://www.grammy.com/artists/mora/52001/,0,Verified,2026-12-20
+214,Cigarettes After Sex,,,,No verified profile,2026-12-20
+215,Childish Gambino,Childish Gambino,https://www.grammy.com/artists/childish-gambino/18365/,5,Verified,2026-12-20
+216,Wisin,,,,No verified profile,2026-12-20
+217,Major Lazer,Major Lazer,https://www.grammy.com/artists/major-lazer/38620/,0,Verified,2026-12-20
+218,John Mayer,John Mayer,https://www.grammy.com/artists/john-mayer/14891/,7,Verified,2026-12-20
+219,Miguel,Miguel,https://www.grammy.com/artists/miguel/4571/,1,Verified,2026-12-20
+220,Lil Nas X,Lil Nas X,https://www.grammy.com/artists/montero-lamar-hill/251875/,2,Verified,2026-12-20
+221,System Of A Down,System Of A Down,https://www.grammy.com/artists/system-down/6694/,1,Verified,2026-12-20
+222,Logic,Logic,https://www.grammy.com/artists/sir-robert-bryson-hall-ii/32370/,0,Verified,2026-12-20
+223,ABBA,ABBA,https://www.grammy.com/artists/abba/38599/,0,Verified,2026-12-20
+224,Becky G,,,,No verified profile,2026-12-20
+225,Yandel,Yandel,https://www.grammy.com/artists/yandel/61534/,1,Verified,2026-12-20
+226,Enrique Iglesias,Enrique Iglesias,https://www.grammy.com/artists/enrique-iglesias/13583/,1,Verified,2026-12-20
+227,Lil Yachty,Lil Yachty,https://www.grammy.com/artists/lil-yachty/19847/,0,Verified,2026-12-20
+228,Luis R Conriquez,,,,No verified profile,2026-12-20
+229,Zion & Lennox,,,,No verified profile,2026-12-20
+230,5 Seconds of Summer,,,,No verified profile,2026-12-20
+231,Jack Harlow,Jack Harlow,https://www.grammy.com/artists/jack-harlow/287276/,0,Verified,2026-12-20
+232,TWICE,,,,No verified profile,2026-12-20
+233,Ñengo Flow,,,,No verified profile,2026-12-20
+234,Ava Max,,,,No verified profile,2026-12-20
+235,ZAYN,,,,No verified profile,2026-12-20
+236,Michael Bublé,Michael Bublé,https://www.grammy.com/artists/michael-buble/2074/,5,Verified,2026-12-20
+237,Macklemore,Macklemore,https://www.grammy.com/artists/ben-haggerty/17984/,4,Verified,2026-12-20
+238,Anne-Marie,Anne-Marie,https://www.grammy.com/artists/anne-marie/53852/,0,Verified,2026-12-20
+239,The Rolling Stones,Rolling Stones,https://www.grammy.com/artists/rolling-stones/8331/,4,Verified,2026-12-20
+240,Frank Sinatra,Frank Sinatra,https://www.grammy.com/artists/frank-sinatra/6581/,9,Verified,2026-12-20
+241,Robin Schulz,Robin Schulz,https://www.grammy.com/artists/robin-schulz/18684/,0,Verified,2026-12-20
+242,Bryant Myers,,,,No verified profile,2026-12-20
+243,Gusttavo Lima,,,,No verified profile,2026-12-20
+244,Eladio Carrion,,,,No verified profile,2026-12-20
+245,Grupo Firme,,,,No verified profile,2026-12-20
+246,Amitabh Bhattacharya,,,,No verified profile,2026-12-20
+247,Alicia Keys,Alicia Keys,https://www.grammy.com/artists/alicia-keys/12104/,17,Verified,2026-12-20
+248,Kesha,Kesha,https://www.grammy.com/artists/kesha/187816/,0,Verified,2026-12-20
+249,LAUV,,,,No verified profile,2026-12-20
+250,Madonna,Madonna,https://www.grammy.com/artists/madonna/5068/,7,Verified,2026-12-20
+251,Reik,,,,No verified profile,2026-12-20
+252,John Legend,John Legend,https://www.grammy.com/artists/john-legend/16994/,13,Verified,2026-12-20
+253,Meghan Trainor,Meghan Trainor,https://www.grammy.com/artists/meghan-trainor/18740/,1,Verified,2026-12-20
+254,Lil Tecca,,,,No verified profile,2026-12-20
+255,Lorde,Lorde,https://www.grammy.com/artists/lorde/17976/,2,Verified,2026-12-20
+256,MC Ryan SP,,,,No verified profile,2026-12-20
+257,Chris Stapleton,Chris Stapleton,https://www.grammy.com/artists/chris-stapleton/15418/,12,Verified,2026-12-20
+258,French Montana,Karim Kharbouch,https://www.grammy.com/artists/karim-kharbouch/19122/,0,Verified,2026-12-20
+259,Melanie Martinez,,,,No verified profile,2026-12-20
+260,Elvis Presley,Elvis Presley,https://www.grammy.com/artists/elvis-presley/6033/,3,Verified,2026-12-20
+261,Rick Ross,Rick Ross,https://www.grammy.com/artists/rick-ross/17331/,0,Verified,2026-12-20
+262,Cris MJ,,,,No verified profile,2026-12-20
+263,Zedd,Zedd,https://www.grammy.com/artists/zedd/18186/,1,Verified,2026-12-20
+264,Paramore,Paramore,https://www.grammy.com/artists/paramore/7833/,2,Verified,2026-12-20
+265,Chance the Rapper,Chance the Rapper,https://www.grammy.com/artists/chancelor-bennett/19614/,3,Verified,2026-12-20
+266,Ninho,,,,No verified profile,2026-12-20
+267,blackbear,,,,No verified profile,2026-12-20
+268,Creedence Clearwater Revival,,,,No verified profile,2026-12-20
+269,T-Pain,T-Pain,https://www.grammy.com/artists/t-pain/6998/,2,Verified,2026-12-20
+270,Jung Kook,Jungkook,https://www.grammy.com/artists/jungkook/287325/,0,Verified,2026-12-20
+271,Skrillex,Skrillex,https://www.grammy.com/artists/skrillex/6363/,9,Verified,2026-12-20
+272,DJ Khaled,DJ Khaled,https://www.grammy.com/artists/dj-khaled/1860/,1,Verified,2026-12-20
+273,Wizkid,Wizkid,https://www.grammy.com/artists/wizkid/20080/,1,Verified,2026-12-20
+274,Oasis,Oasis,https://www.grammy.com/artists/oasis/8322/,0,Verified,2026-12-20
+275,Christina Aguilera,Christina Aguilera,https://www.grammy.com/artists/christina-aguilera/1097/,5,Verified,2026-12-20
+276,Slipknot,Slipknot,https://www.grammy.com/artists/slipknot/8390/,1,Verified,2026-12-20
+277,Irshad Kamil,,,,No verified profile,2026-12-20
+278,Little Mix,,,,No verified profile,2026-12-20
+279,Beéle,,,,No verified profile,2026-12-20
+280,The Notorious B.I.G.,Notorious B.I.G.,https://www.grammy.com/artists/notorious-big/5241/,0,Verified,2026-12-20
+281,Mitski,Mitski Miyawaki,https://www.grammy.com/artists/mitski-miyawaki/,0,Verified,2026-12-20
+282,Tainy,Tainy,https://www.grammy.com/artists/tainy/243564/,3,Verified,2026-12-20
+283,Zé Neto & Cristiano,,,,No verified profile,2026-12-20
+284,Rammstein,Rammstein,https://www.grammy.com/artists/rammstein/10702/,0,Verified,2026-12-20
+285,Labrinth,Labrinth,https://www.grammy.com/artists/labrinth/19143/,0,Verified,2026-12-20
+286,Chencho Corleone,Chencho Corleone,https://www.grammy.com/artists/chencho-corleone/51673/,0,Verified,2026-12-20
+287,Darell,,,,No verified profile,2026-12-20
+288,Bon Jovi,Bon Jovi,https://www.grammy.com/artists/bon-jovi/15794/,1,Verified,2026-12-20
+289,The Killers,The Killers,https://www.grammy.com/artists/killers/8297/,0,Verified,2026-12-20
+290,blink-182,Blink-182,https://www.grammy.com/artists/blink-182/20104/,0,Verified,2026-12-20
+291,Summer Walker,Summer Walker,https://www.grammy.com/artists/summer-walker/52213/,0,Verified,2026-12-20
+292,Jhené Aiko,Jhené Aiko,https://www.grammy.com/artists/jhene-aiko/18275/,0,Verified,2026-12-20
+293,Kehlani,Kehlani,https://www.grammy.com/artists/kehlani/19118/,2,Verified,2026-12-20
+294,Clean Bandit,Clean Bandit,https://www.grammy.com/artists/clean-bandit/18807/,1,Verified,2026-12-20
+295,David Bowie,David Bowie,https://www.grammy.com/artists/david-bowie/4819/,5,Verified,2026-12-20
+296,U2,U2,https://www.grammy.com/artists/u2/7858/,22,Verified,2026-12-20
+297,Aventura,,,,No verified profile,2026-12-20
+298,Foo Fighters,Foo Fighters,https://www.grammy.com/artists/foo-fighters/14694/,15,Verified,2026-12-20
+299,The 1975,,,,No verified profile,2026-12-20
+300,Maria Becerra,,,,No verified profile,2026-12-20
+301,Plan B,,,,No verified profile,2026-12-20
+302,Steve Lacy,Steve Lacy,https://www.grammy.com/artists/steve-lacy-moya/19144/,1,Verified,2026-12-20
+303,De La Ghetto,,,,No verified profile,2026-12-20
+304,Troye Sivan,Troye Sivan,https://www.grammy.com/artists/troye-sivan/54138/,0,Verified,2026-12-20
+305,Conan Gray,,,,No verified profile,2026-12-20
+306,Ludacris,Ludacris,https://www.grammy.com/artists/ludacris/4060/,3,Verified,2026-12-20
+307,Burna Boy,Burna Boy,https://www.grammy.com/artists/burna-boy/251682/,1,Verified,2026-12-20
+308,Danny Ocean,,,,No verified profile,2026-12-20
+309,Meek Mill,Meek Mill,https://www.grammy.com/artists/meek-mill/251911/,0,Verified,2026-12-20
+310,My Chemical Romance,,,,No verified profile,2026-12-20
+311,Alessia Cara,Alessia Cara,https://www.grammy.com/artists/alessia-cara/186976/,1,Verified,2026-12-20
+312,Vishal-Shekhar,,,,No verified profile,2026-12-20
+313,Paulo Londra,,,,No verified profile,2026-12-20
+314,La Arrolladora Banda El Limón De Rene Camacho,La Arrolladora Banda El Limón,https://www.grammy.com/artists/la-arrolladora-banda-el-limon/8299/,0,Verified,2026-12-20
+315,Yeat,,,,No verified profile,2026-12-20
+316,Matheus & Kauan,,,,No verified profile,2026-12-20
+317,Alok,,,,No verified profile,2026-12-20
+318,Bring Me The Horizon,Bring Me The Horizon,https://www.grammy.com/artists/bring-me-horizon/252091/,0,Verified,2026-12-20
+319,Central Cee,,,,No verified profile,2026-12-20
+320,League of Legends,,,,No verified profile,2026-12-20
+321,Mac DeMarco,,,,No verified profile,2026-12-20
+322,Benson Boone,Benson Boone,https://www.grammy.com/artists/benson-boone/57823/,0,Verified,2026-12-20
+323,Dalex,,,,No verified profile,2026-12-20
+324,Nickelback,Nickelback,https://www.grammy.com/artists/nickelback/7471/,0,Verified,2026-12-20
+325,Marc Anthony,Marc Anthony,https://www.grammy.com/artists/marc-anthony/448/,4,Verified,2026-12-20
+326,Maná,Mana,https://www.grammy.com/artists/mana/8434/,4,Verified,2026-12-20
+327,Led Zeppelin,Led Zeppelin,https://www.grammy.com/artists/led-zeppelin/7821/,1,Verified,2026-12-20
+328,Måneskin,Måneskin,https://www.grammy.com/artists/maneskin/52284/,0,Verified,2026-12-20
+329,Florida Georgia Line,Florida Georgia Line,https://www.grammy.com/artists/florida-georgia-line/243646/,0,Verified,2026-12-20
+330,Luis Fonsi,Luis Fonsi,https://www.grammy.com/artists/luis-fonsi/3346/,0,Verified,2026-12-20
+331,RAYE,RAYE,https://www.grammy.com/artists/rachel-keen/58098/,0,Verified,2026-12-20
+332,Neton Vega,,,,No verified profile,2026-12-20
+333,Gracie Abrams,Gracie Abrams,https://www.grammy.com/artists/gracie-abrams/53843/,0,Verified,2026-12-20
+334,Timbaland,Timbaland,https://www.grammy.com/artists/tim-mosley/14404/,4,Verified,2026-12-20
+335,Jeremih,Jeremih,https://www.grammy.com/artists/jeremih/19099/,0,Verified,2026-12-20
+336,The Lumineers,The Lumineers,https://www.grammy.com/artists/lumineers/14762/,0,Verified,2026-12-20
+337,Oscar Maydon,,,,No verified profile,2026-12-20
+338,Anderson .Paak,Anderson .Paak,https://www.grammy.com/artists/anderson-paak/19926/,9,Verified,2026-12-20
+339,Chase Atlantic,,,,No verified profile,2026-12-20
+340,Julión Álvarez y su Norteño Banda,Julión Álvarez Y Su Norteño Banda,https://www.grammy.com/artists/julion-alvarez-y-su-norteno-banda/33180/,0,Verified,2026-12-20
+341,Prince Royce,,,,No verified profile,2026-12-20
+342,Bastille,Bastille,https://www.grammy.com/artists/bastille/18796/,0,Verified,2026-12-20
+343,Sfera Ebbasta,,,,No verified profile,2026-12-20
+344,Florence + The Machine,Florence & The Machine,https://www.grammy.com/artists/florence-machine/15810/,0,Verified,2026-12-20
+345,YG,YG,https://www.grammy.com/artists/keenon-daequan-ray-jackson/38589/,0,Verified,2026-12-20
+346,Alejandro Sanz,Alejandro Sanz,https://www.grammy.com/artists/alejandro-sanz/6144/,4,Verified,2026-12-20
+347,Lil Tjay,,,,No verified profile,2026-12-20
+348,GIVĒON,Givēon,https://www.grammy.com/artists/giveon/287256/,0,Verified,2026-12-20
+349,Billy Joel,Billy Joel,https://www.grammy.com/artists/billy-joel/12071/,5,Verified,2026-12-20
+350,Luke Bryan,,,,No verified profile,2026-12-20
+351,Muse,Muse,https://www.grammy.com/artists/muse/13100/,2,Verified,2026-12-20
+352,Jonas Blue,,,,No verified profile,2026-12-20
+353,Teddy Swims,Teddy Swims,https://www.grammy.com/artists/teddy-swims/58158/,0,Verified,2026-12-20
+354,Juanes,Juanes,https://www.grammy.com/artists/juanes/9195/,4,Verified,2026-12-20
+355,Jennifer Lopez,Jennifer Lopez,https://www.grammy.com/artists/jennifer-lopez/14846/,0,Verified,2026-12-20
+356,Cartel De Santa,,,,No verified profile,2026-12-20
+357,T.I.,T.I.,https://www.grammy.com/artists/ti/6720/,3,Verified,2026-12-20
+358,Gabito Ballesteros,,,,No verified profile,2026-12-20
+359,El Alfa,,,,No verified profile,2026-12-20
+360,Alka Yagnik,,,,No verified profile,2026-12-20
+361,Blessd,,,,No verified profile,2026-12-20
+362,NATTI NATASHA,,,,No verified profile,2026-12-20
+363,Bruce Springsteen,Bruce Springsteen,https://www.grammy.com/artists/bruce-springsteen/6389/,20,Verified,2026-12-20
+364,Alfredo Olivas,,,,No verified profile,2026-12-20
+365,Jonas Brothers,Jonas Brothers,https://www.grammy.com/artists/jonas-brothers/10608/,0,Verified,2026-12-20
+366,Hans Zimmer,Hans Zimmer,https://www.grammy.com/artists/hans-zimmer/15721/,5,Verified,2026-12-20
+367,Julia Michaels,Julia Michaels,https://www.grammy.com/artists/julia-michaels/188121/,0,Verified,2026-12-20
+368,Deftones,Deftones,https://www.grammy.com/artists/deftones/7145/,1,Verified,2026-12-20
+369,Clairo,Clairo,https://www.grammy.com/artists/clairo/57848/,0,Verified,2026-12-20
+370,Whitney Houston,Whitney Houston,https://www.grammy.com/artists/whitney-houston/3899/,6,Verified,2026-12-20
+371,Tove Lo,Tove Lo,https://www.grammy.com/artists/tove-lo/19251/,0,Verified,2026-12-20
+372,DJ Luian,,,,No verified profile,2026-12-20
+373,Amy Winehouse,Amy Winehouse,https://www.grammy.com/artists/amy-winehouse/15694/,6,Verified,2026-12-20
+374,TV Girl,,,,No verified profile,2026-12-20
+375,Tanishk Bagchi,,,,No verified profile,2026-12-20
+376,Dave,Dave,https://www.grammy.com/artists/dave/19643/,0,Verified,2026-12-20
+377,Avril Lavigne,Avril Lavigne,https://www.grammy.com/artists/avril-lavigne/9267/,0,Verified,2026-12-20
+378,Lost Frequencies,,,,No verified profile,2026-12-20
+379,Kings of Leon,Kings Of Leon,https://www.grammy.com/artists/kings-leon/7815/,4,Verified,2026-12-20
+380,Joan Sebastian,Joan Sebastian,https://www.grammy.com/artists/joan-sebastian/14170/,4,Verified,2026-12-20
+381,Alejandro Fernández,Alejandro Fernandez,https://www.grammy.com/artists/alejandro-fernandez/2536/,0,Verified,2026-12-20
+382,Glass Animals,Glass Animals,https://www.grammy.com/artists/glass-animals/38608/,0,Verified,2026-12-20
+383,Sachin-Jigar,,,,No verified profile,2026-12-20
+384,Fetty Wap,Fetty Wap,https://www.grammy.com/artists/fetty-wap/19017/,0,Verified,2026-12-20
+385,NAV,,,,No verified profile,2026-12-20
+386,Jack Johnson,Jack Johnson,https://www.grammy.com/artists/jack-johnson/3741/,0,Verified,2026-12-20
+387,SEVENTEEN,,,,No verified profile,2026-12-20
+388,The Script,,,,No verified profile,2026-12-20
+389,TINI,,,,No verified profile,2026-12-20
+390,Backstreet Boys,Backstreet Boys,https://www.grammy.com/artists/backstreet-boys/12933/,0,Verified,2026-12-20
+391,Jimin,Jimin,https://www.grammy.com/artists/jimin/287315/,0,Verified,2026-12-20
+392,Mambo Kingz,,,,No verified profile,2026-12-20
+393,NLE Choppa,,,,No verified profile,2026-12-20
+394,GIMS,,,,No verified profile,2026-12-20
+395,Calibre 50,Calibre 50,https://www.grammy.com/artists/calibre-50/243633/,0,Verified,2026-12-20
+396,Chappell Roan,Chappell Roan,https://www.grammy.com/artists/chappell-roan/56864/,1,Verified,2026-12-20
+397,Stevie Wonder,Stevie Wonder,https://www.grammy.com/artists/stevie-wonder/8257/,25,Verified,2026-12-20
+398,Juicy J,Juicy J,https://www.grammy.com/artists/juicy-j/18520/,0,Verified,2026-12-20
+399,Mark Ronson,Mark Ronson,https://www.grammy.com/artists/mark-ronson/17323/,9,Verified,2026-12-20
+400,Kelly Clarkson,Kelly Clarkson,https://www.grammy.com/artists/kelly-clarkson/11249/,3,Verified,2026-12-20
+401,The Offspring,,,,No verified profile,2026-12-20
+402,Bonez MC,,,,No verified profile,2026-12-20
+403,Bibi Blocksberg,,,,No verified profile,2026-12-20
+404,Milo j,Milo J,https://www.grammy.com/artists/milo-j/,0,Verified,2026-12-20
+405,Jay Wheeler,,,,No verified profile,2026-12-20
+406,felix jaehn,,,,No verified profile,2026-12-20
+407,Niall Horan,,,,No verified profile,2026-12-20
+408,6ix9ine,,,,No verified profile,2026-12-20
+409,Nate Dogg,Nate Dogg,https://www.grammy.com/artists/nate-dogg/15636/,0,Verified,2026-12-20
+410,Noriel,,,,No verified profile,2026-12-20
+411,Vicente Fernández,Vicente Fernandez,https://www.grammy.com/artists/vicente-fernandez/9037/,4,Verified,2026-12-20
+412,Three Days Grace,,,,No verified profile,2026-12-20
+413,Aerosmith,Aerosmith,https://www.grammy.com/artists/aerosmith/16289/,4,Verified,2026-12-20
+414,Bee Gees,Bee Gees,https://www.grammy.com/artists/bee-gees/7576/,5,Verified,2026-12-20
+415,Udit Narayan,,,,No verified profile,2026-12-20
+416,Piso 21,,,,No verified profile,2026-12-20
+417,Rod Wave,Rod Wave,https://www.grammy.com/artists/rodarius-green/61249/,0,Verified,2026-12-20
+418,Vance Joy,,,,No verified profile,2026-12-20
+419,Bon Iver,Bon Iver,https://www.grammy.com/artists/bon-iver/8342/,2,Verified,2026-12-20
+420,Eslabon Armado,,,,No verified profile,2026-12-20
+421,JENNIE,JENNIE,https://www.grammy.com/artists/jennie/,0,Verified,2026-12-20
+422,Russ,,,,No verified profile,2026-12-20
+423,Rae Sremmurd,,,,No verified profile,2026-12-20
+424,Jess Glynne,Jess Glynne,https://www.grammy.com/artists/jess-glynne/18434/,1,Verified,2026-12-20
+425,The Smiths,,,,No verified profile,2026-12-20
+426,Eagles,Eagles,https://www.grammy.com/artists/eagles/8213/,6,Verified,2026-12-20
+427,The Police,Police,https://www.grammy.com/artists/police/8039/,5,Verified,2026-12-20
+428,Phil Collins,Phil Collins,https://www.grammy.com/artists/phil-collins/1525/,8,Verified,2026-12-20
+429,The Strokes,The Strokes,https://www.grammy.com/artists/strokes/287788/,1,Verified,2026-12-20
+430,Atif Aslam,,,,No verified profile,2026-12-20
+431,Ovy On The Drums,Ovy On The Drums,https://www.grammy.com/artists/ovy-on-the-drums/54824/,1,Verified,2026-12-20
+432,Olivia Dean,Olivia Dean,https://www.grammy.com/artists/olivia-dean/61201/,1,Verified,2026-12-20
+433,Dire Straits,Dire Straits,https://www.grammy.com/artists/dire-straits/10580/,2,Verified,2026-12-20
+434,NewJeans,,,,No verified profile,2026-12-20
+435,Avenged Sevenfold,,,,No verified profile,2026-12-20
+436,Ricardo Arjona,Ricardo Arjona,https://www.grammy.com/artists/ricardo-arjona/82/,1,Verified,2026-12-20
+437,Los Ángeles Azules,Los Angeles Azules,https://www.grammy.com/artists/los-angeles-azules/18221/,0,Verified,2026-12-20
+438,Rex Orange County,,,,No verified profile,2026-12-20
+439,ScHoolboy Q,Schoolboy Q,https://www.grammy.com/artists/schoolboy-q/18108/,0,Verified,2026-12-20
+440,6LACK,6LACK,https://www.grammy.com/artists/6lack/186846/,0,Verified,2026-12-20
+441,Disclosure,Disclosure,https://www.grammy.com/artists/disclosure/18202/,0,Verified,2026-12-20
+442,Brytiago,,,,No verified profile,2026-12-20
+443,Alesso,Alesso,https://www.grammy.com/artists/alesso/17731/,0,Verified,2026-12-20
+444,RAF Camora,,,,No verified profile,2026-12-20
+445,Nelly,Nelly,https://www.grammy.com/artists/nelly/4788/,3,Verified,2026-12-20
+446,Mumford & Sons,Mumford & Sons,https://www.grammy.com/artists/mumford-sons/13099/,2,Verified,2026-12-20
+447,Kumaar,,,,No verified profile,2026-12-20
+448,Pearl Jam,Pearl Jam,https://www.grammy.com/artists/pearl-jam/8448/,1,Verified,2026-12-20
+449,Zion,,,,No verified profile,2026-12-20
+450,Ryan Castro,Ryan Castro,https://www.grammy.com/artists/ryan-castro/,0,Verified,2026-12-20
+451,Nelly Furtado,Nelly Furtado,https://www.grammy.com/artists/nelly-furtado/12610/,1,Verified,2026-12-20
+452,Wesley Safadão,,,,No verified profile,2026-12-20
+453,Disturbed,Disturbed,https://www.grammy.com/artists/disturbed/14678/,0,Verified,2026-12-20
+454,H.E.R.,H.E.R.,https://www.grammy.com/artists/her/243298/,5,Verified,2026-12-20
+455,Rita Ora,,,,No verified profile,2026-12-20
+456,Kevin Gates,,,,No verified profile,2026-12-20
+457,beabadoobee,,,,No verified profile,2026-12-20
+458,Karan Aujla,,,,No verified profile,2026-12-20
+459,Céline Dion,Celine Dion,https://www.grammy.com/artists/celine-dion/1762/,5,Verified,2026-12-20
+460,Bryan Adams,Bryan Adams,https://www.grammy.com/artists/bryan-adams/420/,1,Verified,2026-12-20
+461,ENHYPEN,,,,No verified profile,2026-12-20
+462,Dominic Fike,Dominic Fike,https://www.grammy.com/artists/dominic-fike/38073/,0,Verified,2026-12-20
+463,Ana Castela,,,,No verified profile,2026-12-20
+464,LANY,,,,No verified profile,2026-12-20
+465,Johnny Cash,Johnny Cash,https://www.grammy.com/artists/johnny-cash/8163/,13,Verified,2026-12-20
+466,B.o.B,B.o.B.,https://www.grammy.com/artists/bob/2900/,0,Verified,2026-12-20
+467,Jason Aldean,Jason Aldean,https://www.grammy.com/artists/jason-aldean/376/,0,Verified,2026-12-20
+468,Luan Santana,,,,No verified profile,2026-12-20
+469,KHEA,,,,No verified profile,2026-12-20
+470,Maiara & Maraisa,,,,No verified profile,2026-12-20
+471,Mc IG,,,,No verified profile,2026-12-20
+472,Tiago PZK,,,,No verified profile,2026-12-20
+473,Tom Odell,,,,No verified profile,2026-12-20
+474,Macklemore & Ryan Lewis,Macklemore & Ryan Lewis,https://www.grammy.com/artists/macklemore-ryan-lewis/17985/,3,Verified,2026-12-20
+475,Thomas Rhett,Thomas Rhett,https://www.grammy.com/artists/thomas-rhett/19963/,0,Verified,2026-12-20
+476,MØ,,,,No verified profile,2026-12-20
+477,Five Finger Death Punch,,,,No verified profile,2026-12-20
+478,Kane Brown,,,,No verified profile,2026-12-20
+479,Laufey,Laufey,https://www.grammy.com/artists/laufey/54021/,2,Verified,2026-12-20
+480,Grupo Menos É Mais,,,,No verified profile,2026-12-20
+481,Nicki Nicole,Nicki Nicole,https://www.grammy.com/artists/nicki-nicole/61387/,0,Verified,2026-12-20
+482,Moneybagg Yo,Moneybagg Yo,https://www.grammy.com/artists/moneybagg-yo/51998/,0,Verified,2026-12-20
+483,Magenta,,,,No verified profile,2026-12-20
+484,Ryan Lewis,Ryan Lewis,https://www.grammy.com/artists/ryan-lewis/17970/,4,Verified,2026-12-20
+485,Morad,,,,No verified profile,2026-12-20
+486,Calum Scott,,,,No verified profile,2026-12-20
+487,TOMORROW X TOGETHER,,,,No verified profile,2026-12-20
+488,Grupo Marca Registrada,,,,No verified profile,2026-12-20
+489,benny blanco,Benny Blanco,https://www.grammy.com/artists/benny-blanco/11722/,0,Verified,2026-12-20
+490,JID,J.I.D,https://www.grammy.com/artists/jid/251829/,0,Verified,2026-12-20
+491,YNW Melly,,,,No verified profile,2026-12-20
+492,Juan Gabriel,Juan Gabriel,https://www.grammy.com/artists/juan-gabriel/2140/,0,Verified,2026-12-20
+493,Los Temerarios,Los Temerarios,https://www.grammy.com/artists/los-temerarios/8311/,0,Verified,2026-12-20
+494,Jason Mraz,Jason Mraz,https://www.grammy.com/artists/jason-mraz/15569/,2,Verified,2026-12-20
+495,The Cure,Cure,https://www.grammy.com/artists/cure/10575/,2,Verified,2026-12-20
+496,The Marías,The Marías,https://www.grammy.com/artists/the-marias/52285/,0,Verified,2026-12-20
+497,Limp Bizkit,Limp Bizkit,https://www.grammy.com/artists/limp-bizkit/8431/,0,Verified,2026-12-20
+498,Korn,Korn,https://www.grammy.com/artists/korn/14750/,2,Verified,2026-12-20
+499,Omar Courtz,,,,No verified profile,2026-12-20

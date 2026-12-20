@@ -1,32 +1,52 @@
-# Award counts per artist from Wikidata (property P166 "award received", P1411 "nominated for"),
-# reached through the English Wikipedia article already confirmed for each artist.
+"""Refresh verified artist profiles using the Recording Academy's public pages."""
 from pathlib import Path
+import time
 
-import pandas as pd, requests, time
+import pandas as pd
+import requests
+from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
-loc = pd.read_csv(ROOT / 'artist_locations.csv', encoding='utf-8-sig')
-loc = loc[loc['Wikipedia article'].notna()]
-S = requests.Session(); S.headers['User-Agent'] = 'Group17-PDS-course-project/1.0 (university data science project)'
-res = {}
-urls = loc['Wikipedia article'].tolist()
-for i in range(0, len(urls), 80):
-    vals = ' '.join('<%s>' % u for u in urls[i:i+80])
-    q = '''SELECT ?a ?i (COUNT(DISTINCT ?aw) AS ?wins) (COUNT(DISTINCT ?nm) AS ?noms) WHERE { VALUES ?a { %s }
-      ?a schema:about ?i . OPTIONAL { ?i p:P166 ?aw } OPTIONAL { ?i p:P1411 ?nm } } GROUP BY ?a ?i''' % vals
-    for attempt in range(4):
-        r = S.post('https://query.wikidata.org/sparql', data={'query': q, 'format': 'json'}, timeout=90)
-        if r.status_code == 200: break
-        time.sleep(10)
-    for b in r.json()['results']['bindings']:
-        res[b['a']['value']] = (b['i']['value'].rsplit('/',1)[1], int(b['wins']['value']), int(b['noms']['value']))
-    time.sleep(2)
-loc['Wikidata item'] = loc['Wikipedia article'].map(lambda u: res.get(u, (None,))[0])
-loc['Awards'] = loc['Wikipedia article'].map(lambda u: res.get(u, (None,None,None))[1])
-loc['Nominations'] = loc['Wikipedia article'].map(lambda u: res.get(u, (None,None,None))[2])
-out = loc[['Artist ID','Artist Name','Wikipedia article','Wikidata item','Awards','Nominations']].copy()
-out['Collected on'] = pd.Timestamp.today().strftime('%Y-%m-%d')
-out.to_csv(ROOT / 'artist_awards.csv', index=False)
-print(out['Wikidata item'].isna().sum(), 'unmatched'); print(out.describe()); print((out.Awards==0).sum(), 'zero awards')
-print(out.sort_values('Awards', ascending=False).head(15)[['Artist Name','Awards','Nominations']])
-print(out[out['Wikidata item'].isna()]['Artist Name'].tolist())
+FILE = ROOT / 'artist_awards.csv'
+PREFIX = 'https://www.grammy.com/artists/'
+
+
+def read_grammy_profile(html):
+    """Read the artist heading and the official Wins counter."""
+    soup = BeautifulSoup(html, 'html.parser')
+    heading = soup.find('h1')
+    label = soup.find('p', string=lambda value: value and value.strip() == 'Wins')
+    if heading is None or label is None:
+        return None
+    count = label.find_next_sibling('p')
+    if count is None or not count.get_text(strip=True).isdigit():
+        return None
+    return heading.get_text(' ', strip=True), int(count.get_text(strip=True))
+
+
+def refresh():
+    # The CSV preserves the reviewed Academy profile links, including stage-name variants.
+    # An artist without a verified profile stays unavailable.
+    records = pd.read_csv(FILE)
+    for index, row in records.iterrows():
+        url = row['Grammy artist URL']
+        if pd.isna(url) or not url.startswith(PREFIX):
+            continue
+        try:
+            response = requests.get(url, timeout=30)
+            response.raise_for_status()
+            response.encoding = 'utf-8'
+            profile = read_grammy_profile(response.text)
+            if profile is not None and profile[0] == row['Grammy artist name']:
+                records.loc[index, 'Grammy wins'] = profile[1]
+                records.loc[index, 'Collected on'] = pd.Timestamp.today().strftime('%Y-%m-%d')
+            else:
+                print('Profile changed:', row['Artist Name'])
+        except requests.RequestException:
+            print('Could not refresh:', row['Artist Name'])
+        time.sleep(1)
+    records.to_csv(FILE, index=False)
+
+
+if __name__ == '__main__':
+    refresh()

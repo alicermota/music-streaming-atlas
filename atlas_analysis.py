@@ -71,14 +71,13 @@ def fit_profiles(artists):
 
 
 def merge_awards(artists, awards):
-    records = awards.loc[awards['Wikidata item'].notna()].copy()
-    # Q205352 refers to the duo Zion & Lennox, not the solo artist Zion.
-    # Exclude any other shared item until it can be verified.
-    wrong_duo_match = records['Artist ID'].eq(449) & records['Wikidata item'].eq('Q205352')
-    records = records.loc[~wrong_duo_match]
-    records = records.loc[~records['Wikidata item'].duplicated(keep=False)]
+    # Only unique Academy profiles with a verified numeric Wins counter are usable.
+    records = awards.loc[awards['Grammy artist URL'].str.startswith(
+        'https://www.grammy.com/artists/', na=False)].copy()
+    records = records.loc[~records['Grammy artist URL'].duplicated(keep=False)]
+    records = records.rename(columns={'Grammy wins': 'Awards'})
     joined = artists.merge(
-        records[['Artist ID', 'Wikidata item', 'Awards', 'Nominations']],
+        records[['Artist ID', 'Grammy artist URL', 'Awards']],
         on='Artist ID', how='left', validate='one_to_one'
     )
     joined['Awards'] = joined['Awards'].where(joined['Awards'].ge(0))

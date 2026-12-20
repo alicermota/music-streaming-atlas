@@ -10,6 +10,7 @@ from urllib.parse import urljoin
 import pandas as pd
 from bs4 import BeautifulSoup
 from atlas_analysis import fit_profiles, merge_awards
+from collect_awards import read_grammy_profile
 
 HERE = Path(__file__).resolve().parent
 
@@ -48,12 +49,19 @@ class AtlasTests(unittest.TestCase):
     def test_awards_distinguish_zero_and_unavailable(self):
         artists = pd.DataFrame({'Artist ID': [229, 449, 1000], 'Career Length': [20, 20, 0],
                                 'Debut Year': [2006, 2006, 2026], 'Total Streams (billions)': [10, 4, 2]})
-        records = pd.DataFrame({'Artist ID': [229, 449, 1000], 'Wikidata item': ['Q205352', 'Q205352', 'Q1'],
-                                'Awards': [0, 0, 1], 'Nominations': [0, 0, 2]})
+        records = pd.DataFrame({'Artist ID': [229, 449, 1000],
+                                'Grammy artist URL': ['https://www.grammy.com/artists/a/1/', None,
+                                                      'https://www.grammy.com/artists/b/2/'],
+                                'Grammy wins': [0, None, 1]})
         table = merge_awards(artists, records)
         self.assertEqual(table['Awards status'].tolist(), ['Zero on record', 'Unavailable', 'At least one on record'])
         self.assertEqual(table.loc[0, 'Awards per year'], 0)
         self.assertTrue(pd.isna(table.loc[2, 'Awards per year']))
+
+    def test_grammy_profile_reads_wins_only(self):
+        html = '<h1>Artist</h1><div><p>Wins</p><p>3</p></div><div><p>Nominations</p><p>12</p></div>'
+        self.assertEqual(read_grammy_profile(html), ('Artist', 3))
+        self.assertIsNone(read_grammy_profile('<h1>Artist</h1><p>Nominations</p><p>12</p>'))
 
     def test_profiles_compare_both_counts(self):
         artists = pd.DataFrame({'Artist ID': range(15), 'Artist Name': [f'Artist {i}' for i in range(15)],
