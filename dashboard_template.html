@@ -5,106 +5,143 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music Streaming Atlas — Group 17</title>
 <style>
-:root{color-scheme:dark;--bg:#101520;--surface:#181f2d;--raised:#202b3c;--line:#303d52;--ink:#f0f3fb;--muted:#a9b5c8;--accent:#62e1ac}
+/* FONT_FACES */
+:root{color-scheme:dark;--ground:#1c1c1c;--surface:#232323;--raised:#2e2e2e;--white:#fff;--muted:rgba(255,255,255,.75);--rule:rgba(255,255,255,.14);
+  --lilac:#968ef1;--coral:#eb7d81;--lime:#c9f56c;--ice:#a9e6ff;
+  --display:"Archivo","Arial Black",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+body{--key:var(--lilac);--glow:#422e8e;--glow-rest:#2e2454;
+  --field:#1c1c1c 0 6%,#2e2454 12%,#5b4be6 22%,#968ef1 30%,#6f9a3c 40%,#b9eec9 50%,#f0d98a 56%,#b9eec9 62%,#6f9a3c 72%,#5b4be6 82%,#2e2454 92%,#1c1c1c 100%}
+body[data-theme=coral]{--key:var(--coral);--glow:#8f3842;--glow-rest:#382124;
+  --field:#1c1c1c 0 6%,#4a1c24 12%,#b8434f 22%,#eb7d81 32%,#968ef1 44%,#d3f1fb 54%,#968ef1 64%,#eb7d81 76%,#b8434f 86%,#4a1c24 94%,#1c1c1c 100%}
+body[data-theme=lime]{--key:var(--lime);--glow:#526527;--glow-rest:#303621;
+  --field:#1c1c1c 0 6%,#303621 12%,#5f8a2a 22%,#c9f56c 32%,#5b6bf0 46%,#a9e6ff 56%,#5b6bf0 66%,#c9f56c 78%,#5f8a2a 88%,#303621 95%,#1c1c1c 100%}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;background:var(--ground);color:var(--muted);font:15px/1.47 var(--body)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;transition:background .6s linear;
+  background:radial-gradient(60vw 46vh at 100% 100%,var(--glow-rest),transparent 70%),radial-gradient(40vw 34vh at 0 100%,var(--glow-rest),transparent 70%)}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
-a{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a{color:var(--key)}
+:focus-visible{outline:2px solid var(--white);outline-offset:2px}
 h1,h2,h3,p{margin:0}
-.app{display:grid;grid-template-columns:216px minmax(0,1fr);min-height:100vh}
-aside{border-right:1px solid var(--line);padding:26px 16px;background:#141b28;position:sticky;top:0;height:100vh}
-.brand{font-weight:750;font-size:19px;line-height:1.24;letter-spacing:-.04em}
-.brand small{display:block;font-size:12px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:4px}
-nav{display:grid;gap:4px;margin-top:34px}
-nav button{border:0;background:transparent;text-align:left;padding:9px 11px;border-radius:8px;color:var(--muted)}
-nav button:hover{color:var(--ink)}
-nav button[aria-current="page"]{color:var(--ink);background:var(--raised);font-weight:650}
-main{min-width:0;padding:26px 30px 46px;max-width:1560px}
-h1{font-size:clamp(26px,3.2vw,40px);letter-spacing:-.05em;line-height:1.08}
-h2{font-size:17px;letter-spacing:-.02em}
-.subtitle{color:var(--muted);margin:6px 0 18px;max-width:75ch}
+.display,h1,h2,.metric strong,.brand,.rowname,.row-select,.details h2{font-family:var(--display);font-weight:900;font-stretch:125%;letter-spacing:-.01em;color:var(--key)}
+.app{position:relative;z-index:1;display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+aside{padding:26px 18px;position:sticky;top:0;height:100vh;border-right:1px solid var(--rule)}
+.brand{font-style:italic;font-stretch:75%;text-transform:uppercase;font-size:27px;line-height:.92;letter-spacing:-.02em}
+.brand small{display:block;font:500 12px/1.3 var(--body);font-style:normal;text-transform:none;letter-spacing:0;color:var(--muted);margin-top:10px}
+nav{display:grid;gap:8px;margin-top:34px;justify-items:start}
+nav button,.seg button{border:0;background:var(--raised);padding:9px 16px;border-radius:999px;color:var(--white);font-weight:600;font-size:14px;text-align:left}
+nav button:hover,.seg button:hover{background:#3a3a3a}
+nav button[aria-current="page"],.seg button[aria-pressed="true"]{background:var(--key);color:var(--ground)}
+main{min-width:0;padding:0 30px 56px;max-width:1560px}
+.hero{position:relative;margin:0 -30px 24px;padding:158px 30px 6px;text-align:center}
+.art{position:absolute;inset:0 0 auto 0;height:190px;overflow:hidden;pointer-events:none;mask-image:linear-gradient(#000 42%,transparent 96%)}
+.field{position:absolute;left:-6%;right:-6%;top:-70px;height:230px;filter:blur(13px) saturate(1.15);transform-origin:50% 0;
+  background:radial-gradient(ellipse 62% 150% at 50% -18%,var(--field));animation:pulse 5.4s ease-in-out infinite alternate}
+.grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero>h1,.hero>p{position:relative;z-index:1}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.07,1.22)}}
+@media(prefers-reduced-motion:reduce){.field{animation:none}}
+h1{font-size:clamp(30px,4.2vw,52px);line-height:1.04}
+h2{font-size:17px;line-height:1.2}
+.subtitle{color:var(--key);margin:10px auto 0;max-width:62ch;font-size:16px}
 .muted{color:var(--muted)}
-.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.metric,.card,.filters{background:var(--surface);border:1px solid var(--line);border-radius:11px}
-.metric{padding:11px 14px}
-.metric span{display:block;color:var(--muted);font-size:12px}
-.metric strong{font-size:23px;line-height:1.15;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.filters{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(4,minmax(110px,1fr)) auto auto;gap:10px;align-items:end;padding:12px;margin-bottom:14px}
-label{display:grid;gap:4px;color:var(--muted);font-size:12px}
-input[type=search],select,.secondary{padding:8px 10px;border:1px solid var(--line);background:#121927;border-radius:7px;min-width:0;width:100%}
-.secondary{width:auto;color:var(--ink)}
-.secondary:disabled{opacity:.42;cursor:default}
-.check{display:flex;align-items:center;gap:7px;padding:8px 2px;color:var(--ink);font-size:13px;white-space:nowrap}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:14px;align-items:start}
-.stack{display:grid;gap:14px;min-width:0}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.metric,.card,.filters{background:var(--surface);border-radius:12px}
+.metric{padding:14px 16px 12px}
+.metric span{display:block;font-size:12px;letter-spacing:.04em}
+.metric strong{display:block;font-size:30px;line-height:1.15;font-stretch:90%;font-variant-numeric:tabular-nums;white-space:nowrap}
+.filters{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(5,minmax(105px,1fr)) auto auto;gap:10px;align-items:end;padding:14px;margin-bottom:16px}
+label{display:grid;gap:5px;font-size:12px;letter-spacing:.04em}
+input[type=search],select{padding:9px 14px;border:0;background:var(--raised);border-radius:999px;min-width:0;width:100%;color:var(--white)}
+input[type=checkbox]{accent-color:var(--key);width:16px;height:16px}
+.secondary{padding:9px 18px;border:0;border-radius:999px;background:var(--white);color:var(--ground);font-weight:700;width:auto}
+.secondary:disabled{opacity:.3;cursor:default}
+.check{display:flex;align-items:center;gap:7px;padding:9px 2px;color:var(--white);font-size:13px;letter-spacing:0;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.stack{display:grid;gap:16px;min-width:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{min-width:0;overflow:hidden}
-.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 15px;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.seg{display:flex;gap:2px}
-.seg button{border:0;background:transparent;padding:5px 10px;border-radius:7px;color:var(--muted);font-size:13px}
-.seg button[aria-pressed="true"]{color:var(--ink);background:var(--raised);font-weight:650}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px 12px;flex-wrap:wrap}
+.card-head .muted{font-size:13px}
+.seg{display:flex;gap:6px}
+.seg button{padding:6px 14px;font-size:13px}
 .chart{width:100%;height:380px}
 .chart.tall{height:470px}
-.note{padding:10px 15px 13px;color:var(--muted);font-size:13px}
-.note strong{color:var(--ink)}
-.finding{padding:13px 15px;font-size:14px}
-.finding strong{color:var(--accent)}
+.note{padding:8px 18px 16px;font-size:13px}
+.note strong{color:var(--key)}
+.finding{padding:26px 28px;text-align:center;font-family:var(--display);font-stretch:125%;font-weight:450;font-size:21px;line-height:1.3;color:var(--key);letter-spacing:.01em}
+.finding strong{font-weight:900;letter-spacing:-.01em}
+.finding.small{text-align:left;font-size:15px;padding:4px 18px 12px}
 .table-scroll{overflow:auto}
 table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
-th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line)}
-th{color:var(--muted);font-size:11px;font-weight:650;background:#151c2a}
-th button{border:0;background:none;padding:0;color:inherit;font-weight:inherit;font-size:inherit}
-th button:hover{color:var(--ink)}
+th,td{text-align:left;padding:10px 12px;border-top:1px solid color-mix(in srgb,var(--key) 45%,transparent)}
+td{color:var(--white)}
+th{font-size:12px;font-weight:600;letter-spacing:.05em;border-top:0;padding-top:4px}
+th button{border:0;background:none;padding:0;color:inherit;font-weight:inherit;font-size:inherit;letter-spacing:inherit}
+th button:hover{color:var(--white)}
+td:first-child,th:first-child{padding-left:18px}
+td:last-child,th:last-child{padding-right:18px}
+.rowname{font-size:15px;display:block;white-space:normal}
+.sub{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+.tight td:first-child{white-space:normal}
 tbody tr.row{cursor:pointer}
-tbody tr.row:hover{background:#1c2636}
-tr.active{background:#233248}
-.tight th,.tight td{padding:8px 5px}.tight td:last-child,.tight th:last-child{padding-right:13px}.tight td:first-child,.tight th:first-child{padding-left:15px}
+tbody tr.row:hover .rowname,tr.active .rowname,tbody tr.row:hover .row-select,tr.active .row-select{color:var(--white)}
+tr.active{background:var(--raised)}
+.tight th,.tight td{padding:10px 5px}
 .number{text-align:right;font-variant-numeric:tabular-nums}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--white)}
 .dot{width:9px;height:9px;border-radius:50%;flex:none}
-.tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:9px;border:1px solid var(--line);color:var(--muted);margin-left:6px}
-.pagination{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;color:var(--muted);font-size:12px}
-.pagination div{display:flex;gap:6px}
-#panel{position:sticky;top:14px}
-.details{padding:15px}
-.details h2{font-size:23px;line-height:1.12;margin-top:4px}
-.details dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 9px;margin:15px 0;color:var(--muted);font-size:12px}
-.details dd{margin:0;color:var(--ink);font-weight:630;text-align:right}
-.sharebar{display:flex;height:9px;margin:14px 0 7px;border-radius:6px;overflow:hidden;background:var(--line)}
-.legend{font-size:11px;color:var(--muted);display:grid;gap:3px}
-.legend span{display:flex;align-items:center;gap:6px}
-.sources{display:grid;gap:5px;margin-top:13px;font-size:12px}
-.prose{padding:15px;display:grid;gap:11px;color:var(--muted);max-width:90ch}
-.prose strong{color:var(--ink)}
+.tag{display:inline-block;font:700 10px/1.6 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:1px 8px;border-radius:999px;background:var(--white);color:var(--ground);margin-left:8px;vertical-align:middle}
+.pagination{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 18px;font-size:12px;border-top:1px solid color-mix(in srgb,var(--key) 45%,transparent)}
+.pagination div{display:flex;gap:8px}
+#panel{position:sticky;top:16px}
+.details{padding:4px 18px 20px}
+.details h2{font-size:27px;line-height:1.08;margin:10px 0 4px;overflow-wrap:anywhere}
+.details dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;margin:16px 0 0;font-size:13px}
+.details dt,.details dd{padding:8px 0;border-top:1px solid color-mix(in srgb,var(--key) 45%,transparent)}
+.details dd{margin:0;color:var(--key);font-weight:700;text-align:right;padding-left:10px}
+.sharebar{display:flex;height:10px;margin:16px 0 9px;border-radius:999px;overflow:hidden;background:var(--raised)}
+.legend{font-size:12px;display:grid;gap:3px}
+.legend span{display:flex;align-items:center;gap:7px}
+.sources{display:grid;gap:6px;margin-top:16px;font-size:13px}
+.prose{padding:20px 22px;display:grid;gap:13px;max-width:90ch}
+.prose strong{color:var(--key)}
+code{font-size:.92em;color:var(--white)}
+.row-select,.place-pick{background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.row-select{font-size:14px;white-space:normal}
+.place-pick{color:var(--white);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.row-select:focus-visible,.place-pick:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--white);outline-offset:3px}
 [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
+@media(max-width:1440px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:620px){.metric strong{white-space:normal}}
 @media(max-width:1200px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.layout{grid-template-columns:1fr}#panel{position:static}.two{grid-template-columns:1fr}}
-@media(max-width:820px){.app{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:12px 16px}nav{display:flex;flex-wrap:wrap;margin-top:10px}main{padding:16px 12px}.metrics,.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.chart,.chart.tall{height:330px}}
+@media(max-width:820px){.app{display:block}aside{position:static;height:auto;border-right:0;padding:16px 14px 0}.brand{font-size:22px}.brand small{margin-top:6px}nav{display:flex;flex-wrap:wrap;margin-top:14px}main{padding:0 12px 40px}.hero{margin:0 -12px 18px;padding:112px 14px 4px}.art{height:140px}.field{top:-110px}.metrics,.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.metric strong{font-size:24px}.chart,.chart.tall{height:330px}.finding{font-size:17px;padding:20px 16px}}
 </style>
 <script><!-- PLOTLY_JS --></script>
 </head>
 <body>
 <div class="app">
 <aside>
-  <div class="brand">Music Streaming<br>Atlas<small>Group 17 · PDS 2026/27</small></div>
+  <div class="brand">Music<br>Streaming<br>Atlas<small>Group 17 · PDS 2026/27</small></div>
   <nav aria-label="Dashboard sections">
     <button data-view="overview" aria-current="page">Overview</button>
     <button data-view="map">Archetype map</button>
-    <button data-view="awards">Awards vs streams</button>
+    <button data-view="awards">Grammy wins vs streams</button>
     <button data-view="artists">Artists</button>
     <button data-view="method">Method and sources</button>
   </nav>
 </aside>
 <main>
-<h1 id="title"></h1>
-<p class="subtitle" id="subtitle"></p>
+<header class="hero"><div class="art" aria-hidden="true"><div class="field"></div><div class="grain"></div></div><h1 id="title" tabindex="-1"></h1><p class="subtitle" id="subtitle"></p></header>
 
 <section class="metrics" aria-label="Summary of the artists shown">
   <div class="metric"><span>Artists shown</span><strong id="m-artists">—</strong></div>
   <div class="metric"><span>Reported streams</span><strong id="m-streams">—</strong></div>
   <div class="metric"><span>Median solo share</span><strong id="m-solo">—</strong></div>
-  <div class="metric"><span>Awards on record</span><strong id="m-awards">—</strong></div>
+  <div class="metric"><span title="Sum of wins credited to matched artists; shared credits can overlap">Grammy wins (artist sum)</span><strong id="m-awards">—</strong></div>
   <div class="metric"><span>Mapped origins</span><strong id="m-mapped">—</strong></div>
 </section>
 <section class="filters" aria-label="Filters">
@@ -113,6 +150,7 @@ tr.active{background:#233248}
   <label>Archetype<select id="f-arch"><option value="">All archetypes</option></select></label>
   <label>Region<select id="f-region"><option value="">All regions</option></select></label>
   <label>Country<select id="f-country"><option value="">All countries</option></select></label>
+  <label>Debut era<select id="f-era"><option value="">All eras</option></select></label>
   <label class="check"><input id="f-fast" type="checkbox"> Fast risers only</label>
   <button class="secondary" id="reset">Reset</button>
 </section>
@@ -134,10 +172,10 @@ tr.active{background:#233248}
       <section class="card">
         <div class="card-head"><h2>What defines each archetype</h2><span class="muted">All 500 artists</span></div>
         <div class="table-scroll"><table class="tight">
-          <thead><tr><th>Archetype</th><th class="number">Solo</th><th class="number">Headline</th><th class="number">Guest</th><th class="number">Years</th></tr></thead>
+          <thead><tr><th>Profile</th><th class="number">Artists</th><th class="number">Career years</th><th class="number">Collaborative</th><th class="number">Streams</th><th>Typical artists</th></tr></thead>
           <tbody id="arch-summary"></tbody>
         </table></div>
-        <p class="note">Median share of streams from solo songs, from collaborations the artist headlines, and from guest features; median career years.</p>
+        <p class="note">Values are medians. Typical artists are the closest to each cluster’s centre on the two model inputs.</p>
       </section>
     </div>
   </div>
@@ -150,11 +188,14 @@ tr.active{background:#233248}
     </section>
     <section class="card">
       <div class="card-head"><h2>Archetype mix by place</h2>
-        <div class="seg" role="group" aria-label="Group by"><button id="by-region" aria-pressed="true">Regions</button><button id="by-country" aria-pressed="false">Countries</button></div>
+        <div class="seg" role="group" aria-label="Group by"><button id="by-region" aria-pressed="false">Regions</button><button id="by-country" aria-pressed="true">Countries</button></div>
       </div>
       <div class="finding" id="mix-finding"></div>
       <div id="c-mix" class="chart"></div>
-      <p class="note">Share of each place's artists in each archetype. Places with fewer than 5 artists shown are left out.</p>
+      <div class="table-scroll"><table aria-label="Profile shares by place">
+        <thead><tr><th>Place</th><th class="number">Mapped artists</th><th>Largest profile(s)</th></tr></thead>
+        <tbody id="place-summary"></tbody></table></div>
+      <p class="note">Only mapped artists with a profile are included. Groups with fewer than five are hidden. The profile filter does not change the composition denominator.</p>
     </section>
     <section class="card">
       <div class="card-head"><h2>Career length against solo share</h2><span class="muted">Click a point</span></div>
@@ -163,21 +204,28 @@ tr.active{background:#233248}
   </div>
 
   <div class="stack" data-panel="awards" hidden>
-    <section class="card"><div class="finding" id="awards-finding"></div></section>
+    <section class="card"><div class="finding" id="awards-finding" aria-live="polite"></div></section>
     <section class="card">
-      <div class="card-head"><h2>Do more awards mean more streams?</h2><span class="muted">Each point is an artist · click a point</span></div>
+      <div class="card-head"><h2>Rank correlation by debut era</h2></div>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Debut era</th><th class="number">Lifetime n</th><th class="number">Lifetime Spearman</th><th class="number">Annual n</th><th class="number">Annual Spearman</th></tr></thead>
+        <tbody id="awards-era"></tbody></table></div>
+      <p class="note">Correlations require at least ten paired observations and variation in both measures. Annual rates share the same career-year denominator, which can create or strengthen a correlation.</p>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>Grammy wins and streams</h2><div class="seg" role="group" aria-label="Grammy win measures"><button id="award-lifetime" aria-pressed="true">Lifetime</button><button id="award-annual" aria-pressed="false">Per career year</button></div></div>
       <div id="c-awards" class="chart tall"></div>
-      <p class="note">Awards are the entries under "award received" on each artist's Wikidata item. Wikidata is incomplete: many artists have none listed, so read this as "awards on record", not every award won.</p>
+      <p class="note">Wins are from the Recording Academy’s artist profiles through the 68th Grammy Awards (2026). For artists without a profile, a complete winners-archive name and alias search supplies an estimated zero when no recipient matches. Open markers indicate these archive-derived zeros.</p>
     </section>
     <div class="two">
       <section class="card">
-        <div class="card-head"><h2>Median streams by award count</h2></div>
+        <div class="card-head"><h2>Median streams by Grammy wins</h2></div>
         <div id="c-buckets" class="chart"></div>
       </section>
       <section class="card">
-        <div class="card-head"><h2>Most awarded</h2><span class="muted">Of the artists shown</span></div>
+        <div class="card-head"><h2>Most Grammy wins</h2><span class="muted">Of the artists shown</span></div>
         <div class="table-scroll"><table>
-          <thead><tr><th>Artist</th><th class="number">Awards</th><th class="number">Streams</th><th class="number">Streams rank</th></tr></thead>
+          <thead><tr><th>Artist</th><th class="number">Grammy wins</th><th class="number">Streams</th><th class="number">Streams rank</th></tr></thead>
           <tbody id="top-awarded"></tbody>
         </table></div>
       </section>
@@ -191,24 +239,34 @@ tr.active{background:#233248}
         <thead><tr>
           <th><button data-sort="name">Artist</button></th><th><button data-sort="genre">Genre</button></th>
           <th><button data-sort="arch">Archetype</button></th><th><button data-sort="country">Country</button></th>
-          <th class="number"><button data-sort="total">Streams</button></th><th class="number"><button data-sort="awards">Awards</button></th>
+          <th class="number"><button data-sort="total">Streams</button></th><th class="number"><button data-sort="awards">Grammy wins</button></th>
           <th class="number"><button data-sort="years">Career</button></th><th class="number"><button data-sort="perYear">Per year</button></th>
         </tr></thead>
         <tbody id="rows"></tbody>
       </table></div>
+      <p class="note">* Zero estimated from the complete winners archive.</p>
       <div class="pagination"><span id="page-status" aria-live="polite"></span><div><button id="prev" class="secondary">Previous</button><button id="next" class="secondary">Next</button></div></div>
     </section>
   </div>
 
   <div class="stack" data-panel="method" hidden>
     <section class="card"><div class="prose">
-      <p><strong>Archetypes.</strong> K-means with four groups on four standardised variables: share of streams from solo songs, from collaborations the artist headlines, from guest features, and career length in years (random seed 42). The three shares add up to 100% for each artist: solo and collaborative split the total, and the collaborative part is split into guest features and the rest. Group names describe each group's medians; they are labels for this sample, not categories the data came with.</p>
+      <p><strong>Profile inputs.</strong> Career length and collaborative share are standardised. Total streams provide context. Solo share is complementary and the lead and feature fields have consistency issues.</p>
+      <p><strong>Seed checks.</strong> ARI measures how consistently artists are grouped across five fixed seeds. An ARI of 1 means the groups are identical, irrespective of label order.</p>
+
       <p id="silhouette-text"></p>
-      <p><strong>Lead and feature columns.</strong> For some artists the lead and feature figures in the CSV do not add up to the total. The shares are capped to 0–100% and those artists are marked "split mismatch" in their profile.</p>
-      <p><strong>Fast risers.</strong> Artists with at most 10 career years who are in the top quarter of all artists for streams per career year. The grouping does not separate recent artists on its own, so this is a separate flag.</p>
-      <p><strong>Awards.</strong> Count of "award received" (P166) statements on the Wikidata item linked from each artist's English Wikipedia article, collected with <code>collect_awards.py</code> and saved in <code>artist_awards.csv</code>. Artists whose article was not confirmed have no award figure and are left out of the awards charts. The correlation shown is Spearman's rank correlation, recalculated for the artists shown.</p>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Profiles</th><th>Mean silhouette</th><th>Mean agreement (ARI)</th><th>Minimum agreement (ARI)</th></tr></thead>
+        <tbody id="cluster-validation"></tbody></table></div>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Model</th><th>Profile</th><th>Artists</th><th>Career years</th><th>Collaborative</th><th>Streams</th><th>Typical artists</th></tr></thead>
+        <tbody id="cluster-comparison"></tbody></table></div>
+      <p id="coverage-text"></p>
+
+
+      <p><strong>Grammy wins.</strong> The Recording Academy’s artist profile has a numeric Wins counter. The saved CSV records the official profile count and URL where available. For remaining artists, the winners tables from all 68 ceremonies (1959–2026) were searched by name and known aliases. An archive-derived zero means no recipient was matched, and may miss an unrecorded alias. The profile-only comparison shows how this assumption affects the results. Only competitive Grammy wins are counted.</p>
       <p><strong>Map.</strong> Origins are the Wikipedia-confirmed places in <code>artist_locations.csv</code>. Regions group the dataset's country column and are only used for comparison.</p>
-      <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.wikidata.org/">Wikidata</a> for awards, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
+      <p><strong>Sources.</strong> The PDS project CSVs, <a href="https://en.wikipedia.org/wiki/Main_Page">English Wikipedia</a> artist and place articles (linked in each profile), <a href="https://www.grammy.com/awards/">Recording Academy</a> for Grammy wins, and <a href="https://cdn.plot.ly/world_110m.json">Plotly map outlines</a>. The sample holds only highly streamed artists, so nothing here describes artists in general.</p>
     </div></section>
   </div>
 
@@ -226,18 +284,18 @@ const DATA = JSON.parse(document.getElementById('project-data').textContent);
 const A = DATA.artists, ARCH = DATA.archetypes, ORDER = Object.keys(ARCH);
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const SPLIT = {solo:{label:'Solo songs',color:'#62e1ac'}, host:{label:'Headlining a collaboration',color:'#6fb1ff'}, feat:{label:'Guest feature',color:'#ff7a90'}};
+const SPLIT = {solo:{label:'Solo songs',color:'#c9f56c'}, host:{label:'Headlining a collaboration',color:'#968ef1'}, feat:{label:'Guest feature',color:'#eb7d81'}};
 const VIEWS = {
-  overview:['Overview','Who is in the sample, how they earn their streams and which success archetype they fall into.'],
-  map:['Archetype map','Four success archetypes on the world map: do some places produce more of one kind of artist?'],
-  awards:['Awards vs streams','Are streams in proportion to the number of awards an artist has on record?'],
-  artists:['Artists','Search, sort and open any artist.'],
-  method:['Method and sources','How the figures in this dashboard were made.']};
-const state = {view:'overview', selected:null, mixBy:'region', sort:'total', dir:-1, page:0};
+  overview:['lilac','Overview','Who is in the sample, how they earn their streams and which success archetype they fall into.'],
+  map:['lime','Archetype map','Compare the mix of profiles among mapped artists in the sample.'],
+  awards:['coral','Grammy wins vs streams','Explore the association between verified Grammy wins and streams.'],
+  artists:['lilac','Artists','Search, sort and open any artist.'],
+  method:['lime','Method and sources','How the figures in this dashboard were made.']};
+const state = {view:'overview', selected:null, mixBy:'country', awardMode:'lifetime', sort:'total', dir:-1, page:0};
 const PAGE = 15;
-const base = {paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)', font:{color:'#a9b5c8', size:12}, margin:{l:56,r:16,t:14,b:44},
-  hoverlabel:{bgcolor:'#202b3c', bordercolor:'#303d52', font:{color:'#f0f3fb'}}, legend:{orientation:'h', y:-0.16, traceorder:'normal', font:{color:'#f0f3fb'}}};
-const axis = extra => Object.assign({gridcolor:'#263246', zerolinecolor:'#303d52', linecolor:'#303d52'}, extra);
+const base = {paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)', font:{color:'#c4c4c4', size:12, family:'Figtree, system-ui, sans-serif'}, margin:{l:56,r:16,t:14,b:44},
+  hoverlabel:{bgcolor:'#2e2e2e', bordercolor:'#2e2e2e', font:{color:'#ffffff', family:'Figtree, system-ui, sans-serif'}}, legend:{orientation:'h', y:-0.16, traceorder:'normal', font:{color:'#ffffff'}}};
+const axis = extra => Object.assign({gridcolor:'rgba(255,255,255,.08)', zerolinecolor:'rgba(255,255,255,.16)', linecolor:'rgba(255,255,255,.16)'}, extra);
 const CFG = {displayModeBar:false, responsive:true};
 
 const median = v => { if (!v.length) return null; const s=[...v].sort((a,b)=>a-b), m=s.length>>1; return s.length%2 ? s[m] : (s[m-1]+s[m])/2; };
@@ -245,24 +303,25 @@ const fmtB = v => v==null ? '—' : (v>=1000 ? (v/1000).toFixed(2)+' tn' : v.toF
 const pct = v => v==null ? '—' : Math.round(v)+'%';
 function ranks(v){ const idx=v.map((x,i)=>[x,i]).sort((a,b)=>a[0]-b[0]), r=Array(v.length); let i=0;
   while(i<idx.length){ let j=i; while(j+1<idx.length && idx[j+1][0]===idx[i][0]) j++; for(let k=i;k<=j;k++) r[idx[k][1]]=(i+j)/2+1; i=j+1; } return r; }
-function spearman(x,y){ if(x.length<5) return null; const a=ranks(x), b=ranks(y), n=a.length, ma=a.reduce((s,v)=>s+v,0)/n, mb=b.reduce((s,v)=>s+v,0)/n;
+function spearman(x,y){ if(x.length<10) return null; const a=ranks(x), b=ranks(y), n=a.length, ma=a.reduce((s,v)=>s+v,0)/n, mb=b.reduce((s,v)=>s+v,0)/n;
   let num=0,da=0,db=0; for(let i=0;i<n;i++){ num+=(a[i]-ma)*(b[i]-mb); da+=(a[i]-ma)**2; db+=(b[i]-mb)**2; } return da&&db ? num/Math.sqrt(da*db) : null; }
 function strength(r){ const v=Math.abs(r); return v<0.1?'no':v<0.3?'a weak':v<0.5?'a moderate':'a strong'; }
 
-// Streams rank across the whole sample.
 [...A].sort((a,b)=>b.total-a.total).forEach((a,i)=>a.rank=i+1);
 
 function fill(id, values, label){ const el=$(id); values.forEach(v=>{ const o=document.createElement('option'); o.value=v; o.textContent=label?label(v):v; el.appendChild(o); }); }
 const uniq = k => [...new Set(A.map(a=>a[k]).filter(Boolean))].sort();
 fill('f-genre', uniq('genre')); fill('f-region', uniq('region')); fill('f-country', uniq('country')); fill('f-arch', ORDER, k=>ARCH[k].label);
+const ERAS = ['Before 2000','2000–09','2010–14','2015 onwards'];
+fill('f-era', ERAS);
 
-function filtered(){
-  const q=$('f-search').value.trim().toLowerCase(), g=$('f-genre').value, ar=$('f-arch').value, rg=$('f-region').value, c=$('f-country').value, fast=$('f-fast').checked;
-  return A.filter(a => (!q||a.name.toLowerCase().includes(q)) && (!g||a.genre===g) && (!ar||a.arch===ar) && (!rg||a.region===rg) && (!c||a.country===c) && (!fast||a.fast));
+function filtered(allProfiles=false){
+  const q=$('f-search').value.trim().toLowerCase(), g=$('f-genre').value, ar=$('f-arch').value, rg=$('f-region').value, c=$('f-country').value, era=$('f-era').value, fast=$('f-fast').checked;
+  return A.filter(a => (!q||a.name.toLowerCase().includes(q)) && (!g||a.genre===g) && (allProfiles||!ar||a.arch===ar) && (!rg||a.region===rg) && (!c||a.country===c) && (!era||a.era===era) && (!fast||a.fast));
 }
 const chip = a => a.arch ? `<span class="chip"><span class="dot" style="background:${ARCH[a.arch].color}"></span>${esc(ARCH[a.arch].label)}</span>` : '—';
 function onPick(id, handler){ const el=$(id); if(el.removeAllListeners) el.removeAllListeners('plotly_click'); el.on('plotly_click', e=>{ const p=e.points[0]; const v=handler(p); if(v!=null) select(v); }); }
-function empty(id, text){ Plotly.react(id, [], Object.assign({}, base, {xaxis:{visible:false}, yaxis:{visible:false}, annotations:[{text, showarrow:false, font:{color:'#a9b5c8', size:14}}]}), CFG); }
+function empty(id, text){ Plotly.react(id, [], Object.assign({}, base, {xaxis:{visible:false}, yaxis:{visible:false}, annotations:[{text, showarrow:false, font:{color:'#c4c4c4', size:14}}]}), CFG); }
 
 function drawMetrics(rows){
   $('m-artists').textContent = rows.length;
@@ -278,24 +337,31 @@ function drawOverview(rows){
   if(!top.length){ empty('c-top','No artists match the filters'); empty('c-arch','No artists match the filters'); $('overview-finding').textContent='No artists match the filters.'; return; }
   Plotly.react('c-top', Object.keys(SPLIT).map(k=>({type:'bar', orientation:'h', name:SPLIT[k].label, y:top.map(a=>a.name), x:top.map(a=>a.total*a[k]/100),
     customdata:top.map(a=>[a.id, a[k]]), marker:{color:SPLIT[k].color}, hovertemplate:'%{y}<br>'+SPLIT[k].label+': %{x:.1f} bn (%{customdata[1]:.0f}%)<extra></extra>'})),
-    Object.assign({}, base, {barmode:'stack', margin:{l:150,r:16,t:14,b:60}, xaxis:axis({title:{text:'Streams (billions)'}}), yaxis:axis({tickfont:{color:'#f0f3fb'}})}), CFG);
+    Object.assign({}, base, {barmode:'stack', margin:{l:150,r:16,t:14,b:60}, xaxis:axis({title:{text:'Streams (billions)'}}), yaxis:axis({tickfont:{color:'#ffffff'}})}), CFG);
   onPick('c-top', p=>p.customdata[0]);
   const groups=ORDER.map(k=>rows.filter(a=>a.arch===k));
   Plotly.react('c-arch', [{type:'bar', orientation:'h', y:ORDER.map(k=>ARCH[k].label), x:groups.map(g=>g.length), marker:{color:ORDER.map(k=>ARCH[k].color)},
-    customdata:groups.map(g=>median(g.map(a=>a.total))??0), text:groups.map(g=>g.length), textposition:'outside', textfont:{color:'#f0f3fb'}, cliponaxis:false,
+    customdata:groups.map(g=>median(g.map(a=>a.total))??0), text:groups.map(g=>g.length), textposition:'outside', textfont:{color:'#ffffff'}, cliponaxis:false,
     hovertemplate:'%{y}<br>%{x} artists<br>Median streams: %{customdata:.1f} bn<extra></extra>'}],
-    Object.assign({}, base, {margin:{l:150,r:40,t:14,b:50}, xaxis:axis({title:{text:'Artists'}}), yaxis:axis({tickfont:{color:'#f0f3fb'}, autorange:'reversed'})}), CFG);
+    Object.assign({}, base, {margin:{l:150,r:40,t:14,b:50}, xaxis:axis({title:{text:'Artists'}}), yaxis:axis({tickfont:{color:'#ffffff'}, autorange:'reversed'})}), CFG);
   const share10=[...rows].sort((a,b)=>b.total-a.total).slice(0,10).reduce((s,a)=>s+a.total,0)/rows.reduce((s,a)=>s+a.total,0);
   const best=ORDER.map((k,i)=>[k, median(groups[i].map(a=>a.total)), groups[i].length]).filter(x=>x[2]>=5).sort((a,b)=>b[1]-a[1]);
   $('overview-finding').innerHTML = `The 10 most streamed of the ${rows.length} artists shown hold <strong>${Math.round(share10*100)}%</strong> of their streams.`
     + (best.length>1 ? ` By median streams, <strong>${esc(ARCH[best[0][0]].label)}</strong> lead (${best[0][1].toFixed(1)} bn) and <strong>${esc(ARCH[best[best.length-1][0]].label)}</strong> come last (${best[best.length-1][1].toFixed(1)} bn).` : '');
 }
 function drawSummary(){
-  $('arch-summary').innerHTML = ORDER.map(k=>{ const g=A.filter(a=>a.arch===k); const m=f=>median(g.map(a=>a[f]));
-    return `<tr><td><span class="chip"><span class="dot" style="background:${ARCH[k].color}"></span>${esc(ARCH[k].label)}</span></td><td class="number">${pct(m('solo'))}</td><td class="number">${pct(m('host'))}</td><td class="number">${pct(m('feat'))}</td><td class="number">${Math.round(m('years'))}</td></tr>`; }).join('');
-  const s=DATA.silhouette, bestK=Object.keys(s).sort((a,b)=>s[b]-s[a])[0];
-  $('silhouette-text').innerHTML = `<strong>Why four groups.</strong> Silhouette scores for 2 to 7 groups: ${Object.keys(s).map(k=>k+' → '+s[k].toFixed(3)).join(', ')}. The best score is for ${bestK} groups`
-    + (bestK==='4' ? ', which is the number used.' : `; four are used because they give four readable archetypes at a score of ${s['4'].toFixed(3)}.`);
+  const profileRow = (r, showModel) => `<tr>${showModel ? `<td>${r.Profiles}</td>` : ''}
+    <td>${esc(r.Profile)}</td><td class="number">${r.Artists}</td><td class="number">${r['Median career years']}</td>
+    <td class="number">${r['Median collaborative (%)'].toFixed(1)}%</td>
+    <td class="number">${fmtB(r['Median streams (billions)'])}</td><td>${esc(r.Examples)}</td></tr>`;
+  $('arch-summary').innerHTML=DATA.profileSummary.filter(r=>r.Profiles===DATA.chosen).map(r=>profileRow(r,false)).join('');
+  $('cluster-comparison').innerHTML=DATA.profileSummary.map(r=>profileRow(r,true)).join('');
+  $('cluster-validation').innerHTML=DATA.validation.map(r=>`<tr><td>${r.Profiles}</td>
+    <td>${r['Mean silhouette'].toFixed(3)}</td><td>${r['Mean seed agreement (ARI)'].toFixed(3)}</td>
+    <td>${r['Minimum seed agreement (ARI)'].toFixed(3)}</td></tr>`).join('');
+  $('silhouette-text').textContent=`The dashboard uses ${DATA.chosen} profiles. This choice has the higher mean silhouette across the five seeds in the shared notebook model.`;
+  const c=DATA.coverage;
+  $('coverage-text').textContent=`Location snapshot: ${c.locationDates.join(', ')} (${c.locationUnresolved} unresolved). Grammy snapshot: ${c.awardDates.join(', ')} (${c.awardUnavailable} unavailable in this sample).`;
 }
 
 function traceFor(rows, k, x, y, extra){ const g=rows.filter(a=>a.arch===k);
@@ -303,57 +369,100 @@ function traceFor(rows, k, x, y, extra){ const g=rows.filter(a=>a.arch===k);
 function drawMap(rows){
   const pts=rows.filter(a=>a.lat!=null && a.arch);
   const size=g=>g.map(a=>6+Math.sqrt(a.total)*1.6);
-  const traces=[{type:'scatter', mode:'lines', x:DATA.outline[0], y:DATA.outline[1], line:{color:'#45566f', width:0.8}, hoverinfo:'skip', showlegend:false}]
-    .concat(ORDER.map(k=>traceFor(pts,k,a=>a.lon,a=>a.lat,(g,k)=>({marker:{color:ARCH[k].color, size:size(g), opacity:.78, line:{color:'#101520', width:.6}},
+  const traces=[{type:'scatter', mode:'lines', x:DATA.outline[0], y:DATA.outline[1], line:{color:'rgba(255,255,255,.3)', width:0.8}, hoverinfo:'skip', showlegend:false}]
+    .concat(ORDER.map(k=>traceFor(pts,k,a=>a.lon,a=>a.lat,(g,k)=>({marker:{color:ARCH[k].color, size:size(g), opacity:.78, line:{color:'#1c1c1c', width:.6}},
       hovertext:g.map(a=>`${esc(a.name)}<br>${esc(a.place)}<br>${fmtB(a.total)} · ${esc(a.genre)}`), hovertemplate:'%{hovertext}<extra>'+ARCH[k].label+'</extra>'}))));
   Plotly.react('c-map', traces, Object.assign({}, base, {margin:{l:0,r:0,t:0,b:36}, dragmode:'pan', uirevision:'map',
-    xaxis:{range:[-170,180], visible:false, constrain:'domain'}, yaxis:{range:[-58,78], visible:false, scaleanchor:'x', scaleratio:1.25}, legend:{orientation:'h', y:0, font:{color:'#f0f3fb'}}}),
+    xaxis:{range:[-170,180], visible:false, constrain:'domain'}, yaxis:{range:[-58,78], visible:false, scaleanchor:'x', scaleratio:1.25}, legend:{orientation:'h', y:0, font:{color:'#ffffff'}}}),
     {displayModeBar:false, responsive:true, scrollZoom:true});
   onPick('c-map', p=>p.customdata);
   $('map-note').innerHTML = `<strong>${pts.length}</strong> of the ${rows.length} artists shown have an origin confirmed on Wikipedia. Point size follows total streams.`;
 
   const key=state.mixBy, groups={};
-  rows.filter(a=>a.arch).forEach(a=>{ (groups[a[key]] ??= []).push(a); });
-  let places=Object.keys(groups).filter(p=>groups[p].length>=5).sort((a,b)=>groups[b].length-groups[a].length).slice(0,12).reverse();
-  if(!places.length){ empty('c-mix','Not enough artists per place for this selection'); $('mix-finding').textContent='Pick a wider selection to compare places.'; }
+  filtered(true).filter(a=>a.arch && a.lat!=null && a[key]).forEach(a=>{ (groups[a[key]] ??= []).push(a); });
+  const places=Object.keys(groups).filter(p=>groups[p].length>=DATA.countryMinimum)
+    .sort((a,b)=>groups[b].length-groups[a].length);
+  const hidden=Object.keys(groups).length-places.length;
+  const share=(p,k)=>100*groups[p].filter(a=>a.arch===k).length/groups[p].length;
+  $('mix-finding').textContent=places.length
+    ? `${places.length} groups meet the minimum of ${DATA.countryMinimum} mapped artists. ${hidden} smaller groups are omitted.`
+    : 'No groups meet the minimum mapped sample size. Widen the filters to compare places.';
+  $('place-summary').innerHTML=places.map(p=>{
+    const best=Math.max(...ORDER.map(k=>share(p,k)));
+    const labels=ORDER.filter(k=>Math.abs(share(p,k)-best)<1e-8).map(k=>ARCH[k].label).join(' / ');
+    return `<tr><td><button class="place-pick" data-place="${esc(p)}">${esc(p)}</button></td>
+      <td class="number">${groups[p].length}</td><td>${esc(labels)} (${best.toFixed(1)}%)</td></tr>`;
+  }).join('');
+  if(!places.length) empty('c-mix','No place meets the minimum sample');
   else {
-    const share=(p,k)=>100*groups[p].filter(a=>a.arch===k).length/groups[p].length;
-    Plotly.react('c-mix', ORDER.map(k=>({type:'bar', orientation:'h', name:ARCH[k].label, y:places.map(p=>`${p} (${groups[p].length})`), x:places.map(p=>share(p,k)), marker:{color:ARCH[k].color},
-      hovertemplate:'%{y}<br>'+ARCH[k].label+': %{x:.0f}%<extra></extra>'})),
-      Object.assign({}, base, {barmode:'stack', margin:{l:200,r:16,t:8,b:60}, xaxis:axis({range:[0,100], ticksuffix:'%'}), yaxis:axis({tickfont:{color:'#f0f3fb'}})}), CFG);
-    const all=rows.filter(a=>a.arch), lines=[];
-    ORDER.forEach(k=>{ const overall=100*all.filter(a=>a.arch===k).length/all.length; const big=places.filter(p=>groups[p].length>=10);
-      if(!big.length) return; const top=big.map(p=>[p,share(p,k)]).sort((a,b)=>b[1]-a[1])[0];
-      if(top[1]-overall>=10) lines.push(`<strong>${esc(top[0])}</strong> leans towards ${esc(ARCH[k].label)}: ${Math.round(top[1])}% of its artists against ${Math.round(overall)}% overall`); });
-    $('mix-finding').innerHTML = lines.length ? lines.join('. ')+'.' : 'No place with 10 or more artists stands out by 10 points or more from the overall mix.';
+    const chartPlaces=places.slice(0,12).reverse();
+    Plotly.react('c-mix', ORDER.map(k=>({type:'bar', orientation:'h', name:ARCH[k].label,
+      y:chartPlaces.map(p=>`${p} (n=${groups[p].length})`), x:chartPlaces.map(p=>share(p,k)),
+      customdata:chartPlaces, marker:{color:ARCH[k].color},
+      hovertemplate:'%{y}<br>'+ARCH[k].label+': %{x:.1f}%<extra></extra>'})),
+      Object.assign({}, base, {barmode:'stack', margin:{l:145,r:16,t:8,b:60},
+        xaxis:axis({range:[0,100],ticksuffix:'%'})}), CFG).then(()=>{
+      const chart=$('c-mix');
+      chart.removeAllListeners('plotly_click');
+      chart.on('plotly_click', e=>applyPlace(e.points[0]?.customdata));
+    });
   }
   const sc=rows.filter(a=>a.arch);
   Plotly.react('c-scatter', ORDER.map(k=>traceFor(sc,k,a=>a.years,a=>a.solo,(g,k)=>({marker:{color:ARCH[k].color, size:8, opacity:.75},
     hovertemplate:'%{text}<br>%{x} career years · %{y:.0f}% solo<extra>'+ARCH[k].label+'</extra>'}))),
-    Object.assign({}, base, {xaxis:axis({title:{text:'Career length (years)'}}), yaxis:axis({title:{text:'Share of streams from solo songs'}, ticksuffix:'%'}), legend:{orientation:'h', y:-0.22, font:{color:'#f0f3fb'}}, margin:{l:60,r:16,t:14,b:76}}), CFG);
+    Object.assign({}, base, {xaxis:axis({title:{text:'Career length (years)'}}), yaxis:axis({title:{text:'Share of streams from solo songs'}, ticksuffix:'%'}), legend:{orientation:'h', y:-0.22, font:{color:'#ffffff'}}, margin:{l:60,r:16,t:14,b:76}}), CFG);
   onPick('c-scatter', p=>p.customdata);
 }
 
-const BUCKETS=[['None',a=>a===0],['1–4',a=>a>=1&&a<=4],['5–14',a=>a>=5&&a<=14],['15 or more',a=>a>=15]];
+function applyPlace(place){
+  if(!place) return;
+  $('f-'+state.mixBy).value=place;
+  state.page=0;
+  show('artists');
+  $('title').scrollIntoView();
+  $('title').focus({preventScroll:true});
+}
+
+const BUCKETS=[['0 wins',a=>a===0],['1–4',a=>a>=1&&a<=4],['5–14',a=>a>=5&&a<=14],['15 or more',a=>a>=15]];
 function drawAwards(rows){
-  const aw=rows.filter(a=>a.awards!=null && a.arch);
-  if(aw.length<5){ empty('c-awards','Too few artists with award data for this selection'); empty('c-buckets',''); $('top-awarded').innerHTML=''; $('awards-finding').textContent='Too few artists with award data for this selection.'; return; }
-  Plotly.react('c-awards', ORDER.map(k=>traceFor(aw,k,a=>a.awards,a=>a.total,(g,k)=>({marker:{color:ARCH[k].color, size:8, opacity:.75},
-    hovertemplate:'%{text}<br>%{x} awards · %{y:.1f} bn streams<extra>'+ARCH[k].label+'</extra>'}))),
-    Object.assign({}, base, {xaxis:axis({title:{text:'Awards on record (Wikidata)'}}), yaxis:axis({title:{text:'Total streams (billions, log scale)'}, type:'log'}), legend:{orientation:'h', y:-0.18, font:{color:'#f0f3fb'}}, margin:{l:64,r:16,t:14,b:80}}), CFG);
-  onPick('c-awards', p=>p.customdata);
-  const r=spearman(aw.map(a=>a.awards), aw.map(a=>a.total)), some=aw.filter(a=>a.awards>0), r2=spearman(some.map(a=>a.awards), some.map(a=>a.total));
+  const aw=rows.filter(a=>a.awards!=null && a.total>0);
+  const annual=state.awardMode==='annual';
+  const plotted=annual ? aw.filter(a=>a.awardRate!=null && a.perYear!=null) : aw;
+  const x=annual ? a=>a.awardRate : a=>a.awards;
+  const y=annual ? a=>a.perYear : a=>a.total;
+  const pairedCorrelation=(rows,x,y)=>spearman(rows.map(x),rows.map(y));
+  if(!plotted.length) empty('c-awards','No usable Grammy win and stream pairs for this selection');
+  else {
+    Plotly.react('c-awards', [{type:'scatter',mode:'markers',x:plotted.map(x),y:plotted.map(y),
+      text:plotted.map(a=>esc(a.name)+'<br>'+esc(a.awardStatus)),customdata:plotted.map(a=>a.id),
+      marker:{color:plotted.map(a=>ARCH[a.arch]?.color ?? '#c4c4c4'),symbol:plotted.map(a=>a.awardMethod==='Archive no matched win'?'circle-open':'circle'),size:8,opacity:.75},
+      hovertemplate:'%{text}<br>Grammy wins: %{x:.2f}<br>Streams: %{y:.2f} bn<extra></extra>'}],
+      Object.assign({}, base, {xaxis:axis({title:{text:annual?'Grammy wins per career year':'Grammy wins'}}),
+        yaxis:axis({title:{text:annual?'Streams per career year (bn)':'Total streams (bn)'}})}), CFG)
+      .then(()=>onPick('c-awards',p=>p.customdata));
+  }
+  const format=r=>r==null?'—':r.toFixed(2);
+  $('awards-era').innerHTML=[['Overall',aw],['Verified profiles only',aw.filter(a=>a.awardMethod==='Verified')],...ERAS.map(era=>[era,aw.filter(a=>a.era===era)])].map(([era,group])=>{
+    const rates=group.filter(a=>a.awardRate!=null && a.perYear!=null);
+    return `<tr><td>${era}</td><td class="number">${group.length}</td>
+      <td class="number">${format(pairedCorrelation(group,a=>a.awards,a=>a.total))}</td>
+      <td class="number">${rates.length}</td><td class="number">${format(pairedCorrelation(rates,a=>a.awardRate,a=>a.perYear))}</td></tr>`;
+  }).join('');
   const groups=BUCKETS.map(b=>aw.filter(a=>b[1](a.awards)));
-  Plotly.react('c-buckets', [{type:'bar', x:BUCKETS.map((b,i)=>`${b[0]}<br>(${groups[i].length} artists)`), y:groups.map(g=>median(g.map(a=>a.total))), marker:{color:'#62e1ac'},
-    text:groups.map(g=>g.length?median(g.map(a=>a.total)).toFixed(1):''), textposition:'outside', textfont:{color:'#f0f3fb'}, cliponaxis:false, hovertemplate:'Median %{y:.1f} bn<extra></extra>'}],
-    Object.assign({}, base, {margin:{l:56,r:16,t:26,b:60}, yaxis:axis({title:{text:'Median streams (billions)'}}), xaxis:axis({title:{text:'Awards on record'}, tickfont:{color:'#f0f3fb'}})}), CFG);
+  Plotly.react('c-buckets', [{type:'bar', x:BUCKETS.map((b,i)=>`${b[0]}<br>(${groups[i].length} artists)`), y:groups.map(g=>median(g.map(a=>a.total))), marker:{color:'#eb7d81'},
+    text:groups.map(g=>g.length?median(g.map(a=>a.total)).toFixed(1):''), textposition:'outside', textfont:{color:'#ffffff'}, cliponaxis:false, hovertemplate:'Median %{y:.1f} bn<extra></extra>'}],
+    Object.assign({}, base, {margin:{l:56,r:16,t:26,b:60}, yaxis:axis({title:{text:'Median streams (billions)'}}), xaxis:axis({title:{text:'Grammy wins'}, tickfont:{color:'#ffffff'}})}), CFG);
   $('top-awarded').innerHTML=[...aw].sort((a,b)=>b.awards-a.awards||b.total-a.total).slice(0,10).map(a=>
-    `<tr class="row" data-id="${a.id}"><td>${esc(a.name)}</td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
-  const zero=aw.filter(a=>a.awards===0).length;
-  $('awards-finding').innerHTML = (r==null ? 'Not enough variation to measure a link.' :
-    `Across the ${aw.length} artists shown with award data there is <strong>${strength(r)} link</strong> between awards and streams (Spearman ρ = ${r.toFixed(2)}).`
-    + (r2!=null ? ` Among the ${some.length} with at least one award, ρ = ${r2.toFixed(2)}.` : '')
-    + ` ${zero} have no award on record.` + (Math.abs(r)<0.3 ? ' Streams are not in proportion to awards here.' : ''));
+    `<tr class="row" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button></td><td class="number">${a.awards}</td><td class="number">${fmtB(a.total)}</td><td class="number">#${a.rank}</td></tr>`).join('');
+  const zero=rows.filter(a=>a.awardStatus==='Zero on record').length;
+  const missing=rows.filter(a=>a.awardStatus==='Unavailable').length;
+  const inferred=rows.filter(a=>a.awardStatus==='No matched win (archive)').length;
+  const any=rows.length-zero-inferred-missing;
+  const correlation=pairedCorrelation(plotted,x,y);
+  $('awards-finding').textContent=`${any} artists have at least one Grammy win, ${zero} have verified zero wins, ${inferred} have no matched winning credit in the archive, and ${missing} remain unavailable. This chart includes ${plotted.length} artists. `
+    + (correlation==null ? 'There are too few usable pairs or too little variation for a correlation.'
+      : `Spearman ρ = ${correlation.toFixed(2)} for the selected measure. This describes association.`);
+
 }
 
 function drawTable(rows){
@@ -362,8 +471,8 @@ function drawTable(rows){
   const sorted=[...rows].sort((a,b)=>{ const x=val(a), y=val(b); if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1; return (typeof x==='string' ? x.localeCompare(y) : x-y)*d; });
   const pages=Math.max(1, Math.ceil(sorted.length/PAGE)); state.page=Math.min(state.page, pages-1);
   $('rows').innerHTML=sorted.slice(state.page*PAGE, state.page*PAGE+PAGE).map(a=>
-    `<tr class="row${a.id===state.selected?' active':''}" data-id="${a.id}"><td><strong>${esc(a.name)}</strong>${a.fast?'<span class="tag">fast riser</span>':''}</td><td>${esc(a.genre)}</td><td>${chip(a)}</td><td>${esc(a.country)}</td>`
-    +`<td class="number">${fmtB(a.total)}</td><td class="number">${a.awards??'—'}</td><td class="number">${a.years} yrs</td><td class="number">${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</td></tr>`).join('')
+    `<tr class="row${a.id===state.selected?' active':''}" data-id="${a.id}"><td><button class="row-select" type="button">${esc(a.name)}</button>${a.fast?'<span class="tag">fast riser</span>':''}</td><td>${esc(a.genre)}</td><td>${chip(a)}</td><td>${esc(a.country)}</td>`
+    +`<td class="number">${fmtB(a.total)}</td><td class="number">${a.awards??'—'}${a.awardMethod==='Archive no matched win'?'*':''}</td><td class="number">${a.years} yrs</td><td class="number">${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</td></tr>`).join('')
     || '<tr><td colspan="8" class="muted">No artists match the filters.</td></tr>';
   $('page-status').textContent = sorted.length ? `${state.page*PAGE+1}–${Math.min(sorted.length,(state.page+1)*PAGE)} of ${sorted.length} artists` : '';
   $('prev').disabled=state.page===0; $('next').disabled=state.page>=pages-1;
@@ -377,8 +486,9 @@ function drawDetails(){
     <div class="legend">${Object.keys(SPLIT).map(k=>`<span><span class="dot" style="background:${SPLIT[k].color}"></span>${SPLIT[k].label} ${pct(a[k])}</span>`).join('')}</div>
     ${a.mismatch?'<p class="muted" style="font-size:12px;margin-top:8px">Split mismatch: the lead and feature figures for this artist do not add up to the total.</p>':''}
     <dl><dt>Total streams</dt><dd>${fmtB(a.total)} (#${a.rank})</dd><dt>Debut</dt><dd>${a.debut} · ${a.years} yrs</dd><dt>Streams per career year</dt><dd>${a.perYear==null?'—':a.perYear.toFixed(2)+' bn'}</dd>
-    <dt>Awards on record</dt><dd>${a.awards??'no data'}</dd><dt>Nominations on record</dt><dd>${a.noms??'no data'}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
-    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.wikidata?`<a href="https://www.wikidata.org/wiki/${esc(a.wikidata)}" target="_blank" rel="noopener">Wikidata item (awards)</a>`:''}</div>`;
+    <dt>Grammy wins</dt><dd>${a.awards??'unavailable'}</dd><dt>Grammy evidence</dt><dd>${esc(a.awardStatus)}</dd><dt>Grammy wins per career year</dt><dd>${a.awardRate==null?'—':a.awardRate.toFixed(2)}</dd><dt>Language</dt><dd>${esc(a.language)}</dd><dt>Origin</dt><dd>${a.place?esc(a.place):'not confirmed'}</dd></dl>
+    ${a.awardMethod==='Archive no matched win'?`<p class="muted" style="font-size:12px">${esc(a.archiveReview)} Estimated from archive search.</p>`:''}
+    <div class="sources">${a.artistUrl?`<a href="${esc(a.artistUrl)}" target="_blank" rel="noopener">Wikipedia article</a>`:''}${a.placeUrl?`<a href="${esc(a.placeUrl)}" target="_blank" rel="noopener">Wikipedia place</a>`:''}${a.grammyUrl?`<a href="${esc(a.grammyUrl)}" target="_blank" rel="noopener">Recording Academy artist profile</a>`:a.awardMethod==='Archive no matched win'?'<a href="https://www.grammy.com/awards/" target="_blank" rel="noopener">Recording Academy winners archive</a>':''}</div>`;
 }
 function select(id){ state.selected=Number(id); drawDetails(); if(state.view==='artists') drawTable(filtered()); }
 
@@ -394,17 +504,25 @@ function show(view){
   state.view=view;
   document.querySelectorAll('nav button').forEach(b=>b.dataset.view===view ? b.setAttribute('aria-current','page') : b.removeAttribute('aria-current'));
   document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==view);
-  $('title').textContent=VIEWS[view][0]; $('subtitle').textContent=VIEWS[view][1];
+  document.body.dataset.theme=VIEWS[view][0]; $('title').textContent=VIEWS[view][1]; $('subtitle').textContent=VIEWS[view][2];
   render();
 }
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
-['f-search','f-genre','f-arch','f-region','f-country','f-fast'].forEach(id=>$(id).addEventListener('input',()=>{ state.page=0; render(); }));
-$('reset').addEventListener('click',()=>{ ['f-search','f-genre','f-arch','f-region','f-country'].forEach(id=>$(id).value=''); $('f-fast').checked=false; state.page=0; render(); });
+['f-search','f-genre','f-arch','f-region','f-country','f-era','f-fast'].forEach(id=>$(id).addEventListener('input',()=>{ state.page=0; render(); }));
+$('reset').addEventListener('click',()=>{ ['f-search','f-genre','f-arch','f-region','f-country','f-era'].forEach(id=>$(id).value=''); $('f-fast').checked=false; state.page=0; render(); });
 ['region','country'].forEach(k=>$('by-'+k).addEventListener('click',()=>{ state.mixBy=k; $('by-region').setAttribute('aria-pressed',k==='region'); $('by-country').setAttribute('aria-pressed',k==='country'); render(); }));
 document.querySelectorAll('th button[data-sort]').forEach(b=>b.addEventListener('click',()=>{ const k=b.dataset.sort; if(state.sort===k) state.dir*=-1; else { state.sort=k; state.dir=(k==='name'||k==='genre'||k==='arch'||k==='country')?1:-1; } state.page=0; render(); }));
 $('prev').addEventListener('click',()=>{ state.page--; render(); });
 $('next').addEventListener('click',()=>{ state.page++; render(); });
 ['rows','top-awarded'].forEach(id=>$(id).addEventListener('click',e=>{ const tr=e.target.closest('tr[data-id]'); if(tr) select(tr.dataset.id); }));
+$('place-summary').addEventListener('click', e=>applyPlace(e.target.closest('[data-place]')?.dataset.place));
+for (const mode of ['lifetime','annual']) {
+  $('award-'+mode).addEventListener('click',()=>{
+    state.awardMode=mode;
+    for (const choice of ['lifetime','annual']) $('award-'+choice).setAttribute('aria-pressed',String(choice===mode));
+    render();
+  });
+}
 drawSummary(); drawDetails(); show('overview');
 </script>
 </body>
