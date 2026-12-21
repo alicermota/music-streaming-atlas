@@ -13,7 +13,6 @@ ROOT = Path(__file__).parent
 WIKI = 'https://en.wikipedia.org/wiki/'
 T, S, C, L, F = 'Total Streams', 'Solo Streams', 'Collaborative Streams', 'Lead Streams', 'Feature Streams'
 
-# Grouping of the dataset's country column into world regions (only used to compare regions).
 REGIONS = {
     'North America': ['United States', 'Canada'],
     'Latin America & Caribbean': ['Argentina', 'Barbados', 'Brazil', 'Chile', 'Colombia', 'Cuba', 'Dominican Republic',
@@ -37,24 +36,17 @@ def load_artists(folder):
     a['Country'] = a['Country of Origin'].replace('Scotland', 'United Kingdom')
     a['Region'] = a['Country'].map(COUNTRY_REGION).fillna('Other')
     a['Career years'] = a['Year'] - a['Debut Year']
-    # Same fills as the notebook: total = solo + collaborative.
     gap = a[T].isna()
     a.loc[gap, T] = (a.loc[gap, S] + a.loc[gap, C]).round(1)
     for missing, other in [(S, C), (C, S)]:
         gap = a[missing].isna() & a[other].between(0, a[T])
         a.loc[gap, missing] = (a.loc[gap, T] - a.loc[gap, other]).round(1)
-    # Feature streams missing: total = lead + feature.
     gap = a[F].isna() & a[L].between(0, a[T] * 1.01)
     a.loc[gap, F] = (a.loc[gap, T] - a.loc[gap, L]).clip(lower=0).round(1)
 
-    # Three ways an artist's streams are earned. They add up to 100%:
-    #   solo     = own songs with nobody else
-    #   feature  = guest on someone else's song
-    #   host     = lead artist on a collaboration (what is left: collaborative minus feature)
     a['Solo %'] = (100 * a[S] / a[T]).clip(0, 100)
     a['Feature %'] = (100 * a[F] / a[T]).clip(0, 100)
     a['Host %'] = (100 - a['Solo %'] - a['Feature %']).clip(0, 100)
-    # Rows where the two splits in the CSV disagree by more than 1% of the total.
     a['Split mismatch'] = ((a[S] + a[F]) > a[T] * 1.01) | ((a[L] + a[F] - a[T]).abs() > a[T] * 0.01)
     a['Total billions'] = a[T] / 1000
     a['Billions per year'] = a['Total billions'] / a['Career years'].where(a['Career years'] > 0)
@@ -137,7 +129,6 @@ def build(folder, topology_file, output_file):
     plotly_js = (Path(plotly.__file__).parent / 'package_data' / 'plotly.min.js').read_text()
     html = (ROOT / 'dashboard_template.html').read_text()
     html = html.replace('<!-- PLOTLY_JS -->', re.sub(r'</script', lambda _: '<\\/script', plotly_js, flags=re.IGNORECASE))
-    # Embed the original Wrapped-inspired fonts so the dashboard works offline.
     html = html.replace('/* FONT_FACES */', (ROOT / 'dashboard_fonts.css').read_text())
     html = html.replace('<!-- PROJECT_DATA -->', data)
     output_file.write_text(html)

@@ -62,7 +62,6 @@ def fit_profiles(artists):
                 'Examples': ', '.join(group.nsmallest(2, 'Centre distance')['Artist Name']),
             })
     comparison = pd.DataFrame(checks)
-    # Choose the better mean silhouette, with the smaller model winning exact ties.
     chosen = int(comparison.sort_values(['Mean silhouette', 'Profiles'], ascending=[False, True]).iloc[0]['Profiles'])
     model = models[chosen]
     fit['Archetype'] = pd.Series(model.labels_, index=fit.index).map(mappings[chosen])
@@ -71,8 +70,6 @@ def fit_profiles(artists):
 
 
 def merge_awards(artists, awards):
-    # Use verified profile counts and explicit zero matches from the reviewed archive.
-    # Select unique official profile records and reviewed archive estimates.
     has_profile = awards['Grammy artist URL'].str.startswith(
         'https://www.grammy.com/artists/', na=False)
     duplicate = awards['Grammy artist URL'].duplicated(keep=False)
@@ -105,7 +102,6 @@ def award_correlations(artists):
     for label, group in groups:
         rows = group.dropna(subset=['Awards', 'Total Streams (billions)'])
         rates = rows.dropna(subset=['Awards per year', 'Streams per year (billions)'])
-        # Spearman is the Pearson correlation of the ranks of the two variables.
         lifetime = None
         annual = None
         if len(rows) >= MIN_AWARD_SAMPLE:

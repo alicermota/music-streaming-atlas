@@ -320,7 +320,6 @@ function spearman(x,y){ if(x.length<10) return null; const a=ranks(x), b=ranks(y
   let num=0,da=0,db=0; for(let i=0;i<n;i++){ num+=(a[i]-ma)*(b[i]-mb); da+=(a[i]-ma)**2; db+=(b[i]-mb)**2; } return da&&db ? num/Math.sqrt(da*db) : null; }
 function strength(r){ const v=Math.abs(r); return v<0.1?'no':v<0.3?'a weak':v<0.5?'a moderate':'a strong'; }
 
-// Streams rank across the whole sample.
 [...A].sort((a,b)=>b.total-a.total).forEach((a,i)=>a.rank=i+1);
 
 function fill(id, values, label){ const el=$(id); values.forEach(v=>{ const o=document.createElement('option'); o.value=v; o.textContent=label?label(v):v; el.appendChild(o); }); }

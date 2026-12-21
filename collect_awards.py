@@ -32,8 +32,6 @@ def read_grammy_profile(html):
 
 
 def refresh():
-    # The CSV preserves the reviewed Academy profile links, including stage-name variants.
-    # Archive-derived estimates are reviewed separately.
     records = pd.read_csv(FILE)
     for index, row in records.iterrows():
         url = row['Grammy artist URL']
@@ -101,7 +99,6 @@ def collect_archive():
 
 def normalise_name(text):
     text = unicodedata.normalize('NFKD', text.casefold()).replace('&', ' and ').replace('$', 's')
-    # Remove accents and punctuation before searching whole names.
     letters = []
     for character in text:
         if not unicodedata.combining(character):
